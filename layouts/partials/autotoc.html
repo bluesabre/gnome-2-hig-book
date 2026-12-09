@@ -1,12 +1,14 @@
 {{- /* SPDX-License-Identifier: MIT */ -}}
 {{- $nodes := .nodes -}}
 {{- with (index $nodes .node).children -}}
-<div class="autotoc"><ul>
+<div class="autotoc">
+{{- if $.title }}<div class="autotoc-title">Table of Contents</div>{{ end -}}
+<ul>
 {{- range . }}
 {{- $n := index $nodes . }}
 {{- $href := cond (isset $n "anchor") (printf "%s.html#%s" $n.page $n.anchor) (printf "%s.html" $n.page) }}
 <li><span class="label">{{ with $n.label }}{{ . }}&#x2002;{{ end }}</span><a class="xref" href="{{ $href }}" title="{{ $n.title }}">{{ $n.title }}</a>
-{{- if gt $.depth 1 }}{{ partial "autotoc.html" (dict "node" . "depth" (sub $.depth 1) "nodes" $nodes) }}{{ end -}}
+{{- if gt $.depth 1 }}{{ partial "autotoc.html" (dict "node" . "depth" (sub $.depth 1) "nodes" $nodes "title" false) }}{{ end -}}
 </li>
 {{- end }}
 </ul></div>

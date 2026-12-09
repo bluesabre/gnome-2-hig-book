@@ -28,6 +28,8 @@ STATIC = Path("static")
 
 NAV_CLASSES = ("linktrail", "autotoc", "navbar", "docbook-legal-stuff", "sidebar")
 SPECIAL_SPACES = "\u00a0\u2002\u2003"
+# Added to every <title> but the home page's (params.titleSuffix in hugo.toml).
+TITLE_SUFFIX = " - GNOME HIG 2.2.1"
 BLOCKS = ["address", "blockquote", "dd", "div", "dl", "dt", "h1", "h2", "h3", "h4",
           "li", "ol", "p", "pre", "table", "td", "th", "tr", "ul"]
 
@@ -126,7 +128,10 @@ def main():
             a, b = orig_root.get_text().count(ch), new_root.get_text().count(ch)
             if a != b:
                 fail("text", f"{name}: U+{ord(ch):04X} count {a} -> {b}")
-        if o.title.get_text().strip() != n.title.get_text().strip():
+        want = o.title.get_text().strip()
+        if name != "index.html":
+            want += TITLE_SUFFIX
+        if want != n.title.get_text().strip():
             fail("text", f"{name}: <title> {o.title.get_text()!r} -> {n.title.get_text()!r}")
 
         # markup ------------------------------------------------------------

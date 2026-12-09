@@ -1,64 +1,668 @@
 /* SPDX-License-Identifier: MIT
  * Copyright (c) 2026 Sean Davis
  *
- * Additions to docbook.css for the Hugo build. The page text is now written
- * in Markdown, so paragraphs and lists no longer carry DocBook's "block" and
- * "block-first" classes; these rules give them the spacing those classes did.
+ * The book's look on seand.xyz: its header, footer, fonts and colours
+ * (from the main site's Hugoplate theme, data/theme.json), with a layout for
+ * the book text. Loaded after docbook.css, which stays as archived; every
+ * rule here that restyles the book overrides it rather than editing it.
  */
 
-/* Layout. The archived pages floated the sidebar after the content, which
-   pushed it below the text; place it beside the text instead, and drop the
-   gnome.org site chrome that no longer loads. */
-.page {
-  display: flex;
-  align-items: flex-start;
-  gap: 1em;
+/* ------------------------------------------------------------------ */
+/* Tokens: seand.xyz's theme colours, light and dark.                 */
+/* ------------------------------------------------------------------ */
+:root {
+  --bg: #ffffff;        /* body */
+  --bg-alt: #f6f6f6;    /* theme_light */
+  --text: #444444;      /* text_color.default */
+  --muted: #717171;     /* text_color.light */
+  --ink: #040404;       /* text_color.dark */
+  --primary: #121212;   /* theme_color.primary */
+  --on-primary: #ffffff;
+  --rule: #eaeaea;      /* border */
+  --font-body: "Heebo", sans-serif;
+  --font-head: "Signika", sans-serif;
+  color-scheme: light;
 }
-.page > .content { flex: 1 1 auto; min-width: 0; }
-.page > div.sidebar { float: none; flex: 0 0 12em; }
+:root.dark {
+  --bg: #1c1c1c;
+  --bg-alt: #222222;
+  --text: #b4afb6;
+  --muted: #b4afb6;
+  --ink: #ffffff;
+  --primary: #ffffff;
+  --on-primary: #040404;
+  --rule: #3e3e3e;
+  color-scheme: dark;
+}
 
-/* Top-level paragraphs and lists: like p.para.block and div.block.list,
-   which have no .block ancestor, so they keep their top margin. */
+/* ------------------------------------------------------------------ */
+/* Base                                                               */
+/* ------------------------------------------------------------------ */
+html { height: auto; }
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.site { min-height: 100vh; display: flex; flex-direction: column; }
+
+a, a:visited {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+a:hover { color: var(--primary); text-decoration: underline; }
+a:focus-visible, button:focus-visible, summary:focus-visible,
+input:focus-visible + label {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+/* The logo has one image per theme. */
+.logo { display: block; width: 160px; height: auto; }
+.logo-dark, :root.dark .logo-light { display: none; }
+:root.dark .logo-dark { display: block; }
+
+/* ------------------------------------------------------------------ */
+/* Site header (seand.xyz)                                            */
+/* ------------------------------------------------------------------ */
+/* The container of seand.xyz: Tailwind's, centred at the width of the
+   largest breakpoint the window reaches, as Hugoplate overrides it
+   (components.scss: px-4, and 1320px from the 2xl breakpoint). */
+.site-container {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 16px;
+  padding-right: 16px;
+  box-sizing: border-box;
+}
+@media (min-width: 540px) { .site-container { max-width: 540px; } }
+@media (min-width: 768px) { .site-container { max-width: 768px; } }
+@media (min-width: 1024px) { .site-container { max-width: 1024px; } }
+@media (min-width: 1280px) { .site-container { max-width: 1280px; } }
+@media (min-width: 1536px) { .site-container { max-width: 1320px; } }
+
+/* Sticky, as on seand.xyz (navbar_fixed: sticky top-0 z-30). Anchor
+   jumps stop below it. */
+html { scroll-padding-top: 120px; }
+.site-header { position: sticky; top: 0; z-index: 30; background: var(--bg); }
+.site-navbar {
+  padding-top: 24px;
+  padding-bottom: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 24px;
+}
+.site-brand, .site-brand:visited { display: block; text-decoration: none; }
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+@media (min-width: 1280px) { .site-nav { gap: 32px; } }
+.site-nav li { margin: 0; }
+.nav-link, .nav-link:visited {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 12px 8px;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--ink);
+  text-decoration: none;
+  cursor: pointer;
+  transition: color .15s;
+}
+.nav-link:hover { color: var(--primary); text-decoration: none; }
+.nav-dropdown { position: relative; }
+.nav-dropdown-list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 10;
+  min-width: 180px;
+  margin: 0;
+  padding: 16px;
+  list-style: none;
+  background: var(--bg);
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0,0,0,.1), 0 1px 2px -1px rgba(0,0,0,.1);
+  font-size: 16px;
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity .15s;
+}
+:root.dark .nav-dropdown-list { background: var(--bg-alt); }
+.nav-dropdown:hover .nav-dropdown-list,
+.nav-dropdown:focus-within .nav-dropdown-list { visibility: visible; opacity: 1; }
+.nav-dropdown-list li + li { margin-top: 8px; }
+.nav-dropdown-link, .nav-dropdown-link:visited {
+  display: block;
+  padding: 4px 0;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--ink);
+  text-decoration: none;
+  transition: color .15s;
+}
+:root.dark .nav-dropdown-link, :root.dark .nav-dropdown-link:visited { color: var(--text); }
+.nav-dropdown-link:hover { color: var(--primary); text-decoration: none; }
+
+/* Menu toggle, shown below 1024px. */
+.nav-toggle-input { position: absolute; opacity: 0; pointer-events: none; }
+.nav-toggle { display: none; color: var(--ink); cursor: pointer; }
+.nav-toggle-hide { display: none; }
+
+.site-actions { display: flex; align-items: center; margin-right: 20px; }
+/* Holds the space of the main site's search button (a 20px icon, pr-5,
+   border-r, mr-5) so the menu lines up with seand.xyz. */
+.search-spacer {
+  width: 20px;
+  height: 28px;
+  padding-right: 20px;
+  border-right: 1px solid transparent;
+  margin-right: 20px;
+}
+
+/* Theme switcher (seand.xyz): a 40x16 track with a 24px knob. */
+.theme-switcher { display: inline-flex; }
+.theme-switcher[hidden] { display: none; }
+.theme-switcher input { position: absolute; opacity: 0; }
+.theme-switcher label {
+  position: relative;
+  display: inline-block;
+  width: 40px;
+  height: 16px;
+  border-radius: 16px;
+  background: var(--rule);
+  cursor: pointer;
+}
+.theme-switcher-knob {
+  position: absolute;
+  top: -4px;
+  left: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #040404;
+  transition: all .3s;
+}
+:root.dark .theme-switcher-knob { background: #fff; }
+.theme-switcher input:checked + label .theme-switcher-knob { left: 16px; }
+.theme-switcher-knob svg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  transition: opacity .3s;
+}
+.theme-icon-moon, :root.dark .theme-icon-sun { opacity: 0; }
+:root.dark .theme-icon-moon { opacity: 1; }
+
+/* ------------------------------------------------------------------ */
+/* Page layout: the book text and its contents sidebar                */
+/* ------------------------------------------------------------------ */
+/* The grid of seand.xyz's pages with a sidebar (its blog list: a row
+   with 3rem gutters), here 9 + 3 columns from the lg breakpoint, the
+   sidebar below the text on narrower screens. Spacing as its blog posts:
+   section pt-7, py-24 xl:py-28. */
+.page {
+  padding-top: 28px;
+  padding-bottom: 96px;
+}
+.page > .content { min-width: 0; }
+.page > div.sidebar {
+  float: none;
+  width: auto;
+  margin-top: 56px;
+}
+@media (min-width: 1024px) {
+  .page {
+    display: grid;
+    grid-template-columns: calc(75% - 12px) 1fr;
+    column-gap: 48px;
+    align-items: start;
+  }
+  .page > div.sidebar {
+    margin-top: 0;
+    position: sticky;
+    top: 120px; /* 24px below the 96px sticky site header */
+  }
+}
+@media (min-width: 1280px) { .page { padding-bottom: 112px; } }
+
+/* ------------------------------------------------------------------ */
+/* Book text                                                          */
+/* ------------------------------------------------------------------ */
+.content { text-wrap: pretty; }
+
+/* Breadcrumb (DocBook's linktrail), above the title. */
+ul.linktrail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 8px;
+  margin: 0 0 12px;
+  padding: 0;
+  text-align: left;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+ul.linktrail li.linktrail { display: inline; margin: 0; }
+li.linktrail::before { content: "/"; margin-right: 8px; color: var(--muted); }
+li.linktrail-first::before, li.linktrail-only::before { content: none; }
+a.linktrail, a.linktrail:visited { color: var(--muted); }
+
+/* Headings */
+div.header { color: var(--ink); border-bottom: 0; }
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-head);
+  font-weight: 700;
+  color: var(--ink);
+}
+div.division > div.header h1 {
+  margin-bottom: 28px;
+  font-size: 36px;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+h2.title { font-size: 24px; line-height: 1.3; letter-spacing: -0.01em; }
+h3.title { font-size: 20px; line-height: 1.35; }
+h4.title, h5.title, h6.title { font-size: 17px; line-height: 1.4; }
+div.header-2 { margin-top: 44px; margin-bottom: 14px; }
+div.header-3, div.header-4 { margin-top: 32px; margin-bottom: 10px; }
+div.header-2 + *, div.header-3 + *, div.header-4 + * { margin-top: 0; }
+
+/* Paragraphs and lists. The Markdown text has no DocBook "block" and
+   "block-first" classes; these give it the spacing those classes did. */
 .division p,
 .division > ul:not(.linktrail), .division > ol, .division > dl,
-.block > ul, .block > ol, li > ul, li > ol { margin-top: 1em; }
-
-/* "First block" positions, where DocBook adds block-first inside a .block
-   container or list item. */
+.block > ul, .block > ol, li > ul, li > ol { margin-top: 20px; }
+.block { margin-top: 20px; }
+.block .block-first,
 .block > p:first-child, .block > ul:first-child, .block > ol:first-child,
 .title-formal + p, .title-formal + ul, .title-formal + ol,
 li > p:first-child, li > ul:first-child, li > ol:first-child,
 blockquote > p:first-child,
 td > p:first-child, th > p:first-child { margin-top: 0; }
-
-/* li.li-first */
+div.header + ul.linktrail + *,
+div.division > div.header + * { margin-top: 0; }
+li { margin-top: 8px; margin-left: 20px; }
 li:first-child { margin-top: 0; }
+dd { margin-left: 24px; }
 
-/* Section spacing: div.division div.division (div.division ...) */
-div.header-2 { margin-top: 1.72em; }
-div.header-3, div.header-4 { margin-top: 1.44em; }
+/* Interface names, keys and other bold DocBook inlines. */
+span.guibutton, span.guilabel, span.guimenu, span.guimenuitem,
+span.guisubmenu, span.interface, span.keycap, strong, b,
+span.emphasis-bold {
+  font-weight: 700;
+  color: var(--ink);
+}
+span.code, span.command { border-color: var(--rule); border-radius: 3px; }
+div.attribution, div.epigraph, span.bibliolabel,
+div.screen .prompt, div.screen .userinput, pre.linenumbering { color: var(--text); }
 
-/* Images. The archived pages used an HTML 4.01 Transitional doctype
-   ("almost standards" mode), where a line holding only an image gets no
-   space below it for descenders. Pages are now in standards mode, so lay
-   each image out as a block to match. Every div.mediaobject holds one image;
-   a Markdown table cell holds the bare <img> that was a div.mediaobject. */
+/* Run-in titles: Formal paragraphs ("Title Format:") read as a term and
+   its definition. */
+div.title { color: var(--ink); font-weight: 700; }
+div.formalpara > div.title-formal { margin-bottom: 2px; padding: 0; }
+div.formalpara { margin-top: 16px; }
+div.formalpara + p { margin-top: 28px; }
+
+/* Figures: the image on a panel, the caption below it. */
+div.figure, div.informalfigure {
+  display: flex;
+  flex-direction: column;
+  margin-top: 32px;
+  margin-bottom: 36px;
+  padding: 0;
+  background: none;
+  border: 0;
+}
+div.figure > div.title-formal {
+  order: 2;
+  margin: 10px 0 0;
+  padding: 0;
+  text-align: center;
+  font-size: 13.5px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--muted);
+}
+div.figure > div.title-formal .label em { font-style: italic; }
+div.figure-inner, div.informalfigure-inner {
+  order: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 28px;
+  background: var(--bg-alt);
+  border: 0;
+  border-radius: 8px;
+}
+div.figure-inner img, div.informalfigure-inner img {
+  max-width: 100%;
+  height: auto;
+  box-shadow: 0 8px 24px rgba(0,0,0,.12);
+}
+
+/* Images. Pages are in standards mode, unlike the archive's "almost
+   standards" mode, so an image alone on a line is laid out as a block to
+   keep the archived spacing. */
 div.mediaobject > img, td > img:only-child, th > img:only-child { display: block; }
 
-/* The "About" box, a jQuery toggle in the archive. */
-details.docbook-legal-stuff { margin-top: 0.5em; max-width: 60em; }
+/* Titled lists, nearly all "Guidelines": a tinted block. */
+div.list:has(> div.title-formal) {
+  margin-top: 24px;
+  margin-bottom: 8px;
+  padding: 18px 22px;
+  background: var(--bg-alt);
+  border-radius: 6px;
+}
+div.list div.title-formal { margin-bottom: 8px; padding: 0; }
+div.list div.title-formal span.title { border-bottom: 0; }
+div.list > ul, div.list > ol { margin-top: 0; padding-left: 0; }
+div.list li { margin-left: 20px; }
+/* A figure or admonition inside the tinted block stands out on the page colour. */
+div.list div.figure-inner, div.list div.admonition { background: var(--bg); }
+
+/* Section contents (DocBook's autotoc) in the text: a bordered box. */
+.content div.autotoc {
+  display: block;
+  margin: 32px 0 12px;
+  padding: 0;
+  background: none;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  overflow: hidden;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.content div.autotoc div.autotoc-title {
+  margin: 0;
+  padding: 10px 16px;
+  background: var(--bg-alt);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.content div.autotoc > ul { padding: 12px 16px; }
+.content div.autotoc li { margin: 0; }
+.content div.autotoc li + li { margin-top: 4px; }
+.content div.autotoc span.label {
+  margin-right: 2px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.content div.autotoc div.autotoc {
+  margin: 4px 0 4px 20px;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+}
+.content div.autotoc div.autotoc > ul { padding: 0; }
+
+/* Tables */
+div.table { overflow-x: auto; }
+thead, tfoot { border-color: var(--rule); }
+td.td-colsep { border-right-color: var(--rule); }
+td.td-rowsep { border-bottom-color: var(--rule); }
+tr.tr-shade { background-color: var(--bg-alt); }
+td, th { line-height: 1.6; }
+th { color: var(--ink); text-align: left; }
+
+/* Admonitions, examples, code */
+div.admonition {
+  padding: 16px 18px;
+  background: var(--bg-alt);
+  border: 0;
+  border-radius: 6px;
+}
+div.programlisting, div.screen, div.synopsis {
+  padding: 12px 16px;
+  background: var(--bg-alt);
+  border: 0;
+  border-radius: 6px;
+  overflow-x: auto;
+}
+div.synopsis { border-top: 0; border-bottom: 0; }
+div.blockquote { padding: 0 0 0 20px; border-left: 3px solid var(--rule); }
+
+/* ------------------------------------------------------------------ */
+/* Previous / next, and the About box                                 */
+/* ------------------------------------------------------------------ */
+div.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: none;
+  margin: 56px 0 28px;
+  padding: 20px 0;
+  background: none;
+  border: 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+div.navbar a, div.navbar a:visited {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  text-decoration: none;
+}
+div.navbar a.navbar-next { align-items: flex-end; text-align: right; margin-left: auto; }
+a.navbar-prev::before, a.navbar-next::after { content: none; }
+.navbar-label {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.navbar-title {
+  font-family: var(--font-head);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--ink);
+}
+div.navbar a:hover .navbar-title { color: var(--primary); text-decoration: underline; }
+
+details.docbook-legal-stuff {
+  margin: 0;
+  max-width: none;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--muted);
+}
 details.docbook-legal-stuff summary {
-  font-size: 1.17em;
-  font-weight: bold;
-  color: #3f3f3f;
+  font-family: var(--font-head);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
   cursor: pointer;
 }
-details.docbook-legal-stuff p { margin-top: 0.5em; }
+details.docbook-legal-stuff p { margin-top: 10px; }
+details.docbook-legal-stuff a, details.docbook-legal-stuff a:visited { color: var(--muted); }
 
-/* Narrow screens: sidebar below the text. */
-@media (max-width: 45em) {
-  .page { display: block; }
-  .page > div.sidebar { width: auto; margin-top: 1em; }
+/* ------------------------------------------------------------------ */
+/* Sidebar: the book's contents                                       */
+/* ------------------------------------------------------------------ */
+.sidebar div.sidenav {
+  padding: 0;
+  background: none;
+  border: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.sidebar-label {
+  margin-bottom: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.sidebar div.autotoc,
+div.sidenav div.autotoc,
+div.sidenav div.autotoc div.autotoc,
+div.sidenav div.autotoc div.autotoc div.autotoc {
+  display: block;
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: 0;
+}
+.sidebar ul { margin: 0; padding: 0; list-style: none; }
+.sidebar li,
+div.sidenav div.autotoc li,
+div.sidenav div.autotoc div.autotoc div.autotoc li { margin: 0; }
+.sidebar a, .sidebar a:visited, .sidebar span.current {
+  display: block;
+  padding: 4px 0;
+  color: var(--text);
+  text-decoration: none;
+}
+.sidebar a:hover { color: var(--primary); text-decoration: none; }
+/* Chapters: the open one is bold. */
+.sidebar div.autotoc div.autotoc > ul > li.open > a,
+.sidebar div.autotoc div.autotoc > ul > li.open > span.current { font-weight: 700; color: var(--ink); }
+/* Sections of the open chapter, and their sections. */
+.sidebar div.sidenav div.autotoc div.autotoc div.autotoc {
+  margin: 2px 0 8px;
+  padding-left: 12px;
+  border-left: 2px solid var(--rule);
+}
+.sidebar div.autotoc div.autotoc div.autotoc a,
+.sidebar div.autotoc div.autotoc div.autotoc span.current {
+  padding: 3px 0;
+  font-size: 13.5px;
+  font-weight: 400;
+  color: var(--muted);
+}
+.sidebar div.autotoc div.autotoc div.autotoc a:hover { color: var(--primary); }
+.sidebar div.autotoc div.autotoc div.autotoc span.current,
+.sidebar span.current { font-weight: 700; color: var(--ink); }
+
+/* ------------------------------------------------------------------ */
+/* Site footer (seand.xyz)                                            */
+/* ------------------------------------------------------------------ */
+.site-footer {
+  margin-top: auto;
+  background: var(--bg-alt);
+  font-size: 16px;
+}
+/* Hugoplate's footer row: 3 + 6 + 3 columns with 2rem gutters from the
+   lg breakpoint, stacked and centred below it. */
+.site-footer-main {
+  padding-top: 40px;
+  padding-bottom: 40px;
+  display: grid;
+  grid-template-columns: calc(25% - 24px) 1fr calc(25% - 24px);
+  align-items: center;
+  gap: 32px;
+}
+.site-footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.site-footer-nav li { margin: 12px; }
+.site-footer-nav a, .site-footer-nav a:visited { color: var(--text); text-decoration: none; }
+.site-footer-nav a:hover { color: var(--primary); }
+.social-icons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.social-icons li { margin: 0; }
+.social-icons a, .social-icons a:visited {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 4px;
+  background: var(--primary);
+  color: var(--on-primary);
+  text-decoration: none;
+}
+.social-icons a:hover { color: var(--on-primary); opacity: .85; }
+.social-icons svg { width: 20px; height: 20px; }
+.site-footer-legal {
+  border-top: 1px solid var(--rule);
+  padding: 28px 0;
+  text-align: center;
+  color: var(--muted);
+}
+.site-footer-legal p { margin-top: 0; margin-bottom: 0; }
+.site-footer-legal a, .site-footer-legal a:visited { color: var(--muted); }
+
+/* ------------------------------------------------------------------ */
+/* Narrow screens                                                     */
+/* ------------------------------------------------------------------ */
+@media (max-width: 1023px) {
+  .nav-toggle { display: flex; align-items: center; order: 3; }
+  .site-actions { margin-left: auto; }
+  .site-nav {
+    display: none;
+    order: 4;
+    width: 100%;
+    flex-direction: column;
+    gap: 0;
+    padding-bottom: 24px;
+    text-align: center;
+  }
+  .nav-toggle-input:checked ~ .site-nav { display: flex; }
+  .nav-toggle-input:checked + .nav-toggle .nav-toggle-show { display: none; }
+  .nav-toggle-input:checked + .nav-toggle .nav-toggle-hide { display: block; }
+  .nav-link { padding: 12px; }
+  .nav-dropdown-list {
+    position: static;
+    visibility: visible;
+    opacity: 1;
+    padding: 0 0 8px;
+    box-shadow: none;
+    background: none;
+  }
+  :root.dark .nav-dropdown-list { background: none; }
+  .site-footer-main { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+  .social-icons { justify-content: center; }
+}
+@media (max-width: 767px) {
+  div.division > div.header h1 { font-size: 30px; }
+  h2.title { font-size: 22px; }
   img { max-width: 100%; height: auto; }
-  div.table, div.figure { max-width: 100%; overflow-x: auto; }
+  div.figure-inner { padding: 16px; }
 }

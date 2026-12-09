@@ -5,7 +5,8 @@
 {{- $open := slice .key -}}
 {{- $p := (index $nodes .key).parent -}}
 {{- range seq 10 }}{{ if $p }}{{ $open = $open | append $p }}{{ $p = (index $nodes $p).parent }}{{ end }}{{ end -}}
-<div class="sidebar" role="navigation" aria-label="Book contents"><div class="sidenav"><div class="autotoc"><ul>
+<div class="sidebar" role="navigation" aria-label="Book contents"><div class="sidenav">
+<div class="sidebar-label">GNOME HIG 2.2.1</div><div class="autotoc"><ul>
 {{- range .toc.roots }}
 {{ partial "sidebar-item.html" (dict "k" . "nodes" $nodes "open" $open "cur" $.key "force" (eq . "index")) }}
 {{- end }}

@@ -1,0 +1,33 @@
+{{- /* SPDX-License-Identifier: MIT */ -}}
+{{- /* Header of seand.xyz (its Hugoplate essentials/header.html): logo,
+       main menu with the "More" submenu, theme switcher. Below 1024px the
+       menu folds behind a CSS-only toggle, as on the main site. The main
+       site's search covers only its blog, so it is not offered here; an
+       empty spacer takes its place so the menu sits where it does there. */ -}}
+<header class="site-header">
+<nav class="site-navbar site-container" aria-label="seand.xyz">
+<a class="site-brand" href="{{ site.Params.siteURL }}">{{ partial "site-logo.html" }}</a>
+<input id="nav-toggle" type="checkbox" class="nav-toggle-input">
+<label for="nav-toggle" class="nav-toggle">
+<svg class="nav-toggle-show" viewBox="0 0 20 20" width="24" height="24" fill="currentColor"><title>Menu Open</title><path d="M0 3h20v2H0V3z m0 6h20v2H0V9z m0 6h20v2H0V0z"/></svg>
+<svg class="nav-toggle-hide" viewBox="0 0 20 20" width="24" height="24" fill="currentColor"><title>Menu Close</title><polygon points="11 9 22 9 22 11 11 11 11 22 9 22 9 11 -2 11 -2 9 9 9 9 -2 11 -2" transform="rotate(45 10 10)"/></svg>
+</label>
+<ul id="nav-menu" class="site-nav">
+{{- range site.Menus.main }}
+{{- if .HasChildren }}
+<li class="nav-item nav-dropdown">
+<button type="button" class="nav-link" aria-haspopup="true">{{ .Name }}<svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"/></svg></button>
+<ul class="nav-dropdown-list">
+{{- range .Children }}
+<li><a class="nav-dropdown-link" href="{{ .URL }}">{{ .Name }}</a></li>
+{{- end }}
+</ul>
+</li>
+{{- else }}
+<li class="nav-item"><a class="nav-link" href="{{ .URL }}">{{ .Name }}</a></li>
+{{- end }}
+{{- end }}
+</ul>
+<div class="site-actions"><div class="search-spacer" aria-hidden="true"></div>{{ partial "theme-switcher.html" . }}</div>
+</nav>
+</header>

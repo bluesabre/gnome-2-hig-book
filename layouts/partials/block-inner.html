@@ -1,0 +1,9 @@
+{{- /* SPDX-License-Identifier: MIT */ -}}
+{{- /* The rendered body of a block shortcode. Hugo places a shortcode's
+       output back into the Markdown around it, so inside a list item a line
+       that starts with a tag at column 0 ends the item and the list. Joining
+       such lines keeps the block inside its item; whitespace between tags
+       renders the same. Bodies with preformatted text are left alone. */ -}}
+{{- $h := .inner | .page.RenderString (dict "display" "block") -}}
+{{- if not (strings.Contains $h "<pre") }}{{ $h = replace $h "\n<" " <" }}{{ end -}}
+{{- $h | strings.TrimRight "\n" | safeHTML -}}

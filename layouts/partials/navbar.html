@@ -1,6 +1,10 @@
 {{- /* SPDX-License-Identifier: MIT */ -}}
 {{- $nodes := .toc.nodes -}}
-<div class="navbar navbar-bottom" role="navigation" aria-label="Previous and next"><table class="navbar"><tr>
-<td class="navbar-prev">{{ with .prev }}{{ $t := (index $nodes .).title }}<a class="navbar-prev" href="{{ . }}.html" title="{{ $t }}">{{ $t }}</a>{{ end }}</td>
-<td class="navbar-next">{{ with .next }}{{ $t := (index $nodes .).title }}<a class="navbar-next" href="{{ . }}.html" title="{{ $t }}">{{ $t }}</a>{{ end }}</td>
-</tr></table></div>
+<div class="navbar navbar-bottom" role="navigation" aria-label="Previous and next">
+{{- with .prev }}{{ $t := (index $nodes .).title }}
+<a class="navbar-prev" href="{{ . }}.html" title="{{ $t }}"><span class="navbar-label">← Previous</span><span class="navbar-title">{{ $t }}</span></a>
+{{- else }}<span class="navbar-prev"></span>{{ end }}
+{{- with .next }}{{ $t := (index $nodes .).title }}
+<a class="navbar-next" href="{{ . }}.html" title="{{ $t }}"><span class="navbar-label">Next →</span><span class="navbar-title">{{ $t }}</span></a>
+{{- end }}
+</div>

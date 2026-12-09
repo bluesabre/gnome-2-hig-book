@@ -13,24 +13,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ .Title }}</title>
+<meta name="color-scheme" content="light dark">
+<script>
+// The theme logic of seand.xyz: follow the system unless the reader chose.
+(function () {
+  var t = localStorage.getItem("theme");
+  var dark = t ? t === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+  document.documentElement.classList.toggle("dark", dark);
+})();
+</script>
+<title>{{ .Title }}{{ if not .IsHome }}{{ site.Params.titleSuffix }}{{ end }}</title>
 {{- with $prev }}{{ $n := index $toc.nodes . }}
 <link rel="prev" href="{{ . }}.html" title="{{ $n.title }}">{{ end }}
 {{- with $next }}{{ $n := index $toc.nodes . }}
 <link rel="next" href="{{ . }}.html" title="{{ $n.title }}">{{ end }}
 <link rel="top" href="index.html" title="{{ (index $toc.nodes "index").title }}">
 <link rel="license" href="{{ site.Params.repo }}/blob/main/COPYING">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600&amp;family=Signika:wght@500;700&amp;display=swap">
 {{- $css := slice (resources.Get "css/docbook.css") (resources.Get "css/site.css") | resources.Concat "hig.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
 </head>
 <body>
-<div class="page">
+<div class="site">
+{{ partial "site-header.html" . }}
+<div class="page site-container">
 <main class="content">
 {{ block "main" . }}{{ end }}
 {{ partial "navbar.html" (dict "prev" $prev "next" $next "toc" $toc) }}
 {{ partial "about.html" . }}
 </main>
 {{ partial "sidebar.html" (dict "key" $key "toc" $toc) }}
+</div>
+{{ partial "site-footer.html" . }}
 </div>
 </body>
 </html>

@@ -3,10 +3,10 @@
 {{- $key := .File.ContentBaseName -}}
 {{- if .IsHome }}{{ $key = "index" }}{{ end -}}
 <div class="division {{ .Params.division }}"{{ with .Params.anchor }} id="{{ . }}"{{ end }}>
+{{ partial "linktrail.html" (dict "key" $key "toc" hugo.Data.toc) }}
 <div class="header"><h1 class="{{ .Params.headingClass }}">
 {{- if .Params.headingPlain }}{{ .Params.heading }}{{ else }}<span class="title">{{ .Params.heading }}</span>{{ end -}}
 </h1></div>
-{{ partial "linktrail.html" (dict "key" $key "toc" hugo.Data.toc) }}
 {{ .Content }}
 </div>
 {{ end }}

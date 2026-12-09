@@ -14,8 +14,8 @@ The site is now built with [Hugo](https://gohugo.io/) from Markdown. The book's 
 | `data/toc.json` | Book structure: chapters, sections, labels, anchors and reading order |
 | `layouts/` | Page template, navigation, shortcodes for DocBook figures, tables, notes and the like |
 | `assets/css/docbook.css` | The book's original stylesheet, copied from the archived pages |
-| `assets/css/site.css` | Layout and spacing rules for the Hugo build |
-| `static/` | Images and icons, at their original paths |
+| `assets/css/site.css` | The seand.xyz look (fonts, colours, light and dark themes), the page layout, and spacing rules for the Hugo build |
+| `static/` | Images and icons, at their original paths; `static/site/` holds the seand.xyz logo |
 | `original/` | The archived HTML, for reference and verification; not published |
 | `tools/convert.py` | The one-time converter that produced `content/` and `data/` from `original/` |
 | `tools/verify.py` | Checks a build against `original/` |
@@ -50,6 +50,7 @@ Every push to `main` builds, verifies and publishes the site through GitHub Acti
 ## Licensing
 
 - **The book**: the text, images and original stylesheet are Copyright © 2002-2010 Calum Benson, Adam Elman, Seth Nickell, colin z robertson. They are licensed under the GNU Free Documentation License, Version 1.1 or any later version, with no Invariant Sections, no Front-Cover Texts and no Back-Cover Texts. See [COPYING](COPYING) and the [legal notice](https://bluesabre.github.io/gnome-2-hig-book/index-info.html).
+- **Icons**: the social icons in `layouts/partials/icon.html` are from [Font Awesome Free](https://fontawesome.com) 6.7.2, Copyright 2024 Fonticons, Inc., licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - **The modernization**: the Hugo configuration and templates, `assets/css/site.css`, the scripts in `tools/`, the dev container and the workflow are Copyright © 2026 Sean Davis, under the [MIT License](LICENSE-MIT).
 
 ## Modifications
@@ -60,3 +61,5 @@ Changes from the archived GNOME 2.32.0 HIG Book, made by Sean Davis in 2026:
 - Moved the stylesheet from every page into one CSS file and removed the gnome.org site header, footer and scripts.
 - Placed the contents sidebar beside the text rather than below it.
 - Navigation: previous/next links follow the book order and always show a title, and section contents link to each section's heading.
+- Restyled to match [seand.xyz](https://seand.xyz/): its header, footer, fonts and colours, with a light and a dark theme.
+- Page titles end in " - GNOME HIG 2.2.1", except the home page's, which is already the book's name.

@@ -1,5 +1,5 @@
 {{- /* SPDX-License-Identifier: MIT */ -}}
 {{- /* A DocBook table, with an optional label and title. */ -}}
 <div class="table block{{ if .Get "first" }} block-first{{ end }} block-indent"{{ with .Get "id" }} id="{{ . }}"{{ end }}>
-{{- partial "formal-title.html" (dict "page" .Page "label" (.Get "label") "title" (.Get "title")) }}
-{{ .Inner | .Page.RenderString (dict "display" "block") }}</div>
+{{- partial "formal-title.html" (dict "page" .Page "label" (.Get "label") "title" (.Get "title")) -}}
+{{ partial "block-inner.html" (dict "inner" .Inner "page" .Page) }}</div>

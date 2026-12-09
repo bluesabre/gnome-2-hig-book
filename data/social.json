@@ -1,0 +1,8 @@
+{
+  "main": [
+    { "name": "Mastodon", "icon": "mastodon", "link": "https://floss.social/@bluesabre" },
+    { "name": "Bluesky", "icon": "bluesky", "link": "https://bsky.app/profile/bluesabre.org" },
+    { "name": "GitHub", "icon": "github", "link": "https://github.com/bluesabre" },
+    { "name": "LinkedIn", "icon": "linkedin", "link": "https://www.linkedin.com/in/sean-davis-738b0429" }
+  ]
+}

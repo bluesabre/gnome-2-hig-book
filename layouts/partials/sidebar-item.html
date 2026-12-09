@@ -2,8 +2,8 @@
 {{- $n := index .nodes .k -}}
 {{- $kids := slice -}}
 {{- range $n.children }}{{ if not (strings.Contains . "#") }}{{ $kids = $kids | append . }}{{ end }}{{ end -}}
-<li>
-{{- if eq .k .cur }}{{ $n.title }}{{ else }}<a class="xref" href="{{ .k }}.html" title="{{ $n.title }}">{{ $n.title }}</a>{{ end }}
+<li{{ if or (eq .k .cur) (in .open .k) }} class="open"{{ end }}>
+{{- if eq .k .cur }}<span class="current" aria-current="page">{{ $n.title }}</span>{{ else }}<a class="xref" href="{{ .k }}.html" title="{{ $n.title }}">{{ $n.title }}</a>{{ end }}
 {{- if and $kids (or .force (in .open .k)) }}<div class="autotoc"><ul>
 {{- range $kids }}
 {{ partial "sidebar-item.html" (dict "k" . "nodes" $.nodes "open" $.open "cur" $.cur "force" false) }}

@@ -29,6 +29,71 @@ block = true
 title = true
 
 [params]
+# Added to every page's <title> except the home page, whose title is the book's name.
+titleSuffix = " - GNOME HIG 2.2.1"
 modernizationYear = "2026"
 modernizationAuthor = "Sean Davis"
 repo = "https://github.com/bluesabre/gnome-2-hig-book"
+# seand.xyz, whose header and footer the book shares.
+siteURL = "https://seand.xyz/"
+siteName = "Sean Davis"
+authorURL = "https://seand.xyz/authors/sean-davis/"
+
+# Navigation of seand.xyz, mirroring its config/_default/menus.en.toml.
+[menus]
+[[menus.main]]
+name = "Blog"
+url = "https://seand.xyz/blog/"
+weight = 1
+[[menus.main]]
+name = "Projects"
+url = "https://seand.xyz/projects/"
+weight = 2
+[[menus.main]]
+name = "About Me"
+url = "https://seand.xyz/authors/sean-davis/"
+weight = 3
+[[menus.main]]
+name = "Donate"
+url = "https://seand.xyz/donate/"
+weight = 4
+[[menus.main]]
+name = "More"
+identifier = "more"
+weight = 5
+[[menus.main]]
+name = "Contact"
+url = "https://seand.xyz/contact/"
+parent = "more"
+weight = 1
+[[menus.main]]
+name = "Resources"
+url = "https://seand.xyz/resources/"
+parent = "more"
+weight = 2
+[[menus.main]]
+name = "Sponsors"
+url = "https://seand.xyz/sponsors/"
+parent = "more"
+weight = 3
+
+[[menus.footer]]
+name = "Blog"
+url = "https://seand.xyz/blog/"
+weight = 1
+[[menus.footer]]
+name = "Projects"
+url = "https://seand.xyz/projects/"
+weight = 2
+[[menus.footer]]
+name = "Donate"
+url = "https://seand.xyz/donate/"
+weight = 3
+[[menus.footer]]
+name = "Sponsors"
+url = "https://seand.xyz/sponsors/"
+weight = 4
+[[menus.footer]]
+name = "Privacy Policy"
+url = "https://seand.xyz/privacy/"
+weight = 5
