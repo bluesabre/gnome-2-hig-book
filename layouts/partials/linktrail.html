@@ -1,0 +1,16 @@
+{{- /* SPDX-License-Identifier: MIT */ -}}
+{{- /* Ancestors of the page, outermost first. */ -}}
+{{- $nodes := .toc.nodes -}}
+{{- $trail := slice -}}
+{{- $p := (index $nodes .key).parent -}}
+{{- range seq 10 }}{{ if $p }}{{ $trail = $trail | append $p }}{{ $p = (index $nodes $p).parent }}{{ end }}{{ end -}}
+{{- with $trail -}}
+{{- $n := len . -}}
+<ul class="linktrail">
+{{- range $i, $k := collections.Reverse . }}
+{{- $c := "" }}{{ if eq $n 1 }}{{ $c = " linktrail-only" }}{{ else if eq $i 0 }}{{ $c = " linktrail-first" }}{{ else if eq $i (sub $n 1) }}{{ $c = " linktrail-last" }}{{ end }}
+{{- $t := (index $nodes $k).title }}
+<li class="linktrail{{ $c }}"><a class="linktrail" href="{{ $k }}.html" title="{{ $t }}">{{ $t }}</a></li>
+{{- end }}
+</ul>
+{{- end -}}

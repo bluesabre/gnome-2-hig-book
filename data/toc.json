@@ -1,0 +1,2140 @@
+{
+ "nodes": {
+  "index-info": {
+   "children": [],
+   "title": "About This Document",
+   "label": "",
+   "page": "index-info"
+  },
+  "index": {
+   "children": [
+    "whatsnew",
+    "intro",
+    "principles",
+    "desktop-integration",
+    "windows",
+    "menus",
+    "toolbars",
+    "controls",
+    "feedback",
+    "design",
+    "icons",
+    "input",
+    "language",
+    "reality-checks",
+    "credits",
+    "bibliography"
+   ],
+   "label": "",
+   "page": "index",
+   "title": "GNOME Human Interface Guidelines 2.2.1"
+  },
+  "whatsnew": {
+   "children": [],
+   "title": "What's new?",
+   "label": "",
+   "page": "whatsnew",
+   "parent": "index"
+  },
+  "intro": {
+   "children": [],
+   "title": "Introduction",
+   "label": "",
+   "page": "intro",
+   "parent": "index"
+  },
+  "principles": {
+   "children": [
+    "principles-people",
+    "principles-broad-userbase",
+    "principles-match",
+    "principles-consistency",
+    "principles-feedback",
+    "principles-simplicity",
+    "principles-user-control",
+    "principles-forgiveness",
+    "principles-direct-manipulation"
+   ],
+   "title": "Usability Principles",
+   "label": "1.",
+   "page": "principles",
+   "parent": "index"
+  },
+  "principles-people": {
+   "children": [],
+   "title": "Design for People",
+   "label": "1.1.",
+   "page": "principles-people",
+   "parent": "principles"
+  },
+  "principles-broad-userbase": {
+   "children": [
+    "principles-broad-userbase#accessibility",
+    "principles-broad-userbase#internationalization"
+   ],
+   "title": "Don't Limit Your User Base",
+   "label": "1.2.",
+   "page": "principles-broad-userbase",
+   "parent": "principles"
+  },
+  "principles-match": {
+   "children": [],
+   "title": "Create a Match Between Your Application and the Real World",
+   "label": "1.3.",
+   "page": "principles-match",
+   "parent": "principles"
+  },
+  "principles-consistency": {
+   "children": [],
+   "title": "Make Your Application Consistent",
+   "label": "1.4.",
+   "page": "principles-consistency",
+   "parent": "principles"
+  },
+  "principles-feedback": {
+   "children": [],
+   "title": "Keep the User Informed",
+   "label": "1.5.",
+   "page": "principles-feedback",
+   "parent": "principles"
+  },
+  "principles-simplicity": {
+   "children": [],
+   "title": "Keep It Simple and Pretty",
+   "label": "1.6.",
+   "page": "principles-simplicity",
+   "parent": "principles"
+  },
+  "principles-user-control": {
+   "children": [],
+   "title": "Put the User in Control",
+   "label": "1.7.",
+   "page": "principles-user-control",
+   "parent": "principles"
+  },
+  "principles-forgiveness": {
+   "children": [],
+   "title": "Forgive the User",
+   "label": "1.8.",
+   "page": "principles-forgiveness",
+   "parent": "principles"
+  },
+  "principles-direct-manipulation": {
+   "children": [],
+   "title": "Provide Direct Manipulation",
+   "label": "1.9.",
+   "page": "principles-direct-manipulation",
+   "parent": "principles"
+  },
+  "desktop-integration": {
+   "children": [
+    "desktop-application-menu",
+    "gconf-keys",
+    "desktop-mimedatabase",
+    "desktop-notification-area"
+   ],
+   "title": "Desktop Integration",
+   "label": "2.",
+   "page": "desktop-integration",
+   "parent": "index"
+  },
+  "desktop-application-menu": {
+   "children": [
+    "desktop-application-menu#menu-item-names",
+    "desktop-application-menu#menu-item-tooltips"
+   ],
+   "title": "Placing Entries in the Applications Menu",
+   "label": "2.1.",
+   "page": "desktop-application-menu",
+   "parent": "desktop-integration"
+  },
+  "gconf-keys": {
+   "children": [],
+   "title": "GConf Keys",
+   "label": "2.2.",
+   "page": "gconf-keys",
+   "parent": "desktop-integration"
+  },
+  "desktop-mimedatabase": {
+   "children": [],
+   "title": "Mapping Document Types to Applications",
+   "label": "2.3.",
+   "page": "desktop-mimedatabase",
+   "parent": "desktop-integration"
+  },
+  "desktop-notification-area": {
+   "children": [
+    "desktop-notification-area#desktop-notification-or-applet",
+    "desktop-notification-area#icon-appearance",
+    "desktop-notification-area#notification-area-animation",
+    "desktop-notification-area#notification-icon-interaction"
+   ],
+   "title": "Using the Status Notification Area",
+   "label": "2.4.",
+   "page": "desktop-notification-area",
+   "parent": "desktop-integration"
+  },
+  "windows": {
+   "children": [
+    "windows-properties",
+    "windows-primary",
+    "windows-utility",
+    "windows-alert",
+    "windows-progress",
+    "windows-dialog",
+    "windows-assistant"
+   ],
+   "title": "Windows",
+   "label": "3.",
+   "page": "windows",
+   "parent": "index"
+  },
+  "windows-properties": {
+   "children": [
+    "windows-properties#window-props-titles",
+    "windows-properties#window-props-borders",
+    "windows-properties#window-props-modality",
+    "windows-properties#window-props-focus",
+    "windows-properties#windows-show-hide"
+   ],
+   "title": "Parts of Windows and System Interaction",
+   "label": "3.1.",
+   "page": "windows-properties",
+   "parent": "windows"
+  },
+  "windows-primary": {
+   "children": [
+    "windows-primary#primary-window-titles",
+    "windows-primary#primary-window-commands",
+    "windows-primary#document-interface-types"
+   ],
+   "title": "Primary Windows",
+   "label": "3.2.",
+   "page": "windows-primary",
+   "parent": "windows"
+  },
+  "windows-utility": {
+   "children": [
+    "windows-utility#windows-instant-apply",
+    "windows-utility#windows-explicit-apply",
+    "windows-utility#default-buttons",
+    "windows-utility#property-windows",
+    "windows-utility#preference-windows",
+    "windows-utility#toolbox-windows"
+   ],
+   "title": "Utility Windows",
+   "label": "3.3.",
+   "page": "windows-utility",
+   "parent": "windows"
+  },
+  "windows-alert": {
+   "children": [
+    "windows-alert#alert-text",
+    "windows-alert#alert-button-order",
+    "windows-alert#alert-spacing",
+    "windows-alert#alerts-information",
+    "windows-alert#alerts-error",
+    "windows-alert#alerts-confirmation",
+    "windows-alert#alerts-authentication"
+   ],
+   "title": "Alerts",
+   "label": "3.4.",
+   "page": "windows-alert",
+   "parent": "windows"
+  },
+  "windows-progress": {
+   "children": [
+    "windows-progress#progress-window-checklists"
+   ],
+   "title": "Progress Windows",
+   "label": "3.5.",
+   "page": "windows-progress",
+   "parent": "windows"
+  },
+  "windows-dialog": {
+   "children": [
+    "windows-dialog#dialog-buttons",
+    "windows-dialog#dialog-layout",
+    "windows-dialog#common-dialogs"
+   ],
+   "title": "Dialogs",
+   "label": "3.6.",
+   "page": "windows-dialog",
+   "parent": "windows"
+  },
+  "windows-assistant": {
+   "children": [
+    "windows-assistant#assistant-first-page",
+    "windows-assistant#assistant-middle-page",
+    "windows-assistant#assistant-last-page"
+   ],
+   "title": "Assistants",
+   "label": "3.7.",
+   "page": "windows-assistant",
+   "parent": "windows"
+  },
+  "menus": {
+   "children": [
+    "menus-menubar",
+    "menus-types",
+    "menus-design",
+    "menus-standard"
+   ],
+   "title": "Menus",
+   "label": "4.",
+   "page": "menus",
+   "parent": "index"
+  },
+  "menus-menubar": {
+   "children": [],
+   "title": "The Menubar",
+   "label": "4.1.",
+   "page": "menus-menubar",
+   "parent": "menus"
+  },
+  "menus-types": {
+   "children": [
+    "menus-types#menu-type-drop-down",
+    "menus-types#menu-type-submenu",
+    "menus-types#menu-type-popup"
+   ],
+   "title": "Types of Menu",
+   "label": "4.2.",
+   "page": "menus-types",
+   "parent": "menus"
+  },
+  "menus-design": {
+   "children": [
+    "menus-design#menu-grouping",
+    "menus-design#menu-item-types"
+   ],
+   "title": "Designing a Menu",
+   "label": "4.3.",
+   "page": "menus-design",
+   "parent": "menus"
+  },
+  "menus-standard": {
+   "children": [
+    "menus-standard#the-file-menu",
+    "menus-standard#menu-standard-edit",
+    "menus-standard#menu-standard-view",
+    "menus-standard#menu-standard-insert",
+    "menus-standard#menu-standard-format",
+    "menus-standard#menu-standard-bookmarks",
+    "menus-standard#menu-standard-go",
+    "menus-standard#application-windows-menu",
+    "menus-standard#menu-standard-help"
+   ],
+   "title": "Standard Menus",
+   "label": "4.4.",
+   "page": "menus-standard",
+   "parent": "menus"
+  },
+  "toolbars": {
+   "children": [
+    "toolbars-appearance",
+    "toolbars-controlling-display",
+    "toolbars-labels-tooltips"
+   ],
+   "title": "Toolbars",
+   "label": "5.",
+   "page": "toolbars",
+   "parent": "index"
+  },
+  "toolbars-appearance": {
+   "children": [
+    "toolbars-appearance#vertical-toolbars",
+    "toolbars-appearance#toolbars-media"
+   ],
+   "title": "Appearance and Content",
+   "label": "5.1.",
+   "page": "toolbars-appearance",
+   "parent": "toolbars"
+  },
+  "toolbars-controlling-display": {
+   "children": [],
+   "title": "Controlling Display and Appearance",
+   "label": "5.2.",
+   "page": "toolbars-controlling-display",
+   "parent": "toolbars"
+  },
+  "toolbars-labels-tooltips": {
+   "children": [],
+   "title": "Labels and Tooltips",
+   "label": "5.3.",
+   "page": "toolbars-labels-tooltips",
+   "parent": "toolbars"
+  },
+  "controls": {
+   "children": [
+    "controls-usage",
+    "controls-terminology",
+    "controls-sensitivity",
+    "controls-entry",
+    "controls-spin-boxes",
+    "controls-sliders",
+    "controls-buttons",
+    "controls-check-boxes",
+    "controls-radio-buttons",
+    "controls-toggle-buttons",
+    "controls-option-menus",
+    "controls-combo-boxes",
+    "controls-scrollbars",
+    "controls-lists",
+    "controls-trees",
+    "controls-notebooks",
+    "controls-progress-bars",
+    "controls-status-bars",
+    "controls-frames"
+   ],
+   "title": "Controls",
+   "label": "6.",
+   "page": "controls",
+   "parent": "index"
+  },
+  "controls-usage": {
+   "children": [],
+   "title": "Using Controls Effectively",
+   "label": "6.1.",
+   "page": "controls-usage",
+   "parent": "controls"
+  },
+  "controls-terminology": {
+   "children": [],
+   "title": "Terminology",
+   "label": "6.2.",
+   "page": "controls-terminology",
+   "parent": "controls"
+  },
+  "controls-sensitivity": {
+   "children": [
+    "controls-sensitivity#controls-locked"
+   ],
+   "title": "Sensitivity",
+   "label": "6.3.",
+   "page": "controls-sensitivity",
+   "parent": "controls"
+  },
+  "controls-entry": {
+   "children": [
+    "controls-entry#controls-text-return",
+    "controls-entry#controls-text-tab"
+   ],
+   "title": "Text Entry Fields",
+   "label": "6.4.",
+   "page": "controls-entry",
+   "parent": "controls"
+  },
+  "controls-spin-boxes": {
+   "children": [],
+   "title": "Spin Boxes",
+   "label": "6.5.",
+   "page": "controls-spin-boxes",
+   "parent": "controls"
+  },
+  "controls-sliders": {
+   "children": [],
+   "title": "Sliders",
+   "label": "6.6.",
+   "page": "controls-sliders",
+   "parent": "controls"
+  },
+  "controls-buttons": {
+   "children": [],
+   "title": "Buttons",
+   "label": "6.7.",
+   "page": "controls-buttons",
+   "parent": "controls"
+  },
+  "controls-check-boxes": {
+   "children": [],
+   "title": "Check Boxes",
+   "label": "6.8.",
+   "page": "controls-check-boxes",
+   "parent": "controls"
+  },
+  "controls-radio-buttons": {
+   "children": [],
+   "title": "Radio Buttons",
+   "label": "6.9.",
+   "page": "controls-radio-buttons",
+   "parent": "controls"
+  },
+  "controls-toggle-buttons": {
+   "children": [],
+   "title": "Toggle Buttons",
+   "label": "6.10.",
+   "page": "controls-toggle-buttons",
+   "parent": "controls"
+  },
+  "controls-option-menus": {
+   "children": [],
+   "title": "Drop-down Lists",
+   "label": "6.11.",
+   "page": "controls-option-menus",
+   "parent": "controls"
+  },
+  "controls-combo-boxes": {
+   "children": [],
+   "title": "Drop-down Combination Boxes",
+   "label": "6.12.",
+   "page": "controls-combo-boxes",
+   "parent": "controls"
+  },
+  "controls-scrollbars": {
+   "children": [],
+   "title": "Scrollbars",
+   "label": "6.13.",
+   "page": "controls-scrollbars",
+   "parent": "controls"
+  },
+  "controls-lists": {
+   "children": [
+    "controls-lists#controls-lists-sortable"
+   ],
+   "title": "Lists",
+   "label": "6.14.",
+   "page": "controls-lists",
+   "parent": "controls"
+  },
+  "controls-trees": {
+   "children": [
+    "controls-trees#controls-trees-sortable"
+   ],
+   "title": "Trees",
+   "label": "6.15.",
+   "page": "controls-trees",
+   "parent": "controls"
+  },
+  "controls-notebooks": {
+   "children": [
+    "controls-notebooks#controls-tab-status"
+   ],
+   "title": "Tabbed Notebooks",
+   "label": "6.16.",
+   "page": "controls-notebooks",
+   "parent": "controls"
+  },
+  "controls-progress-bars": {
+   "children": [
+    "controls-progress-bars#time-remaining",
+    "controls-progress-bars#typical-time",
+    "controls-progress-bars#indeterminate-progress"
+   ],
+   "title": "Progress Bars",
+   "label": "6.17.",
+   "page": "controls-progress-bars",
+   "parent": "controls"
+  },
+  "controls-status-bars": {
+   "children": [],
+   "title": "Statusbars",
+   "label": "6.18.",
+   "page": "controls-status-bars",
+   "parent": "controls"
+  },
+  "controls-frames": {
+   "children": [],
+   "title": "Frames and Separators",
+   "label": "6.19.",
+   "page": "controls-frames",
+   "parent": "controls"
+  },
+  "feedback": {
+   "children": [
+    "feedback-responsiveness",
+    "feedback-response-times",
+    "feedback-responding-to-user",
+    "feedback-types",
+    "feedback-choosing",
+    "feedback-interrupting"
+   ],
+   "title": "Feedback",
+   "label": "7.",
+   "page": "feedback",
+   "parent": "index"
+  },
+  "feedback-responsiveness": {
+   "children": [],
+   "title": "Characteristics of Responsive Applications",
+   "label": "7.1.",
+   "page": "feedback-responsiveness",
+   "parent": "feedback"
+  },
+  "feedback-response-times": {
+   "children": [],
+   "title": "Acceptable Response Times",
+   "label": "7.2.",
+   "page": "feedback-response-times",
+   "parent": "feedback"
+  },
+  "feedback-responding-to-user": {
+   "children": [],
+   "title": "Responding to User Requests",
+   "label": "7.3.",
+   "page": "feedback-responding-to-user",
+   "parent": "feedback"
+  },
+  "feedback-types": {
+   "children": [
+    "feedback-types#pointer-feedback",
+    "feedback-types#progress-animations"
+   ],
+   "title": "Types of Visual Feedback",
+   "label": "7.4.",
+   "page": "feedback-types",
+   "parent": "feedback"
+  },
+  "feedback-choosing": {
+   "children": [],
+   "title": "Choosing Appropriate Feedback",
+   "label": "7.5.",
+   "page": "feedback-choosing",
+   "parent": "feedback"
+  },
+  "feedback-interrupting": {
+   "children": [],
+   "title": "Allowing Interruptions",
+   "label": "7.6.",
+   "page": "feedback-interrupting",
+   "parent": "feedback"
+  },
+  "design": {
+   "children": [
+    "design-color",
+    "design-window",
+    "design-text-labels",
+    "design-fonts"
+   ],
+   "title": "Visual Design",
+   "label": "8.",
+   "page": "design",
+   "parent": "index"
+  },
+  "design-color": {
+   "children": [
+    "design-color#Palette",
+    "design-color#hsv"
+   ],
+   "title": "Color",
+   "label": "8.1.",
+   "page": "design-color",
+   "parent": "design"
+  },
+  "design-window": {
+   "children": [
+    "design-window#general",
+    "design-window#layout-dialogs",
+    "design-window#window-layout-spacing"
+   ],
+   "title": "Window Layout",
+   "label": "8.2.",
+   "page": "design-window",
+   "parent": "design"
+  },
+  "design-text-labels": {
+   "children": [
+    "design-text-labels#layout-label-position",
+    "design-text-labels#layout-capitalization"
+   ],
+   "title": "Text Labels",
+   "label": "8.3.",
+   "page": "design-text-labels",
+   "parent": "design"
+  },
+  "design-fonts": {
+   "children": [],
+   "title": "Fonts",
+   "label": "8.4.",
+   "page": "design-fonts",
+   "parent": "design"
+  },
+  "icons": {
+   "children": [
+    "icons-style",
+    "icons-types",
+    "icons-design",
+    "icons-design-accessible"
+   ],
+   "title": "Icons",
+   "label": "9.",
+   "page": "icons",
+   "parent": "index"
+  },
+  "icons-style": {
+   "children": [
+    "icons-style#icon_style_perspective",
+    "icons-style#icon_style_lighting",
+    "icons-style#icon_style_palette"
+   ],
+   "title": "Style",
+   "label": "9.1.",
+   "page": "icons-style",
+   "parent": "icons"
+  },
+  "icons-types": {
+   "children": [
+    "icons-types#document_icons",
+    "icons-types#application_icons",
+    "icons-types#toolbar_icons",
+    "icons-types#menu_icons"
+   ],
+   "title": "Kinds of Icons",
+   "label": "9.2.",
+   "page": "icons-types",
+   "parent": "icons"
+  },
+  "icons-design": {
+   "children": [
+    "icons-design#icon_design_process",
+    "icons-design#icon_problems"
+   ],
+   "title": "Designing Effective Icons",
+   "label": "9.3.",
+   "page": "icons-design",
+   "parent": "icons"
+  },
+  "icons-design-accessible": {
+   "children": [
+    "icons-design-accessible#icons-design-highcontrast",
+    "icons-design-accessible#icons-design-lowcontrast"
+   ],
+   "title": "Designing Accessible Icons",
+   "label": "9.4.",
+   "page": "icons-design-accessible",
+   "parent": "icons"
+  },
+  "input": {
+   "children": [
+    "input-mouse",
+    "input-keyboard"
+   ],
+   "title": "User Input",
+   "label": "10.",
+   "page": "input",
+   "parent": "index"
+  },
+  "input-mouse": {
+   "children": [
+    "input-mouse#mouse-buttons",
+    "input-mouse#selection",
+    "input-mouse#drag-drop",
+    "input-mouse#mouse-interaction-applets"
+   ],
+   "title": "Mouse Interaction",
+   "label": "10.1.",
+   "page": "input-mouse",
+   "parent": "input"
+  },
+  "input-keyboard": {
+   "children": [
+    "input-keyboard#keyboard-navigation",
+    "input-keyboard#choosing-access-keys",
+    "input-keyboard#shortcuts",
+    "input-keyboard#standard-shortcuts",
+    "input-keyboard#keynav-applets"
+   ],
+   "title": "Keyboard Interaction",
+   "label": "10.2.",
+   "page": "input-keyboard",
+   "parent": "input"
+  },
+  "language": {
+   "children": [
+    "language-labels",
+    "language-errors",
+    "language-help"
+   ],
+   "title": "Language",
+   "label": "11.",
+   "page": "language",
+   "parent": "index"
+  },
+  "language-labels": {
+   "children": [
+    "language-labels#language-controls",
+    "language-labels#tooltips",
+    "language-labels#menus"
+   ],
+   "title": "Labels",
+   "label": "11.1.",
+   "page": "language-labels",
+   "parent": "language"
+  },
+  "language-errors": {
+   "children": [],
+   "title": "Warning and Error Messages",
+   "label": "11.2.",
+   "page": "language-errors",
+   "parent": "language"
+  },
+  "language-help": {
+   "children": [],
+   "title": "Online Help",
+   "label": "11.3.",
+   "page": "language-help",
+   "parent": "language"
+  },
+  "reality-checks": {
+   "children": [
+    "checks-yourself",
+    "checks-other-people"
+   ],
+   "title": "Checklists",
+   "label": "12.",
+   "page": "reality-checks",
+   "parent": "index"
+  },
+  "checks-yourself": {
+   "children": [
+    "checks-yourself#before-you-start",
+    "checks-yourself#keyboard-access-and-focus",
+    "checks-yourself#theming-colors-and-contrast",
+    "checks-yourself#animation"
+   ],
+   "title": "Things You Can Do Yourself",
+   "label": "12.1.",
+   "page": "checks-yourself",
+   "parent": "reality-checks"
+  },
+  "checks-other-people": {
+   "children": [
+    "checks-other-people#get-early-feedback",
+    "checks-other-people#internationalization-and-localization"
+   ],
+   "title": "Things You Can Do With Other People",
+   "label": "12.2.",
+   "page": "checks-other-people",
+   "parent": "reality-checks"
+  },
+  "credits": {
+   "children": [
+    "credits-active-authors",
+    "credits-figures",
+    "credits-inactive-authors",
+    "credits-reviewers-contributors"
+   ],
+   "title": "Credit",
+   "label": "13.",
+   "page": "credits",
+   "parent": "index"
+  },
+  "credits-active-authors": {
+   "children": [],
+   "title": "Active Authors",
+   "label": "13.1.",
+   "page": "credits-active-authors",
+   "parent": "credits"
+  },
+  "credits-figures": {
+   "children": [],
+   "title": "Additional Illustrations",
+   "label": "13.2.",
+   "page": "credits-figures",
+   "parent": "credits"
+  },
+  "credits-inactive-authors": {
+   "children": [],
+   "title": "Retired/Inactive Authors",
+   "label": "13.3.",
+   "page": "credits-inactive-authors",
+   "parent": "credits"
+  },
+  "credits-reviewers-contributors": {
+   "children": [],
+   "title": "Reviewers and Contributors",
+   "label": "13.4.",
+   "page": "credits-reviewers-contributors",
+   "parent": "credits"
+  },
+  "bibliography": {
+   "children": [
+    "idp12689168",
+    "idp12763984",
+    "idp12806368"
+   ],
+   "title": "Bibliography",
+   "label": "",
+   "page": "bibliography",
+   "parent": "index"
+  },
+  "idp12689168": {
+   "children": [],
+   "title": "General Design",
+   "label": "",
+   "page": "idp12689168",
+   "parent": "bibliography"
+  },
+  "idp12763984": {
+   "children": [],
+   "title": "Graphical Design",
+   "label": "",
+   "page": "idp12763984",
+   "parent": "bibliography"
+  },
+  "idp12806368": {
+   "children": [],
+   "title": "Usability",
+   "label": "",
+   "page": "idp12806368",
+   "parent": "bibliography"
+  },
+  "principles-broad-userbase#accessibility": {
+   "children": [],
+   "title": "Accessibility",
+   "label": "1.2.1.",
+   "page": "principles-broad-userbase",
+   "anchor": "accessibility",
+   "parent": "principles-broad-userbase"
+  },
+  "principles-broad-userbase#internationalization": {
+   "children": [],
+   "title": "Internationalization and Localization",
+   "label": "1.2.2.",
+   "page": "principles-broad-userbase",
+   "anchor": "internationalization",
+   "parent": "principles-broad-userbase"
+  },
+  "desktop-application-menu#menu-item-names": {
+   "children": [
+    "desktop-application-menu#menu-item-functional-description",
+    "desktop-application-menu#only-put-useful-information-in-the-menu-name",
+    "desktop-application-menu#menu-name-formats"
+   ],
+   "title": "Menu Item Names",
+   "label": "2.1.1.",
+   "page": "desktop-application-menu",
+   "anchor": "menu-item-names",
+   "parent": "desktop-application-menu"
+  },
+  "desktop-application-menu#menu-item-functional-description": {
+   "children": [],
+   "title": "Include a functional description in the menu name",
+   "label": "2.1.1.1.",
+   "page": "desktop-application-menu",
+   "anchor": "menu-item-functional-description",
+   "parent": "desktop-application-menu#menu-item-names"
+  },
+  "desktop-application-menu#only-put-useful-information-in-the-menu-name": {
+   "children": [],
+   "title": "Only put useful information in the menu name",
+   "label": "2.1.1.2.",
+   "page": "desktop-application-menu",
+   "anchor": "only-put-useful-information-in-the-menu-name",
+   "parent": "desktop-application-menu#menu-item-names"
+  },
+  "desktop-application-menu#menu-name-formats": {
+   "children": [],
+   "title": "Menu name formats",
+   "label": "2.1.1.3.",
+   "page": "desktop-application-menu",
+   "anchor": "menu-name-formats",
+   "parent": "desktop-application-menu#menu-item-names"
+  },
+  "desktop-application-menu#menu-item-tooltips": {
+   "children": [],
+   "title": "Menu Item Tooltips",
+   "label": "2.1.2.",
+   "page": "desktop-application-menu",
+   "anchor": "menu-item-tooltips",
+   "parent": "desktop-application-menu"
+  },
+  "desktop-notification-area#desktop-notification-or-applet": {
+   "children": [],
+   "title": "Notification Area or Panel Applet?",
+   "label": "2.4.1.",
+   "page": "desktop-notification-area",
+   "anchor": "desktop-notification-or-applet",
+   "parent": "desktop-notification-area"
+  },
+  "desktop-notification-area#icon-appearance": {
+   "children": [],
+   "title": "Icon Appearance",
+   "label": "2.4.2.",
+   "page": "desktop-notification-area",
+   "anchor": "icon-appearance",
+   "parent": "desktop-notification-area"
+  },
+  "desktop-notification-area#notification-area-animation": {
+   "children": [],
+   "title": "Animation",
+   "label": "2.4.3.",
+   "page": "desktop-notification-area",
+   "anchor": "notification-area-animation",
+   "parent": "desktop-notification-area"
+  },
+  "desktop-notification-area#notification-icon-interaction": {
+   "children": [],
+   "title": "Interaction",
+   "label": "2.4.4.",
+   "page": "desktop-notification-area",
+   "anchor": "notification-icon-interaction",
+   "parent": "desktop-notification-area"
+  },
+  "windows-properties#window-props-titles": {
+   "children": [],
+   "title": "Titles",
+   "label": "3.1.1.",
+   "page": "windows-properties",
+   "anchor": "window-props-titles",
+   "parent": "windows-properties"
+  },
+  "windows-properties#window-props-borders": {
+   "children": [],
+   "title": "Borders and Window Commands",
+   "label": "3.1.2.",
+   "page": "windows-properties",
+   "anchor": "window-props-borders",
+   "parent": "windows-properties"
+  },
+  "windows-properties#window-props-modality": {
+   "children": [],
+   "title": "Modality",
+   "label": "3.1.3.",
+   "page": "windows-properties",
+   "anchor": "window-props-modality",
+   "parent": "windows-properties"
+  },
+  "windows-properties#window-props-focus": {
+   "children": [],
+   "title": "Focus",
+   "label": "3.1.4.",
+   "page": "windows-properties",
+   "anchor": "window-props-focus",
+   "parent": "windows-properties"
+  },
+  "windows-properties#windows-show-hide": {
+   "children": [],
+   "title": "Showing and Hiding Windows",
+   "label": "3.1.5.",
+   "page": "windows-properties",
+   "anchor": "windows-show-hide",
+   "parent": "windows-properties"
+  },
+  "windows-primary#primary-window-titles": {
+   "children": [],
+   "title": "Title",
+   "label": "3.2.1.",
+   "page": "windows-primary",
+   "anchor": "primary-window-titles",
+   "parent": "windows-primary"
+  },
+  "windows-primary#primary-window-commands": {
+   "children": [],
+   "title": "Window Commands",
+   "label": "3.2.2.",
+   "page": "windows-primary",
+   "anchor": "primary-window-commands",
+   "parent": "windows-primary"
+  },
+  "windows-primary#document-interface-types": {
+   "children": [
+    "windows-primary#sdi",
+    "windows-primary#mdi",
+    "windows-primary#csdi"
+   ],
+   "title": "Relation between Documents and Windows",
+   "label": "3.2.3.",
+   "page": "windows-primary",
+   "anchor": "document-interface-types",
+   "parent": "windows-primary"
+  },
+  "windows-primary#sdi": {
+   "children": [],
+   "title": "Single Document Interface (SDI)",
+   "label": "3.2.3.1.",
+   "page": "windows-primary",
+   "anchor": "sdi",
+   "parent": "windows-primary#document-interface-types"
+  },
+  "windows-primary#mdi": {
+   "children": [],
+   "title": "Multiple Document Interface (MDI)",
+   "label": "3.2.3.2.",
+   "page": "windows-primary",
+   "anchor": "mdi",
+   "parent": "windows-primary#document-interface-types"
+  },
+  "windows-primary#csdi": {
+   "children": [],
+   "title": "Controlled Single Document Interface (CSDI)",
+   "label": "3.2.3.3.",
+   "page": "windows-primary",
+   "anchor": "csdi",
+   "parent": "windows-primary#document-interface-types"
+  },
+  "windows-utility#windows-instant-apply": {
+   "children": [],
+   "title": "Instant apply windows",
+   "label": "3.3.1.",
+   "page": "windows-utility",
+   "anchor": "windows-instant-apply",
+   "parent": "windows-utility"
+  },
+  "windows-utility#windows-explicit-apply": {
+   "children": [],
+   "title": "Explicit apply windows",
+   "label": "3.3.2.",
+   "page": "windows-utility",
+   "anchor": "windows-explicit-apply",
+   "parent": "windows-utility"
+  },
+  "windows-utility#default-buttons": {
+   "children": [],
+   "title": "Default Buttons",
+   "label": "3.3.3.",
+   "page": "windows-utility",
+   "anchor": "default-buttons",
+   "parent": "windows-utility"
+  },
+  "windows-utility#property-windows": {
+   "children": [],
+   "title": "Property Windows",
+   "label": "3.3.4.",
+   "page": "windows-utility",
+   "anchor": "property-windows",
+   "parent": "windows-utility"
+  },
+  "windows-utility#preference-windows": {
+   "children": [
+    "windows-utility#preference-windows-overriding-colors"
+   ],
+   "title": "Preferences Windows",
+   "label": "3.3.5.",
+   "page": "windows-utility",
+   "anchor": "preference-windows",
+   "parent": "windows-utility"
+  },
+  "windows-utility#preference-windows-overriding-colors": {
+   "children": [],
+   "title": "Customizing Fonts and Colors",
+   "label": "3.3.5.1.",
+   "page": "windows-utility",
+   "anchor": "preference-windows-overriding-colors",
+   "parent": "windows-utility#preference-windows"
+  },
+  "windows-utility#toolbox-windows": {
+   "children": [
+    "windows-utility#toolbox_windows_categories"
+   ],
+   "title": "Toolboxes",
+   "label": "3.3.6.",
+   "page": "windows-utility",
+   "anchor": "toolbox-windows",
+   "parent": "windows-utility"
+  },
+  "windows-utility#toolbox_windows_categories": {
+   "children": [],
+   "title": "Toolbox Categories",
+   "label": "3.3.6.1.",
+   "page": "windows-utility",
+   "anchor": "toolbox_windows_categories",
+   "parent": "windows-utility#toolbox-windows"
+  },
+  "windows-alert#alert-text": {
+   "children": [],
+   "title": "Alert Text",
+   "label": "3.4.1.",
+   "page": "windows-alert",
+   "anchor": "alert-text",
+   "parent": "windows-alert"
+  },
+  "windows-alert#alert-button-order": {
+   "children": [],
+   "title": "Alert Buttons",
+   "label": "3.4.2.",
+   "page": "windows-alert",
+   "anchor": "alert-button-order",
+   "parent": "windows-alert"
+  },
+  "windows-alert#alert-spacing": {
+   "children": [],
+   "title": "Spacing and Positioning Inside Alerts",
+   "label": "3.4.3.",
+   "page": "windows-alert",
+   "anchor": "alert-spacing",
+   "parent": "windows-alert"
+  },
+  "windows-alert#alerts-information": {
+   "children": [],
+   "title": "Information Alerts",
+   "label": "3.4.4.",
+   "page": "windows-alert",
+   "anchor": "alerts-information",
+   "parent": "windows-alert"
+  },
+  "windows-alert#alerts-error": {
+   "children": [],
+   "title": "Error Alerts",
+   "label": "3.4.5.",
+   "page": "windows-alert",
+   "anchor": "alerts-error",
+   "parent": "windows-alert"
+  },
+  "windows-alert#alerts-confirmation": {
+   "children": [
+    "windows-alert#save-confirmation-alerts"
+   ],
+   "title": "Confirmation Alerts",
+   "label": "3.4.6.",
+   "page": "windows-alert",
+   "anchor": "alerts-confirmation",
+   "parent": "windows-alert"
+  },
+  "windows-alert#save-confirmation-alerts": {
+   "children": [],
+   "title": "Save Confirmation Alerts",
+   "label": "3.4.6.1.",
+   "page": "windows-alert",
+   "anchor": "save-confirmation-alerts",
+   "parent": "windows-alert#alerts-confirmation"
+  },
+  "windows-alert#alerts-authentication": {
+   "children": [],
+   "title": "Authentication Alerts",
+   "label": "3.4.7.",
+   "page": "windows-alert",
+   "anchor": "alerts-authentication",
+   "parent": "windows-alert"
+  },
+  "windows-progress#progress-window-checklists": {
+   "children": [],
+   "title": "Checklist Windows",
+   "label": "3.5.1.",
+   "page": "windows-progress",
+   "anchor": "progress-window-checklists",
+   "parent": "windows-progress"
+  },
+  "windows-dialog#dialog-buttons": {
+   "children": [],
+   "title": "Additional Buttons",
+   "label": "3.6.1.",
+   "page": "windows-dialog",
+   "anchor": "dialog-buttons",
+   "parent": "windows-dialog"
+  },
+  "windows-dialog#dialog-layout": {
+   "children": [],
+   "title": "Layout",
+   "label": "3.6.2.",
+   "page": "windows-dialog",
+   "anchor": "dialog-layout",
+   "parent": "windows-dialog"
+  },
+  "windows-dialog#common-dialogs": {
+   "children": [],
+   "title": "Common Dialogs",
+   "label": "3.6.3.",
+   "page": "windows-dialog",
+   "anchor": "common-dialogs",
+   "parent": "windows-dialog"
+  },
+  "windows-assistant#assistant-first-page": {
+   "children": [],
+   "title": "Introductory Page",
+   "label": "3.7.1.",
+   "page": "windows-assistant",
+   "anchor": "assistant-first-page",
+   "parent": "windows-assistant"
+  },
+  "windows-assistant#assistant-middle-page": {
+   "children": [],
+   "title": "Content Pages",
+   "label": "3.7.2.",
+   "page": "windows-assistant",
+   "anchor": "assistant-middle-page",
+   "parent": "windows-assistant"
+  },
+  "windows-assistant#assistant-last-page": {
+   "children": [],
+   "title": "Last Page",
+   "label": "3.7.3.",
+   "page": "windows-assistant",
+   "anchor": "assistant-last-page",
+   "parent": "windows-assistant"
+  },
+  "menus-types#menu-type-drop-down": {
+   "children": [],
+   "title": "Drop-down Menus",
+   "label": "4.2.1.",
+   "page": "menus-types",
+   "anchor": "menu-type-drop-down",
+   "parent": "menus-types"
+  },
+  "menus-types#menu-type-submenu": {
+   "children": [],
+   "title": "Submenus",
+   "label": "4.2.2.",
+   "page": "menus-types",
+   "anchor": "menu-type-submenu",
+   "parent": "menus-types"
+  },
+  "menus-types#menu-type-popup": {
+   "children": [],
+   "title": "Popup Menus",
+   "label": "4.2.3.",
+   "page": "menus-types",
+   "anchor": "menu-type-popup",
+   "parent": "menus-types"
+  },
+  "menus-design#menu-grouping": {
+   "children": [],
+   "title": "Grouping Menu Items",
+   "label": "4.3.1.",
+   "page": "menus-design",
+   "anchor": "menu-grouping",
+   "parent": "menus-design"
+  },
+  "menus-design#menu-item-types": {
+   "children": [
+    "menus-design#menu-item-type-command",
+    "menus-design#menu-item-type-mutable",
+    "menus-design#menu-item-type-check",
+    "menus-design#menu-item-type-radio"
+   ],
+   "title": "Types of menu item",
+   "label": "4.3.2.",
+   "page": "menus-design",
+   "anchor": "menu-item-types",
+   "parent": "menus-design"
+  },
+  "menus-design#menu-item-type-command": {
+   "children": [],
+   "title": "Command Items",
+   "label": "4.3.2.1.",
+   "page": "menus-design",
+   "anchor": "menu-item-type-command",
+   "parent": "menus-design#menu-item-types"
+  },
+  "menus-design#menu-item-type-mutable": {
+   "children": [],
+   "title": "Mutable Command Items",
+   "label": "4.3.2.2.",
+   "page": "menus-design",
+   "anchor": "menu-item-type-mutable",
+   "parent": "menus-design#menu-item-types"
+  },
+  "menus-design#menu-item-type-check": {
+   "children": [],
+   "title": "Checkbox Items",
+   "label": "4.3.2.3.",
+   "page": "menus-design",
+   "anchor": "menu-item-type-check",
+   "parent": "menus-design#menu-item-types"
+  },
+  "menus-design#menu-item-type-radio": {
+   "children": [],
+   "title": "Radio Button Items",
+   "label": "4.3.2.4.",
+   "page": "menus-design",
+   "anchor": "menu-item-type-radio",
+   "parent": "menus-design#menu-item-types"
+  },
+  "menus-standard#the-file-menu": {
+   "children": [
+    "menus-standard#creation-and-opening-operations",
+    "menus-standard#saved-state-operations",
+    "menus-standard#export-operations",
+    "menus-standard#file-properties",
+    "menus-standard#closing-operations"
+   ],
+   "title": "File",
+   "label": "4.4.1.",
+   "page": "menus-standard",
+   "anchor": "the-file-menu",
+   "parent": "menus-standard"
+  },
+  "menus-standard#creation-and-opening-operations": {
+   "children": [],
+   "title": "Creation and Opening Operations",
+   "label": "4.4.1.1.",
+   "page": "menus-standard",
+   "anchor": "creation-and-opening-operations",
+   "parent": "menus-standard#the-file-menu"
+  },
+  "menus-standard#saved-state-operations": {
+   "children": [],
+   "title": "Saved State Operations",
+   "label": "4.4.1.2.",
+   "page": "menus-standard",
+   "anchor": "saved-state-operations",
+   "parent": "menus-standard#the-file-menu"
+  },
+  "menus-standard#export-operations": {
+   "children": [],
+   "title": "Export Operations",
+   "label": "4.4.1.3.",
+   "page": "menus-standard",
+   "anchor": "export-operations",
+   "parent": "menus-standard#the-file-menu"
+  },
+  "menus-standard#file-properties": {
+   "children": [],
+   "title": "File Properties",
+   "label": "4.4.1.4.",
+   "page": "menus-standard",
+   "anchor": "file-properties",
+   "parent": "menus-standard#the-file-menu"
+  },
+  "menus-standard#closing-operations": {
+   "children": [],
+   "title": "Closing Operations",
+   "label": "4.4.1.5.",
+   "page": "menus-standard",
+   "anchor": "closing-operations",
+   "parent": "menus-standard#the-file-menu"
+  },
+  "menus-standard#menu-standard-edit": {
+   "children": [
+    "menus-standard#modification-history",
+    "menus-standard#manipulating-selected-data",
+    "menus-standard#searching-and-replacing",
+    "menus-standard#inserting-special-objects",
+    "menus-standard#user-preferences"
+   ],
+   "title": "Edit",
+   "label": "4.4.2.",
+   "page": "menus-standard",
+   "anchor": "menu-standard-edit",
+   "parent": "menus-standard"
+  },
+  "menus-standard#modification-history": {
+   "children": [],
+   "title": "Modification History",
+   "label": "4.4.2.1.",
+   "page": "menus-standard",
+   "anchor": "modification-history",
+   "parent": "menus-standard#menu-standard-edit"
+  },
+  "menus-standard#manipulating-selected-data": {
+   "children": [],
+   "title": "Manipulating Selected Data",
+   "label": "4.4.2.2.",
+   "page": "menus-standard",
+   "anchor": "manipulating-selected-data",
+   "parent": "menus-standard#menu-standard-edit"
+  },
+  "menus-standard#searching-and-replacing": {
+   "children": [],
+   "title": "Searching and Replacing",
+   "label": "4.4.2.3.",
+   "page": "menus-standard",
+   "anchor": "searching-and-replacing",
+   "parent": "menus-standard#menu-standard-edit"
+  },
+  "menus-standard#inserting-special-objects": {
+   "children": [],
+   "title": "Inserting Special Objects",
+   "label": "4.4.2.4.",
+   "page": "menus-standard",
+   "anchor": "inserting-special-objects",
+   "parent": "menus-standard#menu-standard-edit"
+  },
+  "menus-standard#user-preferences": {
+   "children": [],
+   "title": "User Preferences",
+   "label": "4.4.2.5.",
+   "page": "menus-standard",
+   "anchor": "user-preferences",
+   "parent": "menus-standard#menu-standard-edit"
+  },
+  "menus-standard#menu-standard-view": {
+   "children": [
+    "menus-standard#toolbar-and-statusbar",
+    "menus-standard#content-presentation"
+   ],
+   "title": "View",
+   "label": "4.4.3.",
+   "page": "menus-standard",
+   "anchor": "menu-standard-view",
+   "parent": "menus-standard"
+  },
+  "menus-standard#toolbar-and-statusbar": {
+   "children": [],
+   "title": "Toolbar and Statusbar",
+   "label": "4.4.3.1.",
+   "page": "menus-standard",
+   "anchor": "toolbar-and-statusbar",
+   "parent": "menus-standard#menu-standard-view"
+  },
+  "menus-standard#content-presentation": {
+   "children": [],
+   "title": "Content Presentation",
+   "label": "4.4.3.2.",
+   "page": "menus-standard",
+   "anchor": "content-presentation",
+   "parent": "menus-standard#menu-standard-view"
+  },
+  "menus-standard#menu-standard-insert": {
+   "children": [],
+   "title": "Insert",
+   "label": "4.4.4.",
+   "page": "menus-standard",
+   "anchor": "menu-standard-insert",
+   "parent": "menus-standard"
+  },
+  "menus-standard#menu-standard-format": {
+   "children": [],
+   "title": "Format",
+   "label": "4.4.5.",
+   "page": "menus-standard",
+   "anchor": "menu-standard-format",
+   "parent": "menus-standard"
+  },
+  "menus-standard#menu-standard-bookmarks": {
+   "children": [],
+   "title": "Bookmarks",
+   "label": "4.4.6.",
+   "page": "menus-standard",
+   "anchor": "menu-standard-bookmarks",
+   "parent": "menus-standard"
+  },
+  "menus-standard#menu-standard-go": {
+   "children": [],
+   "title": "Go",
+   "label": "4.4.7.",
+   "page": "menus-standard",
+   "anchor": "menu-standard-go",
+   "parent": "menus-standard"
+  },
+  "menus-standard#application-windows-menu": {
+   "children": [],
+   "title": "Windows",
+   "label": "4.4.8.",
+   "page": "menus-standard",
+   "anchor": "application-windows-menu",
+   "parent": "menus-standard"
+  },
+  "menus-standard#menu-standard-help": {
+   "children": [],
+   "title": "Help",
+   "label": "4.4.9.",
+   "page": "menus-standard",
+   "anchor": "menu-standard-help",
+   "parent": "menus-standard"
+  },
+  "toolbars-appearance#vertical-toolbars": {
+   "children": [],
+   "title": "Vertical Toolbars",
+   "label": "5.1.1.",
+   "page": "toolbars-appearance",
+   "anchor": "vertical-toolbars",
+   "parent": "toolbars-appearance"
+  },
+  "toolbars-appearance#toolbars-media": {
+   "children": [],
+   "title": "Media Player Toolbars",
+   "label": "5.1.2.",
+   "page": "toolbars-appearance",
+   "anchor": "toolbars-media",
+   "parent": "toolbars-appearance"
+  },
+  "controls-sensitivity#controls-locked": {
+   "children": [],
+   "title": "Locked Controls",
+   "label": "6.3.1.",
+   "page": "controls-sensitivity",
+   "anchor": "controls-locked",
+   "parent": "controls-sensitivity"
+  },
+  "controls-entry#controls-text-return": {
+   "children": [],
+   "title": "Behavior of Return key",
+   "label": "6.4.1.",
+   "page": "controls-entry",
+   "anchor": "controls-text-return",
+   "parent": "controls-entry"
+  },
+  "controls-entry#controls-text-tab": {
+   "children": [],
+   "title": "Behavior of Tab key",
+   "label": "6.4.2.",
+   "page": "controls-entry",
+   "anchor": "controls-text-tab",
+   "parent": "controls-entry"
+  },
+  "controls-lists#controls-lists-sortable": {
+   "children": [],
+   "title": "Sortable Lists",
+   "label": "6.14.1.",
+   "page": "controls-lists",
+   "anchor": "controls-lists-sortable",
+   "parent": "controls-lists"
+  },
+  "controls-trees#controls-trees-sortable": {
+   "children": [],
+   "title": "Sortable Trees",
+   "label": "6.15.1.",
+   "page": "controls-trees",
+   "anchor": "controls-trees-sortable",
+   "parent": "controls-trees"
+  },
+  "controls-notebooks#controls-tab-status": {
+   "children": [],
+   "title": "Status Indicators",
+   "label": "6.16.1.",
+   "page": "controls-notebooks",
+   "anchor": "controls-tab-status",
+   "parent": "controls-notebooks"
+  },
+  "controls-progress-bars#time-remaining": {
+   "children": [],
+   "title": "Time-remaining Progress Indicator",
+   "label": "6.17.1.",
+   "page": "controls-progress-bars",
+   "anchor": "time-remaining",
+   "parent": "controls-progress-bars"
+  },
+  "controls-progress-bars#typical-time": {
+   "children": [],
+   "title": "Typical-time Progress Indicator",
+   "label": "6.17.2.",
+   "page": "controls-progress-bars",
+   "anchor": "typical-time",
+   "parent": "controls-progress-bars"
+  },
+  "controls-progress-bars#indeterminate-progress": {
+   "children": [],
+   "title": "Indeterminate-progress indicator",
+   "label": "6.17.3.",
+   "page": "controls-progress-bars",
+   "anchor": "indeterminate-progress",
+   "parent": "controls-progress-bars"
+  },
+  "feedback-types#pointer-feedback": {
+   "children": [],
+   "title": "Pointer Feedback",
+   "label": "7.4.1.",
+   "page": "feedback-types",
+   "anchor": "pointer-feedback",
+   "parent": "feedback-types"
+  },
+  "feedback-types#progress-animations": {
+   "children": [
+    "feedback-types#progress-bars",
+    "feedback-types#progress-checklists"
+   ],
+   "title": "Progress Animations",
+   "label": "7.4.2.",
+   "page": "feedback-types",
+   "anchor": "progress-animations",
+   "parent": "feedback-types"
+  },
+  "feedback-types#progress-bars": {
+   "children": [
+    "feedback-types#progress-windows-vs-status-bar"
+   ],
+   "title": "Progress Bars",
+   "label": "7.4.2.1.",
+   "page": "feedback-types",
+   "anchor": "progress-bars",
+   "parent": "feedback-types#progress-animations"
+  },
+  "feedback-types#progress-windows-vs-status-bar": {
+   "children": [],
+   "title": "Progress Windows vs. the Statusbar",
+   "label": "7.4.2.1.1.",
+   "page": "feedback-types",
+   "anchor": "progress-windows-vs-status-bar",
+   "parent": "feedback-types#progress-bars"
+  },
+  "feedback-types#progress-checklists": {
+   "children": [],
+   "title": "Checklist Windows",
+   "label": "7.4.2.2.",
+   "page": "feedback-types",
+   "anchor": "progress-checklists",
+   "parent": "feedback-types#progress-animations"
+  },
+  "design-color#Palette": {
+   "children": [],
+   "title": "Palette",
+   "label": "8.1.1.",
+   "page": "design-color",
+   "anchor": "Palette",
+   "parent": "design-color"
+  },
+  "design-color#hsv": {
+   "children": [],
+   "title": "Hue, Brightness, Contrast",
+   "label": "8.1.2.",
+   "page": "design-color",
+   "anchor": "hsv",
+   "parent": "design-color"
+  },
+  "design-window#general": {
+   "children": [],
+   "title": "General",
+   "label": "8.2.1.",
+   "page": "design-window",
+   "anchor": "general",
+   "parent": "design-window"
+  },
+  "design-window#layout-dialogs": {
+   "children": [],
+   "title": "Dialogs",
+   "label": "8.2.2.",
+   "page": "design-window",
+   "anchor": "layout-dialogs",
+   "parent": "design-window"
+  },
+  "design-window#window-layout-spacing": {
+   "children": [],
+   "title": "Spacing and Alignment",
+   "label": "8.2.3.",
+   "page": "design-window",
+   "anchor": "window-layout-spacing",
+   "parent": "design-window"
+  },
+  "design-text-labels#layout-label-position": {
+   "children": [],
+   "title": "Spacing and Alignment",
+   "label": "8.3.1.",
+   "page": "design-text-labels",
+   "anchor": "layout-label-position",
+   "parent": "design-text-labels"
+  },
+  "design-text-labels#layout-capitalization": {
+   "children": [],
+   "title": "Capitalization",
+   "label": "8.3.2.",
+   "page": "design-text-labels",
+   "anchor": "layout-capitalization",
+   "parent": "design-text-labels"
+  },
+  "icons-style#icon_style_perspective": {
+   "children": [],
+   "title": "Perspective",
+   "label": "9.1.1.",
+   "page": "icons-style",
+   "anchor": "icon_style_perspective",
+   "parent": "icons-style"
+  },
+  "icons-style#icon_style_lighting": {
+   "children": [],
+   "title": "Lighting",
+   "label": "9.1.2.",
+   "page": "icons-style",
+   "anchor": "icon_style_lighting",
+   "parent": "icons-style"
+  },
+  "icons-style#icon_style_palette": {
+   "children": [],
+   "title": "Palette",
+   "label": "9.1.3.",
+   "page": "icons-style",
+   "anchor": "icon_style_palette",
+   "parent": "icons-style"
+  },
+  "icons-types#document_icons": {
+   "children": [],
+   "title": "Document Icons",
+   "label": "9.2.1.",
+   "page": "icons-types",
+   "anchor": "document_icons",
+   "parent": "icons-types"
+  },
+  "icons-types#application_icons": {
+   "children": [],
+   "title": "Application Icons",
+   "label": "9.2.2.",
+   "page": "icons-types",
+   "anchor": "application_icons",
+   "parent": "icons-types"
+  },
+  "icons-types#toolbar_icons": {
+   "children": [],
+   "title": "Toolbar Icons",
+   "label": "9.2.3.",
+   "page": "icons-types",
+   "anchor": "toolbar_icons",
+   "parent": "icons-types"
+  },
+  "icons-types#menu_icons": {
+   "children": [],
+   "title": "Menu Icons",
+   "label": "9.2.4.",
+   "page": "icons-types",
+   "anchor": "menu_icons",
+   "parent": "icons-types"
+  },
+  "icons-design#icon_design_process": {
+   "children": [],
+   "title": "Suggested Design Process For Toolbar and Menu Icons",
+   "label": "9.3.1.",
+   "page": "icons-design",
+   "anchor": "icon_design_process",
+   "parent": "icons-design"
+  },
+  "icons-design#icon_problems": {
+   "children": [],
+   "title": "Problems to Avoid",
+   "label": "9.3.2.",
+   "page": "icons-design",
+   "anchor": "icon_problems",
+   "parent": "icons-design"
+  },
+  "icons-design-accessible#icons-design-highcontrast": {
+   "children": [],
+   "title": "High Contrast Icons",
+   "label": "9.4.1.",
+   "page": "icons-design-accessible",
+   "anchor": "icons-design-highcontrast",
+   "parent": "icons-design-accessible"
+  },
+  "icons-design-accessible#icons-design-lowcontrast": {
+   "children": [],
+   "title": "Low Contrast Icons",
+   "label": "9.4.2.",
+   "page": "icons-design-accessible",
+   "anchor": "icons-design-lowcontrast",
+   "parent": "icons-design-accessible"
+  },
+  "input-mouse#mouse-buttons": {
+   "children": [],
+   "title": "Buttons",
+   "label": "10.1.1.",
+   "page": "input-mouse",
+   "anchor": "mouse-buttons",
+   "parent": "input-mouse"
+  },
+  "input-mouse#selection": {
+   "children": [
+    "input-mouse#mouse-keyboard-equivalents",
+    "input-mouse#bounding-box-selection"
+   ],
+   "title": "Selecting Objects",
+   "label": "10.1.2.",
+   "page": "input-mouse",
+   "anchor": "selection",
+   "parent": "input-mouse"
+  },
+  "input-mouse#mouse-keyboard-equivalents": {
+   "children": [],
+   "title": "Mouse and keyboard equivalents",
+   "label": "10.1.2.1.",
+   "page": "input-mouse",
+   "anchor": "mouse-keyboard-equivalents",
+   "parent": "input-mouse#selection"
+  },
+  "input-mouse#bounding-box-selection": {
+   "children": [],
+   "title": "Bounding Box Selection",
+   "label": "10.1.2.2.",
+   "page": "input-mouse",
+   "anchor": "bounding-box-selection",
+   "parent": "input-mouse#selection"
+  },
+  "input-mouse#drag-drop": {
+   "children": [
+    "input-mouse#drag-drop-override",
+    "input-mouse#drag-drop-pointers"
+   ],
+   "title": "Drag and Drop",
+   "label": "10.1.3.",
+   "page": "input-mouse",
+   "anchor": "drag-drop",
+   "parent": "input-mouse"
+  },
+  "input-mouse#drag-drop-override": {
+   "children": [
+    "input-mouse#drag-drop-modifiers",
+    "input-mouse#drag-drop-query"
+   ],
+   "title": "Overriding drag and drop behavior",
+   "label": "10.1.3.1.",
+   "page": "input-mouse",
+   "anchor": "drag-drop-override",
+   "parent": "input-mouse#drag-drop"
+  },
+  "input-mouse#drag-drop-modifiers": {
+   "children": [],
+   "title": "Keyboard Modifiers",
+   "label": "10.1.3.1.1.",
+   "page": "input-mouse",
+   "anchor": "drag-drop-modifiers",
+   "parent": "input-mouse#drag-drop-override"
+  },
+  "input-mouse#drag-drop-query": {
+   "children": [],
+   "title": "Query Drag",
+   "label": "10.1.3.1.2.",
+   "page": "input-mouse",
+   "anchor": "drag-drop-query",
+   "parent": "input-mouse#drag-drop-override"
+  },
+  "input-mouse#drag-drop-pointers": {
+   "children": [],
+   "title": "Mouse Pointers to Use for Drag and Drop",
+   "label": "10.1.3.2.",
+   "page": "input-mouse",
+   "anchor": "drag-drop-pointers",
+   "parent": "input-mouse#drag-drop"
+  },
+  "input-mouse#mouse-interaction-applets": {
+   "children": [],
+   "title": "Mouse Interaction with Panel Applications (Applets)",
+   "label": "10.1.4.",
+   "page": "input-mouse",
+   "anchor": "mouse-interaction-applets",
+   "parent": "input-mouse"
+  },
+  "input-keyboard#keyboard-navigation": {
+   "children": [],
+   "title": "Keyboard Navigation",
+   "label": "10.2.1.",
+   "page": "input-keyboard",
+   "anchor": "keyboard-navigation",
+   "parent": "input-keyboard"
+  },
+  "input-keyboard#choosing-access-keys": {
+   "children": [],
+   "title": "Choosing Access Keys",
+   "label": "10.2.2.",
+   "page": "input-keyboard",
+   "anchor": "choosing-access-keys",
+   "parent": "input-keyboard"
+  },
+  "input-keyboard#shortcuts": {
+   "children": [],
+   "title": "Choosing Shortcut Keys",
+   "label": "10.2.3.",
+   "page": "input-keyboard",
+   "anchor": "shortcuts",
+   "parent": "input-keyboard"
+  },
+  "input-keyboard#standard-shortcuts": {
+   "children": [
+    "input-keyboard#window-manager-navigation",
+    "input-keyboard#widget-navigation",
+    "input-keyboard#additional-widget-navigation"
+   ],
+   "title": "Standard Application Shortcut Keys",
+   "label": "10.2.4.",
+   "page": "input-keyboard",
+   "anchor": "standard-shortcuts",
+   "parent": "input-keyboard"
+  },
+  "input-keyboard#window-manager-navigation": {
+   "children": [],
+   "title": "Standard Window Manager Shortcut Keys",
+   "label": "10.2.4.1.",
+   "page": "input-keyboard",
+   "anchor": "window-manager-navigation",
+   "parent": "input-keyboard#standard-shortcuts"
+  },
+  "input-keyboard#widget-navigation": {
+   "children": [],
+   "title": "Standard Widget Navigation Shortcut Keys",
+   "label": "10.2.4.2.",
+   "page": "input-keyboard",
+   "anchor": "widget-navigation",
+   "parent": "input-keyboard#standard-shortcuts"
+  },
+  "input-keyboard#additional-widget-navigation": {
+   "children": [],
+   "title": "Additional Widget Navigation Shortcut Keys",
+   "label": "10.2.4.3.",
+   "page": "input-keyboard",
+   "anchor": "additional-widget-navigation",
+   "parent": "input-keyboard#standard-shortcuts"
+  },
+  "input-keyboard#keynav-applets": {
+   "children": [],
+   "title": "Keyboard Interaction with Panel Applications (Applets)",
+   "label": "10.2.5.",
+   "page": "input-keyboard",
+   "anchor": "keynav-applets",
+   "parent": "input-keyboard"
+  },
+  "language-labels#language-controls": {
+   "children": [],
+   "title": "Controls",
+   "label": "11.1.1.",
+   "page": "language-labels",
+   "anchor": "language-controls",
+   "parent": "language-labels"
+  },
+  "language-labels#tooltips": {
+   "children": [
+    "language-labels#toolbar-tooltips",
+    "language-labels#application-tooltips"
+   ],
+   "title": "Tooltips",
+   "label": "11.1.2.",
+   "page": "language-labels",
+   "anchor": "tooltips",
+   "parent": "language-labels"
+  },
+  "language-labels#toolbar-tooltips": {
+   "children": [],
+   "title": "Toolbar Tooltips",
+   "label": "11.1.2.1.",
+   "page": "language-labels",
+   "anchor": "toolbar-tooltips",
+   "parent": "language-labels#tooltips"
+  },
+  "language-labels#application-tooltips": {
+   "children": [],
+   "title": "Application Tooltips",
+   "label": "11.1.2.2.",
+   "page": "language-labels",
+   "anchor": "application-tooltips",
+   "parent": "language-labels#tooltips"
+  },
+  "language-labels#menus": {
+   "children": [],
+   "title": "Menus",
+   "label": "11.1.3.",
+   "page": "language-labels",
+   "anchor": "menus",
+   "parent": "language-labels"
+  },
+  "checks-yourself#before-you-start": {
+   "children": [],
+   "title": "Before You Start",
+   "label": "12.1.1.",
+   "page": "checks-yourself",
+   "anchor": "before-you-start",
+   "parent": "checks-yourself"
+  },
+  "checks-yourself#keyboard-access-and-focus": {
+   "children": [],
+   "title": "Keyboard Access and Focus",
+   "label": "12.1.2.",
+   "page": "checks-yourself",
+   "anchor": "keyboard-access-and-focus",
+   "parent": "checks-yourself"
+  },
+  "checks-yourself#theming-colors-and-contrast": {
+   "children": [],
+   "title": "Theming, Colors and Contrast",
+   "label": "12.1.3.",
+   "page": "checks-yourself",
+   "anchor": "theming-colors-and-contrast",
+   "parent": "checks-yourself"
+  },
+  "checks-yourself#animation": {
+   "children": [],
+   "title": "Animation",
+   "label": "12.1.4.",
+   "page": "checks-yourself",
+   "anchor": "animation",
+   "parent": "checks-yourself"
+  },
+  "checks-other-people#get-early-feedback": {
+   "children": [],
+   "title": "Get Early Feedback",
+   "label": "12.2.1.",
+   "page": "checks-other-people",
+   "anchor": "get-early-feedback",
+   "parent": "checks-other-people"
+  },
+  "checks-other-people#internationalization-and-localization": {
+   "children": [],
+   "title": "Internationalization and Localization",
+   "label": "12.2.2.",
+   "page": "checks-other-people",
+   "anchor": "internationalization-and-localization",
+   "parent": "checks-other-people"
+  }
+ },
+ "order": [
+  "index-info",
+  "index",
+  "whatsnew",
+  "intro",
+  "principles",
+  "principles-people",
+  "principles-broad-userbase",
+  "principles-match",
+  "principles-consistency",
+  "principles-feedback",
+  "principles-simplicity",
+  "principles-user-control",
+  "principles-forgiveness",
+  "principles-direct-manipulation",
+  "desktop-integration",
+  "desktop-application-menu",
+  "gconf-keys",
+  "desktop-mimedatabase",
+  "desktop-notification-area",
+  "windows",
+  "windows-properties",
+  "windows-primary",
+  "windows-utility",
+  "windows-alert",
+  "windows-progress",
+  "windows-dialog",
+  "windows-assistant",
+  "menus",
+  "menus-menubar",
+  "menus-types",
+  "menus-design",
+  "menus-standard",
+  "toolbars",
+  "toolbars-appearance",
+  "toolbars-controlling-display",
+  "toolbars-labels-tooltips",
+  "controls",
+  "controls-usage",
+  "controls-terminology",
+  "controls-sensitivity",
+  "controls-entry",
+  "controls-spin-boxes",
+  "controls-sliders",
+  "controls-buttons",
+  "controls-check-boxes",
+  "controls-radio-buttons",
+  "controls-toggle-buttons",
+  "controls-option-menus",
+  "controls-combo-boxes",
+  "controls-scrollbars",
+  "controls-lists",
+  "controls-trees",
+  "controls-notebooks",
+  "controls-progress-bars",
+  "controls-status-bars",
+  "controls-frames",
+  "feedback",
+  "feedback-responsiveness",
+  "feedback-response-times",
+  "feedback-responding-to-user",
+  "feedback-types",
+  "feedback-choosing",
+  "feedback-interrupting",
+  "design",
+  "design-color",
+  "design-window",
+  "design-text-labels",
+  "design-fonts",
+  "icons",
+  "icons-style",
+  "icons-types",
+  "icons-design",
+  "icons-design-accessible",
+  "input",
+  "input-mouse",
+  "input-keyboard",
+  "language",
+  "language-labels",
+  "language-errors",
+  "language-help",
+  "reality-checks",
+  "checks-yourself",
+  "checks-other-people",
+  "credits",
+  "credits-active-authors",
+  "credits-figures",
+  "credits-inactive-authors",
+  "credits-reviewers-contributors",
+  "bibliography",
+  "idp12689168",
+  "idp12763984",
+  "idp12806368"
+ ],
+ "roots": [
+  "index-info",
+  "index"
+ ]
+}

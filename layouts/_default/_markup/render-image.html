@@ -1,0 +1,3 @@
+{{- /* SPDX-License-Identifier: MIT */ -}}
+{{- $img := printf "<img src=%q%s>" .Destination (cond (isset .Attributes "width") (printf " width=%q" (string .Attributes.width)) "") -}}
+{{- if .IsBlock }}<div class="mediaobject">{{ $img | safeHTML }}</div>{{ else }}{{ $img | safeHTML }}{{ end -}}

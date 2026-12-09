@@ -1,0 +1,64 @@
+/* SPDX-License-Identifier: MIT
+ * Copyright (c) 2026 Sean Davis
+ *
+ * Additions to docbook.css for the Hugo build. The page text is now written
+ * in Markdown, so paragraphs and lists no longer carry DocBook's "block" and
+ * "block-first" classes; these rules give them the spacing those classes did.
+ */
+
+/* Layout. The archived pages floated the sidebar after the content, which
+   pushed it below the text; place it beside the text instead, and drop the
+   gnome.org site chrome that no longer loads. */
+.page {
+  display: flex;
+  align-items: flex-start;
+  gap: 1em;
+}
+.page > .content { flex: 1 1 auto; min-width: 0; }
+.page > div.sidebar { float: none; flex: 0 0 12em; }
+
+/* Top-level paragraphs and lists: like p.para.block and div.block.list,
+   which have no .block ancestor, so they keep their top margin. */
+.division p,
+.division > ul:not(.linktrail), .division > ol, .division > dl,
+.block > ul, .block > ol, li > ul, li > ol { margin-top: 1em; }
+
+/* "First block" positions, where DocBook adds block-first inside a .block
+   container or list item. */
+.block > p:first-child, .block > ul:first-child, .block > ol:first-child,
+.title-formal + p, .title-formal + ul, .title-formal + ol,
+li > p:first-child, li > ul:first-child, li > ol:first-child,
+blockquote > p:first-child,
+td > p:first-child, th > p:first-child { margin-top: 0; }
+
+/* li.li-first */
+li:first-child { margin-top: 0; }
+
+/* Section spacing: div.division div.division (div.division ...) */
+div.header-2 { margin-top: 1.72em; }
+div.header-3, div.header-4 { margin-top: 1.44em; }
+
+/* Images. The archived pages used an HTML 4.01 Transitional doctype
+   ("almost standards" mode), where a line holding only an image gets no
+   space below it for descenders. Pages are now in standards mode, so lay
+   each image out as a block to match. Every div.mediaobject holds one image;
+   a Markdown table cell holds the bare <img> that was a div.mediaobject. */
+div.mediaobject > img, td > img:only-child, th > img:only-child { display: block; }
+
+/* The "About" box, a jQuery toggle in the archive. */
+details.docbook-legal-stuff { margin-top: 0.5em; max-width: 60em; }
+details.docbook-legal-stuff summary {
+  font-size: 1.17em;
+  font-weight: bold;
+  color: #3f3f3f;
+  cursor: pointer;
+}
+details.docbook-legal-stuff p { margin-top: 0.5em; }
+
+/* Narrow screens: sidebar below the text. */
+@media (max-width: 45em) {
+  .page { display: block; }
+  .page > div.sidebar { width: auto; margin-top: 1em; }
+  img { max-width: 100%; height: auto; }
+  div.table, div.figure { max-width: 100%; overflow-x: auto; }
+}

@@ -1,0 +1,9 @@
+{{- /* SPDX-License-Identifier: MIT */ -}}
+{{- /* Title of a figure, table, example, list or admonition. The label
+       ("Figure 6-9") is separated from the title by an em space. */ -}}
+{{- if .title -}}
+<div class="block block-first title title-formal"><span class="title"><span class="label">
+{{- with .label }}<em>{{ . }}</em>&#x2003;{{ end -}}
+</span>{{ .page.RenderString .title }}</span></div>
+
+{{- end -}}

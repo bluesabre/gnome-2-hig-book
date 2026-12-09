@@ -1,0 +1,3 @@
+{{- /* SPDX-License-Identifier: MIT */ -}}
+{{- /* A bibliography entry; its inline markup is kept as written. */ -}}
+<div class="bibliomixed block{{ if .Get "first" }} block-first{{ end }}"{{ with .Get "id" }} id="{{ . }}"{{ end }}>{{ .Inner | strings.TrimSpace | .Page.RenderString }}</div>

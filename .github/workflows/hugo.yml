@@ -1,0 +1,64 @@
+# SPDX-License-Identifier: MIT
+name: Build and deploy to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+  workflow_dispatch:
+
+env:
+  # Keep in step with .distrobox/setup.sh.
+  HUGO_VERSION: "0.160.1"
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Hugo
+        run: |
+          curl -fsSLO "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_Linux-64bit.tar.gz"
+          tar -xf "hugo_extended_${HUGO_VERSION}_Linux-64bit.tar.gz" hugo
+          sudo mv hugo /usr/local/bin/
+          hugo version
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Install verification dependencies
+        run: pip install beautifulsoup4 lxml
+
+      - name: Build
+        run: hugo --gc --minify
+
+      # Text, URLs and links must match the archived pages in original/.
+      - name: Verify against the archive
+        run: python3 tools/verify.py
+
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main'
+        with:
+          path: public
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

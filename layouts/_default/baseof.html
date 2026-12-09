@@ -1,0 +1,36 @@
+{{- /* SPDX-License-Identifier: MIT */ -}}
+{{- /* Served from the site root: docbook.css refers to admon-*.png relative to itself. */ -}}
+{{- $toc := hugo.Data.toc -}}
+{{- $key := .File.ContentBaseName -}}
+{{- if .IsHome }}{{ $key = "index" }}{{ end -}}
+{{- $idx := 0 -}}
+{{- range $i, $k := $toc.order }}{{ if eq $k $key }}{{ $idx = $i }}{{ end }}{{ end -}}
+{{- $prev := "" }}{{ $next := "" -}}
+{{- if gt $idx 0 }}{{ $prev = index $toc.order (sub $idx 1) }}{{ end -}}
+{{- if lt (add $idx 1) (len $toc.order) }}{{ $next = index $toc.order (add $idx 1) }}{{ end -}}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ .Title }}</title>
+{{- with $prev }}{{ $n := index $toc.nodes . }}
+<link rel="prev" href="{{ . }}.html" title="{{ $n.title }}">{{ end }}
+{{- with $next }}{{ $n := index $toc.nodes . }}
+<link rel="next" href="{{ . }}.html" title="{{ $n.title }}">{{ end }}
+<link rel="top" href="index.html" title="{{ (index $toc.nodes "index").title }}">
+<link rel="license" href="{{ site.Params.repo }}/blob/main/COPYING">
+{{- $css := slice (resources.Get "css/docbook.css") (resources.Get "css/site.css") | resources.Concat "hig.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+</head>
+<body>
+<div class="page">
+<main class="content">
+{{ block "main" . }}{{ end }}
+{{ partial "navbar.html" (dict "prev" $prev "next" $next "toc" $toc) }}
+{{ partial "about.html" . }}
+</main>
+{{ partial "sidebar.html" (dict "key" $key "toc" $toc) }}
+</div>
+</body>
+</html>

@@ -1,0 +1,5 @@
+{{- /* SPDX-License-Identifier: MIT */ -}}
+{{- /* A paragraph group with a run-in title. */ -}}
+<div class="block formalpara"{{ with .Get "id" }} id="{{ . }}"{{ end }}>
+{{- partial "formal-title.html" (dict "page" .Page "title" (.Get "title")) }}
+{{ .Inner | .Page.RenderString (dict "display" "block") }}</div>

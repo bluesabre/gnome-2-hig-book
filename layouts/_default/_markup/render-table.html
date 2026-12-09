@@ -1,0 +1,21 @@
+{{- /* SPDX-License-Identifier: MIT */ -}}
+{{- /* Rebuilds the DocBook table markup: column separators listed in the
+       colsep attribute, shading on alternate body rows, per-cell styles. */ -}}
+{{- $a := .Attributes -}}
+{{- $sep := slice }}{{ with $a.colsep }}{{ range split . "," }}{{ $sep = $sep | append (int .) }}{{ end }}{{ end -}}
+<table{{ with $a.class }} class="{{ . }}"{{ end }}{{ with $a.tablestyle }} style="{{ . | safeCSS }}"{{ end }}{{ with $a.summary }} summary="{{ . }}"{{ end }}>
+<thead>{{ range .THead }}<tr>
+{{- range $i, $c := . }}
+<th{{ if in $sep $i }} class="td-colsep"{{ end }}{{ with $a.thstyle }} style="{{ . | safeCSS }}"{{ end }}>{{ $c.Text }}</th>
+{{- end }}
+</tr>{{ end }}</thead>
+<tbody{{ with $a.tbodyvalign }} valign="{{ . }}"{{ end }}>
+{{- range $r, $row := .TBody }}
+<tr{{ if modBool $r 2 | not }} class="tr-shade"{{ end }}>
+{{- range $i, $c := $row }}
+<td{{ if in $sep $i }} class="td-colsep"{{ end }}{{ with $a.tdstyle }} style="{{ . | safeCSS }}"{{ end }}>{{ $c.Text }}</td>
+{{- end }}
+</tr>
+{{- end }}
+</tbody>
+</table>

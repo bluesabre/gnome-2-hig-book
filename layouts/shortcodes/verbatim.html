@@ -1,0 +1,4 @@
+{{- /* SPDX-License-Identifier: MIT */ -}}
+{{- /* A program listing or screen that contains markup, passed through. */ -}}
+{{- $c := .Get "class" -}}
+<div class="block {{ $c }} block-indent"><pre class="{{ $c }}">{{ .Inner | strings.TrimPrefix "\n" | strings.TrimSuffix "\n" | safeHTML }}</pre></div>

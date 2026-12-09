@@ -1,0 +1,34 @@
+# SPDX-License-Identifier: MIT
+baseURL = "https://bluesabre.github.io/gnome-2-hig-book/"
+languageCode = "en"
+title = "GNOME Human Interface Guidelines 2.2.1"
+# content/<page>.md is served as /<page>.html, the archive's original URLs.
+uglyURLs = true
+disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
+enableRobotsTXT = false
+
+[markup.goldmark.renderer]
+# Book text keeps DocBook inline markup (<span class="guibutton"> etc.).
+unsafe = true
+
+[markup.goldmark.extensions]
+# The text must render exactly as written: no smart quotes or dashes,
+# no auto-linking of bare URLs.
+linkify = false
+strikethrough = false
+
+[markup.goldmark.extensions.typographer]
+disable = true
+
+[markup.goldmark.parser]
+autoHeadingID = false
+wrapStandAloneImageWithinParagraph = false
+
+[markup.goldmark.parser.attribute]
+block = true
+title = true
+
+[params]
+modernizationYear = "2026"
+modernizationAuthor = "Sean Davis"
+repo = "https://github.com/bluesabre/gnome-2-hig-book"
