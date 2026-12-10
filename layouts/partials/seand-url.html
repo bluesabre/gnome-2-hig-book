@@ -1,0 +1,5 @@
+{{- /* SPDX-License-Identifier: MIT */ -}}
+{{- /* Builds a seand.xyz link with Plausible UTM tags.
+       Usage: {{ partial "seand-url.html" (dict "url" .URL "spot" "header") }}
+       `spot` becomes utm_content, so Plausible shows which link was clicked. */ -}}
+{{- return printf "%s?%s&utm_content=%s" .url site.Params.seandUTM .spot -}}

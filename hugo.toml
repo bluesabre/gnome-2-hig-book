@@ -45,6 +45,10 @@ repo = "https://github.com/bluesabre/gnome-2-hig-book"
 siteURL = "https://seand.xyz/"
 siteName = "Sean Davis"
 authorURL = "https://seand.xyz/authors/sean-davis/"
+# Added to every seand.xyz link (via layouts/partials/seand-url.html) so
+# Plausible there can attribute visits; each link also sets utm_content to its
+# spot. utm_campaign tells this book apart from the bluesabre.github.io home page.
+seandUTM = "utm_source=bluesabre.github.io&utm_medium=referral&utm_campaign=gnome-2-hig-book"
 
 # Navigation of seand.xyz, mirroring its config/_default/menus.en.toml.
 [menus]

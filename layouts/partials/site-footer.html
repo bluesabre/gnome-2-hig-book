@@ -3,10 +3,10 @@
        footer menu, social links, and a copyright line for this book. */ -}}
 <footer class="site-footer">
 <div class="site-footer-main site-container">
-<a class="site-brand" href="{{ site.Params.siteURL }}">{{ partial "site-logo.html" }}</a>
+<a class="site-brand" href="{{ partial "seand-url.html" (dict "url" site.Params.siteURL "spot" "footer-logo") }}">{{ partial "site-logo.html" }}</a>
 <ul class="site-footer-nav">
 {{- range site.Menus.footer }}
-<li><a href="{{ .URL }}">{{ .Name }}</a></li>
+<li><a href="{{ partial "seand-url.html" (dict "url" .URL "spot" "footer") }}">{{ .Name }}</a></li>
 {{- end }}
 </ul>
 <ul class="social-icons">
@@ -16,6 +16,6 @@
 </ul>
 </div>
 <div class="site-footer-legal">
-<p class="site-container">© {{ site.Params.modernizationYear }} <a href="{{ site.Params.authorURL }}">{{ site.Params.siteName }}</a> · HIG text © 2002-2010 Calum Benson, Adam Elman, Seth Nickell, colin z robertson, <a href="{{ site.Params.repo }}/blob/main/COPYING">GNU FDL</a></p>
+<p class="site-container">© {{ site.Params.modernizationYear }} <a href="{{ partial "seand-url.html" (dict "url" site.Params.authorURL "spot" "copyright") }}">{{ site.Params.siteName }}</a> · HIG text © 2002-2010 Calum Benson, Adam Elman, Seth Nickell, colin z robertson, <a href="{{ site.Params.repo }}/blob/main/COPYING">GNU FDL</a></p>
 </div>
 </footer>
