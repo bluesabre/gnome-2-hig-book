@@ -4,8 +4,15 @@ languageCode = "en"
 title = "GNOME Human Interface Guidelines 2.2.1"
 # content/<page>.md is served as /<page>.html, the archive's original URLs.
 uglyURLs = true
-disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
+disableKinds = ["taxonomy", "term", "RSS", "404"]
 enableRobotsTXT = false
+
+# public/sitemap.xml. bluesabre.github.io/sitemap.xml is a sitemap index that
+# lists it, and robots.txt at the host root points crawlers there. Pages carry
+# no dates, so no lastmod; changefreq and priority are ignored by crawlers.
+[sitemap]
+changeFreq = ""
+priority = -1
 
 [markup.goldmark.renderer]
 # Book text keeps DocBook inline markup (<span class="guibutton"> etc.).
