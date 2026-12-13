@@ -1,5 +1,6 @@
 ---
 title: "Parts of Windows and System Interaction"
+description: "Window titles, borders, window commands, modality, focus and showing and hiding windows in GNOME applications."
 url: "/windows-properties.html"
 division: "sect1"
 heading: "Parts of Windows and System Interaction"
@@ -13,7 +14,7 @@ anchor: "windows-properties"
 Give every window a title (with the exception of [alerts](windows-alert.html) and [toolboxes](windows-utility.html#toolbox-windows)). A good window title contains information that is relevant to the user, and distinguishes a particular window from other open windows. Omit information that does not assist in this selection, for example the application's version number or vendor name.
 
 {{< figure label="Figure 3-1" title=`Example of a window title` >}}
-![](images/windows-titlebar.png)
+![Example of a window title](images/windows-titlebar.png)
 {width="379"}
 {{< /figure >}}
 

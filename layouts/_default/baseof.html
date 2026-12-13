@@ -22,7 +22,17 @@
   document.documentElement.classList.toggle("dark", dark);
 })();
 </script>
-<title>{{ .Title }}{{ if not .IsHome }}{{ site.Params.titleSuffix }}{{ end }}</title>
+{{- $title := .Title }}
+{{- $long := printf "%s%s" .Title site.Params.titleSuffix }}
+{{- if and (not .IsHome) (le (strings.RuneCount $long) site.Params.titleMaxLength) }}{{ $title = $long }}{{ end }}
+<title>{{ $title }}</title>
+{{- /* The front matter's description, or else the page's first paragraph,
+       which skips the tables of contents, figure titles and tables before it. */}}
+{{- $desc := .Description }}
+{{- if not $desc }}{{ with index (findRE `(?s)<p[ >].*?</p>` .Content 1) 0 }}
+{{- $desc = . | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace | truncate 155 }}{{ end }}{{ end }}
+{{- with $desc }}{{ else }}{{ $desc = $long }}{{ end }}
+<meta name="description" content="{{ $desc }}">
 {{- with $prev }}{{ $n := index $toc.nodes . }}
 <link rel="prev" href="{{ . }}.html" title="{{ $n.title }}">{{ end }}
 {{- with $next }}{{ $n := index $toc.nodes . }}

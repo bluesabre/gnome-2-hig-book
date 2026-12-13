@@ -1,5 +1,6 @@
 ---
 title: "Types of Menu"
+description: "Guidelines for drop-down menus, submenus and popup menus in GNOME applications."
 url: "/menus-types.html"
 division: "sect1"
 heading: "Types of Menu"
@@ -11,7 +12,7 @@ anchor: "menus-types"
 ## 4.2.1. Drop-down Menus {#menu-type-drop-down}
 
 {{< figure id="drop-down-menu" label="Figure 4-2" title=`A typical drop-down menu` first=true >}}
-![](images/menus-dropdown.png)
+![A typical drop-down menu](images/menus-dropdown.png)
 {width="166"}
 {{< /figure >}}
 
@@ -28,7 +29,7 @@ A drop-down menu appears when the user clicks on its title in a menubar, or focu
 ## 4.2.2. Submenus {#menu-type-submenu}
 
 {{< figure id="submenu" label="Figure 4-3" title=`A drop-down menu with a submenu` first=true >}}
-![](images/menus-submenu.png)
+![A drop-down menu with a submenu](images/menus-submenu.png)
 {width="352"}
 {{< /figure >}}
 
@@ -43,7 +44,7 @@ A submenu appears when the user clicks its title, which is indicated by a small 
 ## 4.2.3. Popup Menus {#menu-type-popup}
 
 {{< figure id="popup-menu" label="Figure 4-4" title=`A popup menu for a mail folder` first=true >}}
-![](images/menus-popup.png)
+![A popup menu for a mail folder](images/menus-popup.png)
 {width="251"}
 {{< /figure >}}
 

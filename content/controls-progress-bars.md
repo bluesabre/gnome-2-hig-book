@@ -1,5 +1,6 @@
 ---
 title: "Progress Bars"
+description: "Time-remaining, typical-time and indeterminate progress bars: which to use and how to label them."
 url: "/controls-progress-bars.html"
 division: "sect1"
 heading: "Progress Bars"
@@ -22,7 +23,7 @@ You can use two main types of progress bars in your application— measured-prog
 An animation consisting of a bar whose changing length indicates how much time remains in an operation, and text stating how much time remains before the operation will be complete. Time-remaining bars are the most useful type of progress bar.
 
 {{< figure label="Figure 6-26" title=`A simple 'time remaining' progress bar` >}}
-![](images/controls-progress-time.png)
+![A simple 'time remaining' progress bar](images/controls-progress-time.png)
 {width="386"}
 {{< /figure >}}
 
@@ -33,7 +34,7 @@ Use a time-remaining bar if your application will display an initial estimate of
 A bar whose changing length indicates how much time remains if an operation takes as long as it typically does. Typical-time bars are the least precise type of measured-progress bar, but they are more useful than indeterminate-progress bars.
 
 {{< figure label="Figure 6-27" title=`A simple 'typical time remaining' progress bar` >}}
-![](images/controls-progress-typical.png)
+![A simple 'typical time remaining' progress bar](images/controls-progress-typical.png)
 {width="385"}
 {{< /figure >}}
 
@@ -46,7 +47,7 @@ If your application overestimates the completed amount of work, the length of th
 An animated bar indicating only that an operation is ongoing, not how long it will take. One example is the "throbber" in a web browser. Indeterminate-progress bars are the least precise type of progress bar.
 
 {{< figure label="Figure 6-28" title=`A simple 'indeterminate time' progress bar; the slider moves from left-to-right and back again until the operation is complete` >}}
-![](images/controls-progress-indeterminate.png)
+![A simple 'indeterminate time' progress bar; the slider moves from left-to-right and back again until the operation is complete](images/controls-progress-indeterminate.png)
 {width="409"}
 {{< /figure >}}
 

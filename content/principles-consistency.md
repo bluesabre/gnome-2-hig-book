@@ -1,5 +1,6 @@
 ---
 title: "Make Your Application Consistent"
+description: "Make your application consistent with itself and with other GNOME applications in appearance and behavior, so users can apply what they already know."
 url: "/principles-consistency.html"
 division: "sect1"
 heading: "Make Your Application Consistent"

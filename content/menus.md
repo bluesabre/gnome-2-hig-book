@@ -1,5 +1,6 @@
 ---
 title: "Menus"
+description: "How to design GNOME application menus: the menubar, types of menu, grouping and kinds of menu items, and standard menus."
 url: "/menus.html"
 division: "chapter"
 heading: "Menus"

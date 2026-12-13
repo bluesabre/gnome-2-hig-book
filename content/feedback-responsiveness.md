@@ -1,5 +1,6 @@
 ---
 title: "Characteristics of Responsive Applications"
+description: "Responsive applications give immediate feedback, handle queued requests sensibly and let users keep working during long operations."
 url: "/feedback-responsiveness.html"
 division: "sect1"
 heading: "Characteristics of Responsive Applications"

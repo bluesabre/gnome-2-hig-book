@@ -1,5 +1,6 @@
 ---
 title: "Text Entry Fields"
+description: "Guidelines for single and multi-line text entry fields: labels, validation, and the behavior of the Return and Tab keys."
 url: "/controls-entry.html"
 division: "sect1"
 heading: "Text Entry Fields"
@@ -9,7 +10,7 @@ anchor: "controls-entry"
 Text entry fields are used for entering one or more lines of plain text. In GTK 2, the [GtkEntry](http://developer.gnome.org/doc/API/2.0/gtk/gtkentry.html) control is used for single-line text entry, and [GtkTextView](http://developer.gnome.org/doc/API/2.0/gtk/gtktextview.html) for multiple-line text entry.
 
 {{< figure label="Figure 6-3" title=`Single and multi-line entry fields` >}}
-![](images/controls-text.png)
+![Single and multi-line entry fields](images/controls-text.png)
 {width="545"}
 {{< /figure >}}
 
@@ -27,14 +28,14 @@ Text entry fields are used for entering one or more lines of plain text. In GTK 
 - Provide a static text prompt for text boxes that require input in a particular format or in a particular unit of measurement. For example:
 
   {{< figure label="Figure 6-4" title=`Text entry field with static text prompt` >}}
-![](images/controls-text-prompt.png)
+![Text entry field with static text prompt](images/controls-text-prompt.png)
 {width="130"}
 {{< /figure >}}
 
 - Where possible, provide an additional or alternative control that limits the required input to the valid range. For example, provide a [spinbox](controls-spin-boxes.html) or [slider](controls-sliders.html) if the required input is one of a fixed range of integers, or provide access to a [GtkCalendar](http://developer.gnome.org/doc/API/2.0/gtk/gtkcalendar.html) control if the user has to enter a valid date:
 
   {{< figure label="Figure 6-5" title=`Text entry field requiring a date as input, with a button beside it to pop up a GtkCalendar control to simplify the task` >}}
-![](images/controls-text-choose.png)
+![Text entry field requiring a date as input, with a button beside it to pop up a GtkCalendar control to simplify the task](images/controls-text-choose.png)
 {width="298"}
 {{< /figure >}}
 

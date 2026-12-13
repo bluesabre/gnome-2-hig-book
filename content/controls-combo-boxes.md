@@ -1,5 +1,6 @@
 ---
 title: "Drop-down Combination Boxes"
+description: "Use a drop-down combination box only when users must be able to enter a value not already in the list of choices."
 url: "/controls-combo-boxes.html"
 division: "sect1"
 heading: "Drop-down Combination Boxes"
@@ -9,7 +10,7 @@ anchor: "controls-combo-boxes"
 Drop-down combination boxes combine a text entry field and a dropdown list of pre-defined values. Selecting one of the pre-defined values sets the entry field to that value.
 
 {{< figure label="Figure 6-18" title=`A drop-down combination box before and after its dropdown list is displayed` >}}
-![](images/controls-combo.png)
+![A drop-down combination box before and after its dropdown list is displayed](images/controls-combo.png)
 {width="304"}
 {{< /figure >}}
 

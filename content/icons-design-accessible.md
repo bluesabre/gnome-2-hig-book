@@ -1,5 +1,6 @@
 ---
 title: "Designing Accessible Icons"
+description: "How to design high contrast and low contrast icons for GNOME's accessible themes for users with visual impairments."
 url: "/icons-design-accessible.html"
 division: "sect1"
 heading: "Designing Accessible Icons"
@@ -34,22 +35,22 @@ High contrast icons are greatly simplified versions of an application's existing
 {{< table label="Table 9-3" title=`Simulation of low vision user viewing high contrast icons` >}}
 | Description | High Contrast Icon | Simulated Appearance |
 |---|---|---|
-| Book | ![](images/icons-hc-book.png) | ![](images/icons-hc-book-blur.png) |
-| CD-ROM | ![](images/icons-hc-cdrom.png) | ![](images/icons-hc-cdrom-blur.png) |
-| Copy | ![](images/icons-hc-copy.png) | ![](images/icons-hc-copy-blur.png) |
+| Book | ![Book high contrast icon](images/icons-hc-book.png) | ![Book high contrast icon as seen with low vision](images/icons-hc-book-blur.png) |
+| CD-ROM | ![CD-ROM high contrast icon](images/icons-hc-cdrom.png) | ![CD-ROM high contrast icon as seen with low vision](images/icons-hc-cdrom-blur.png) |
+| Copy | ![Copy high contrast icon](images/icons-hc-copy.png) | ![Copy high contrast icon as seen with low vision](images/icons-hc-copy-blur.png) |
 {tablestyle="border-bottom: solid 1px; border-top: solid 1px;" summary="Simulation of low vision user viewing high contrast icons" class="table-pgwide" thstyle="text-align: center;vertical-align: top;" tdstyle="text-align: center;vertical-align: top;"}
 {{< /table >}}
 
 If a regular icon uses a simple, straightforward metaphor the corresponding high contrast icon can often use the same metaphor. In many cases the same metaphor will need to be drawn differently to create a simplified high contrast icon.
 
 {{< figure label="Figure 9-14" title=`Simplified representation of metaphors for high contrast icons` >}}
-![](images/icons-hc-metaphors.png)
+![Simplified representation of metaphors for high contrast icons](images/icons-hc-metaphors.png)
 {{< /figure >}}
 
 High contrast icons are created in a vector drawing program. Black and white shapes are layered to create a simplified icon. The process feels like layering black and white pieces of construction paper, as if you were assembling a collage.
 
 {{< figure label="Figure 9-15" title=`Layered technique for high contrast icons` >}}
-![](images/icons-floppy-dissected.png)
+![Layered technique for high contrast icons](images/icons-floppy-dissected.png)
 {{< /figure >}}
 
 {{< admonition type="tip" title=`Reuse existing shapes` >}}
@@ -71,5 +72,5 @@ The goal of low contrast themes is to eliminate, as much as possible, light valu
 Low contrast icons are generated from the existing regular icons by adjusting the levels in GIMP. The Input Levels are set to 100, 1.25, 200 and the Output Levels are set to 100, 160, as shown in the Levels dialog below. Large numbers of regular icons can be quickly converted to low contrast by using GIMP's scripting facilities.
 
 {{< figure label="Figure 9-16" title=`Levels dialog in GIMP showing correct levels for generating low contrast icons` >}}
-![](images/icons-lowcontrast-levels.png)
+![Levels dialog in GIMP showing correct levels for generating low contrast icons](images/icons-lowcontrast-levels.png)
 {{< /figure >}}

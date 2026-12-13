@@ -1,5 +1,6 @@
 ---
 title: "GNOME Human Interface Guidelines 2.2.1"
+description: "Authorship, copyright and the GNU Free Documentation License terms of the GNOME Human Interface Guidelines 2.2.1."
 url: "/index-info.html"
 division: "bookinfo"
 heading: "GNOME Human Interface Guidelines 2.2.1"

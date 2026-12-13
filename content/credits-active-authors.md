@@ -1,5 +1,6 @@
 ---
 title: "Active Authors"
+description: "The active authors of the GNOME Human Interface Guidelines 2.2.1."
 url: "/credits-active-authors.html"
 division: "sect1"
 heading: "Active Authors"

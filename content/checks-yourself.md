@@ -1,5 +1,6 @@
 ---
 title: "Things You Can Do Yourself"
+description: "Usability checks you can do yourself: user scenarios, keyboard access and focus, theming, colors and contrast, and more."
 url: "/checks-yourself.html"
 division: "sect1"
 heading: "Things You Can Do Yourself"

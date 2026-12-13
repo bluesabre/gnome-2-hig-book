@@ -1,5 +1,6 @@
 ---
 title: "Things You Can Do With Other People"
+description: "Get early feedback by showing paper or Glade prototypes to other people, and get help with internationalization and localization."
 url: "/checks-other-people.html"
 division: "sect1"
 heading: "Things You Can Do With Other People"

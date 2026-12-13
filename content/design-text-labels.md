@@ -1,5 +1,6 @@
 ---
 title: "Text Labels"
+description: "How to position, space, align and capitalize text labels, so they are clear to everyone, including users of screen readers."
 url: "/design-text-labels.html"
 division: "sect1"
 heading: "Text Labels"
@@ -26,49 +27,49 @@ Use spacing and alignment of text uniformly throughout your application. A basic
 <td class="td-colsep" style="text-align: left;">Large Icons (file browser)</td>
 <td class="td-colsep" style="text-align: left;">Horizontally centered with and (6 pixels, if specification necessary)below large icon</td>
 <td style="text-align: center;vertical-align: middle;">
-<div class="mediaobject"><img src="images/visdes-large-icon-label.png"/></div>
+<div class="mediaobject"><img src="images/visdes-large-icon-label.png" alt="Label centered below a large icon"/></div>
 </td>
 </tr>
 <tr class="tr-shade">
 <td class="td-colsep" style="text-align: left;">Small icons (toolbar)</td>
 <td class="td-colsep" style="text-align: left;">Vertically centered with and (6 pixels, if specification necessary) to the right of small icons</td>
 <td style="text-align: center;vertical-align: middle;">
-<div class="mediaobject"><img src="images/visdes-small-icon-label.png"/></div>
+<div class="mediaobject"><img src="images/visdes-small-icon-label.png" alt="Label to the right of a small toolbar icon"/></div>
 </td>
 </tr>
 <tr>
 <td class="td-colsep" style="text-align: left;">List control label</td>
 <td class="td-colsep" style="text-align: left;">6 pixels above and horizontally left aligned with list control or 12 pixels to the left of and horizontally top aligned with list control</td>
 <td style="text-align: center;vertical-align: middle;">
-<div class="mediaobject"><img src="images/visdes-list-label.png"/></div>
+<div class="mediaobject"><img src="images/visdes-list-label.png" alt="Label above a list control"/></div>
 </td>
 </tr>
 <tr class="tr-shade">
 <td class="td-colsep" style="text-align: left;">Radio button and check box labels</td>
 <td class="td-colsep" style="text-align: left;">6 pixels to the right of and vertically center aligned with radio button</td>
 <td style="text-align: center;vertical-align: middle;">
-<div class="mediaobject"><img src="images/visdes-radiobutton-label.png"/></div>
+<div class="mediaobject"><img src="images/visdes-radiobutton-label.png" alt="Labels to the right of radio buttons and check boxes"/></div>
 </td>
 </tr>
 <tr>
 <td class="td-colsep" style="text-align: left;">Text field labels</td>
 <td class="td-colsep" style="text-align: left;">6 pixels to the left of and vertically center aligned with textfield control</td>
 <td style="text-align: center;vertical-align: middle;">
-<div class="mediaobject"><img src="images/visdes-textbox-label.png"/></div>
+<div class="mediaobject"><img src="images/visdes-textbox-label.png" alt="Label to the left of a text field"/></div>
 </td>
 </tr>
 <tr class="tr-shade">
 <td class="td-colsep" style="text-align: left;">Button labels</td>
 <td class="td-colsep" style="text-align: left;">12 pixels of padding to either side of centered text (and any accompanying graphic). If appearing in a group of buttons, longest button label sets button size, center all other button labels and accompanying graphics in same-sized buttons</td>
 <td style="text-align: center;vertical-align: middle;">
-<div class="mediaobject"><img src="images/visdes-button-label.png"/></div>
+<div class="mediaobject"><img src="images/visdes-button-label.png" alt="Button labels centered in same-sized buttons"/></div>
 </td>
 </tr>
 <tr>
 <td class="td-colsep" style="text-align: left;">Other component labels (e.g., spin boxes, text fields </td>
 <td class="td-colsep" style="text-align: left;">12 pixels between the longest text label and its associated component, all other text labels in component grouping left aligned with the longest label. All labels vertically center aligned with associated components</td>
 <td style="text-align: center;vertical-align: middle;">
-<div class="mediaobject"><img src="images/visdes-other-labels.png"/></div>
+<div class="mediaobject"><img src="images/visdes-other-labels.png" alt="Left-aligned labels beside spin boxes and text fields"/></div>
 </td>
 </tr>
 </tbody>

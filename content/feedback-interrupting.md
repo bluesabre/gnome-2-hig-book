@@ -1,5 +1,6 @@
 ---
 title: "Allowing Interruptions"
+description: "Let users stop long-running commands with a Stop or Cancel button or Esc, even when the command's effects cannot all be undone."
 url: "/feedback-interrupting.html"
 division: "sect1"
 heading: "Allowing Interruptions"

@@ -1,5 +1,6 @@
 ---
 title: "Keyboard Interaction"
+description: "Keyboard interaction in GNOME: navigation, choosing access and shortcut keys, and the standard application and window manager shortcuts."
 url: "/input-keyboard.html"
 division: "sect1"
 heading: "Keyboard Interaction"
@@ -15,7 +16,7 @@ A well-designed keyboard user interface plays a key role when you are designing 
 Make all mouse actions available from the keyboard, and include keyboard access to all toolbars, menus, links and buttons. Every function your application provides must be available using the keyboard alone. Hiding your mouse while you test your application is a great way to test this\!
 
 {{< figure label="Figure 10-4" title=`Dialog and menu, with some of their access and shortcut keys indicated` >}}
-![](images/input-accesskeys-shortcuts.png)
+![Dialog and menu, with some of their access and shortcut keys indicated](images/input-accesskeys-shortcuts.png)
 {width="497"}
 {{< /figure >}}
 

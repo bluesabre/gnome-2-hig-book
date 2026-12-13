@@ -1,5 +1,6 @@
 ---
 title: "Using the Status Notification Area"
+description: "When and how to use the panel's status notification area: icon appearance, animation and interaction, and when to use an applet instead."
 url: "/desktop-notification-area.html"
 division: "sect1"
 heading: "Using the Status Notification Area"

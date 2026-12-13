@@ -1,5 +1,6 @@
 ---
 title: "Scrollbars"
+description: "Show scrollbars only when needed, and use them to slide the view across a document or list too large for its viewer."
 url: "/controls-scrollbars.html"
 division: "sect1"
 heading: "Scrollbars"

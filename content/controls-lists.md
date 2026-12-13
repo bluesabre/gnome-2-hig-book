@@ -1,5 +1,6 @@
 ---
 title: "Lists"
+description: "Guidelines for list controls: labels, columns, selection, check box lists and sortable lists."
 url: "/controls-lists.html"
 division: "sect1"
 heading: "Lists"
@@ -9,7 +10,7 @@ anchor: "controls-lists"
 A list control allows the user to inspect, manipulate or select from a list of items. Lists may have one or more columns, and contain text, graphics, simple controls, or a combination of all three.
 
 {{< figure label="Figure 6-19" title=`A simple two column list` >}}
-![](images/controls-list.png)
+![A simple two column list](images/controls-list.png)
 {width="179"}
 {{< /figure >}}
 
@@ -34,7 +35,7 @@ A list control allows the user to inspect, manipulate or select from a list of i
 - Consider using a check box list for multiple-selection lists, as these make it more obvious that multiple selection is possible:
 
   {{< figure label="Figure 6-20" title=`A simple check box list` >}}
-![](images/controls-list-checkbox.png)
+![A simple check box list](images/controls-list-checkbox.png)
 {width="160"}
 {{< /figure >}}
 

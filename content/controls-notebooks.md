@@ -1,5 +1,6 @@
 ---
 title: "Tabbed Notebooks"
+description: "Use tabbed notebooks to show related information in one window: tab labels, the number of pages, and status indicators."
 url: "/controls-notebooks.html"
 division: "sect1"
 heading: "Tabbed Notebooks"
@@ -9,7 +10,7 @@ anchor: "controls-notebooks"
 A tabbed notebook control is a convenient way of presenting related information in the same window, without having to display it all at the same time. It is analagous to the divider tabs in a ring binder or a file cabinet.
 
 {{< figure label="Figure 6-23" title=`A typical notebook control with three tabs` >}}
-![](images/controls-notebook.png)
+![A typical notebook control with three tabs](images/controls-notebook.png)
 {width="341"}
 {{< /figure >}}
 
@@ -27,7 +28,7 @@ A tabbed notebook control is a convenient way of presenting related information 
 - Use tabs that are proportional to the width of their labels. Don't just set all the tabs to the same width, as this makes them harder to scan visually, and limits the number of tabs you can fit into the notebook without scrolling. For example:
 
   {{< figure label="Figure 6-24" title=`Fixed- and proportional-width tabs (preferred)` >}}
-![](images/controls-notebook-tabs.png)
+![Fixed- and proportional-width tabs (preferred)](images/controls-notebook-tabs.png)
 {width="475"}
 {{< /figure >}}
 
@@ -39,7 +40,7 @@ A tabbed notebook control is a convenient way of presenting related information 
 If you have more than about six tabs in a notebook, use a list control instead of tabs to switch between the pages of controls. For example:
 
 {{< figure id="controls-too-many-tabs" label="Figure 6-25" title=`Use of list control where there would be too many tabs to fit comfortably in a notebook` >}}
-![](images/controls-notebook-list.png)
+![Use of list control where there would be too many tabs to fit comfortably in a notebook](images/controls-notebook-list.png)
 {width="370"}
 {{< /figure >}}
 

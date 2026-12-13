@@ -1,5 +1,6 @@
 ---
 title: "Labels"
+description: "How to write clear, consistent and concise labels for controls, tooltips and menus."
 url: "/language-labels.html"
 division: "sect1"
 heading: "Labels"

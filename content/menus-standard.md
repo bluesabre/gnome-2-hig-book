@@ -1,5 +1,6 @@
 ---
 title: "Standard Menus"
+description: "The standard GNOME menus and items, from File, Edit and View to Help, with their labels, order, shortcuts and behavior."
 url: "/menus-standard.html"
 division: "sect1"
 heading: "Standard Menus"
@@ -16,7 +17,7 @@ This section details the most common menus, menu items and their behaviors. You 
 {{< /list >}}
 
 {{< figure id="generic-menu-bar" label="Figure 4-9" title=`A menubar showing all the standard menu titles in their correct order` >}}
-![](images/menus-application.png)
+![A menubar showing all the standard menu titles in their correct order](images/menus-application.png)
 {width="454"}
 {{< /figure >}}
 
@@ -31,7 +32,7 @@ The items on the <span class="guimenu">File</span> menu are generally ordered by
 If your application does not operate on documents, name this item for the type of object it displays. For example, many games should have a <span class="guimenu">Game</span> instead of a <span class="guimenu">File</span> menu. However, place the <span class="guimenuitem">Quit</span> menu item last on this menu nonetheless.
 
 {{< figure id="generic-file-menu" label="Figure 4-10" title=`A generic File menu` >}}
-![](images/menus-file.png)
+![A generic File menu](images/menus-file.png)
 {width="290"}
 {{< /figure >}}
 
@@ -181,7 +182,7 @@ The <span class="guimenu">Edit</span> menu contains items relating to editing bo
 - most applications already contain a suitable <span class="guimenu">Edit</span> menu.
 
 {{< figure id="generic-edit-menu" label="Figure 4-11" title=`A generic Edit menu` >}}
-![](images/menus-edit.png)
+![A generic Edit menu](images/menus-edit.png)
 {width="226"}
 {{< /figure >}}
 
@@ -265,7 +266,7 @@ If you have up to three types of object that can be inserted, add them as indivi
 The <span class="guimenu">View</span> menu contains only items that affect the user's view of the current document. Do not place any items on the <span class="guimenu">View</span> menu that affect the the content of the current document. (Exception: <span class="menuchoice"><span class="guimenu">View</span> ▸ <span class="guimenuitem">Reload</span></span> may change the current contents if, for example, the document is a webpage that has been recently updated on the server).
 
 {{< figure id="generic-view-menu" label="Figure 4-12" title=`A generic View menu` >}}
-![](images/menus-view.png)
+![A generic View menu](images/menus-view.png)
 {width="166"}
 {{< /figure >}}
 
@@ -358,7 +359,7 @@ The <span class="guimenu">View</span> menu contains only items that affect the u
 The <span class="guimenuitem">Insert</span> menu lists the type of special objects that can be inserted into the document at the current caret position, for example images, links, page breaks or GUI objects. Only provide this menu if you have more than about six types of object that can be inserted, otherwise place individual items for each type on the [<span class="guimenu">Edit</span> menu](menus-standard.html#menu-standard-edit).
 
 {{< figure id="generic-insert-menu" label="Figure 4-13" title=`A generic Insert menu` >}}
-![](images/menus-insert.png)
+![A generic Insert menu](images/menus-insert.png)
 {width="118"}
 {{< /figure >}}
 
@@ -387,7 +388,7 @@ A <span class="guimenu">Format</span> menu contains commands to change the visua
 The difference between these commands and those on the [<span class="guimenuitem">View</span> menu](menus-standard.html#menu-standard-view) is that changes made with Format commands are persistent and saved as part of the document, for example as HTML or RTF tags.
 
 {{< figure id="generic-format-menu" label="Figure 4-14" title=`A generic Format menu` >}}
-![](images/menus-format.png)
+![A generic Format menu](images/menus-format.png)
 {width="163"}
 {{< /figure >}}
 
@@ -418,7 +419,7 @@ Show icons for bookmark entries on the Bookmarks menu that indicate the type of 
 {{< /admonition >}}
 
 {{< figure id="generic-bookmarks-menu" label="Figure 4-15" title=`A generic Bookmarks menu` >}}
-![](images/menus-bookmarks.png)
+![A generic Bookmarks menu](images/menus-bookmarks.png)
 {width="190"}
 {{< /figure >}}
 
@@ -438,7 +439,7 @@ A <span class="guimenu">Go</span> menu provides commands for quickly navigating 
 The contents of the menu will vary depending on the type of application. Different standard menus are presented here for browser-based and document-based applications , but your application may require a combination of both.
 
 {{< figure id="generic-browser-go-menu" label="Figure 4-16" title=`A generic Go menu for a browser application` >}}
-![](images/menus-go-browser.png)
+![A generic Go menu for a browser application](images/menus-go-browser.png)
 {width="178"}
 {{< /figure >}}
 
@@ -454,7 +455,7 @@ The contents of the menu will vary depending on the type of application. Differe
 {{< /table >}}
 
 {{< figure id="generic-document-go-menu" label="Figure 4-17" title=`A generic Go menu for document-based applications` >}}
-![](images/menus-go-document.png)
+![A generic Go menu for document-based applications](images/menus-go-document.png)
 {width="206"}
 {{< /figure >}}
 
@@ -482,7 +483,7 @@ You may also label this menu <span class="guimenu"><span class="accel">D</span>o
 The last items on this menu are a numbered list of the application's primary windows, for example <span class="guimenuitem"><span class="accel">1</span>shoppinglist.abw</span>. Selecting one of these items raises the corresponding window.
 
 {{< figure id="generic-windows-menu" label="Figure 4-18" title=`A generic Windows menu` >}}
-![](images/menus-windows.png)
+![A generic Windows menu](images/menus-windows.png)
 {width="151"}
 {{< /figure >}}
 
@@ -522,7 +523,7 @@ The last items on this menu are a numbered list of the application's primary win
 The <span class="guimenu">Help</span> menu provides access to all online documentation for your application. This includes both the user guide, and the <span class="guimenuitem">About</span> window which includes a brief description of your application's functionality.
 
 {{< figure id="generic-help-menu" label="Figure 4-19" title=`A generic Help menu` >}}
-![](images/menus-help.png)
+![A generic Help menu](images/menus-help.png)
 {width="118"}
 {{< /figure >}}
 

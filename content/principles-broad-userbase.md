@@ -1,5 +1,6 @@
 ---
 title: "Don't Limit Your User Base"
+description: "Design for all your users, including people with disabilities and speakers of other languages: accessibility, internationalization and localization."
 url: "/principles-broad-userbase.html"
 division: "sect1"
 heading: "Don't Limit Your User Base"

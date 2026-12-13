@@ -1,5 +1,6 @@
 ---
 title: "Progress Windows"
+description: "When to use a progress window for operations that take more than a few seconds, how to design it, and checklist windows."
 url: "/windows-progress.html"
 division: "sect1"
 heading: "Progress Windows"
@@ -11,7 +12,7 @@ A progress window can be used to provide [feedback](feedback.html) during an ope
 A progress window should always appear as an independent window in a window list. If progress of a task makes a window temporarily unusable, do not present a modal dialog-like progress window in front of it. Instead, present progress somewhere in the original window, making all its other elements temporarily insensitive. This helps reduce visual clutter.
 
 {{< figure id="example-progress-figure" label="Figure 3-19" title=`An example of a progress window` >}}
-![](images/windows-progress.png)
+![An example of a progress window](images/windows-progress.png)
 {width="425"}
 {{< /figure >}}
 
@@ -33,7 +34,7 @@ Progress windows should be resizable if they contain non-static information the 
 {{< /list >}}
 
 {{< figure id="example-complex-progress-figure" label="Figure 3-20" title=`A progress window for a file copy operation` >}}
-![](images/windows-progress-copy-file.png)
+![A progress window for a file copy operation](images/windows-progress-copy-file.png)
 {width="408"}
 {{< /figure >}}
 
@@ -48,17 +49,17 @@ A personal firewall setup wizard might install the firewall package, add entries
 {{< /example >}}
 
 {{< figure id="example-checklist-start-figure" label="Figure 3-21" title=`An example checklist window (Ready to Start)` >}}
-![](images/windows-progress-checklist-start.png)
+![An example checklist window (Ready to Start)](images/windows-progress-checklist-start.png)
 {width="422"}
 {{< /figure >}}
 
 {{< figure id="example-checklist-in-progress-figure" label="Figure 3-22" title=`An example checklist window (In Progress)` >}}
-![](images/windows-progress-checklist.png)
+![An example checklist window (In Progress)](images/windows-progress-checklist.png)
 {width="336"}
 {{< /figure >}}
 
 {{< figure id="example-checklist-done-figure" label="Figure 3-23" title=`An example checklist window (Completed)` >}}
-![](images/windows-progress-checklist-done.png)
+![An example checklist window (Completed)](images/windows-progress-checklist-done.png)
 {width="356"}
 {{< /figure >}}
 

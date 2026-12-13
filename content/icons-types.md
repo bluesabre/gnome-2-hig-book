@@ -1,5 +1,6 @@
 ---
 title: "Kinds of Icons"
+description: "Sizes, perspective and light source for each kind of GNOME icon: object and document, application, toolbar and menu icons."
 url: "/icons-types.html"
 division: "sect1"
 heading: "Kinds of Icons"
@@ -22,7 +23,7 @@ anchor: "icons-types"
 <td class="td-colsep td-rowsep" style="text-align: center;">Table</td>
 <td class="td-rowsep" style="text-align: center;">Upper Left</td>
 <td class="td-rowsep" style="text-align: center;">
-<div class="mediaobject"><img src="images/icons-objects.png"/></div>
+<div class="mediaobject"><img src="images/icons-objects.png" alt="Example object and document icons"/></div>
 </td>
 </tr>
 <tr class="tr-shade">
@@ -31,7 +32,7 @@ anchor: "icons-types"
 <td class="td-colsep td-rowsep" style="text-align: center;">Table</td>
 <td class="td-rowsep" style="text-align: center;">Upper Left</td>
 <td class="td-rowsep" style="text-align: center;">
-<div class="mediaobject"><img src="images/icons-applications.png"/></div>
+<div class="mediaobject"><img src="images/icons-applications.png" alt="Example application icons"/></div>
 </td>
 </tr>
 <tr>
@@ -40,7 +41,7 @@ anchor: "icons-types"
 <td class="td-colsep td-rowsep" style="text-align: center;">Shelf</td>
 <td class="td-rowsep" style="text-align: center;">Overhead</td>
 <td class="td-rowsep" style="text-align: center;">
-<div class="mediaobject"><img src="images/icons-toolbar.png"/></div>
+<div class="mediaobject"><img src="images/icons-toolbar.png" alt="Example toolbar icons"/></div>
 </td>
 </tr>
 <tr class="tr-shade">
@@ -49,7 +50,7 @@ anchor: "icons-types"
 <td class="td-colsep" style="text-align: center;">Shelf</td>
 <td style="text-align: center;">Overhead</td>
 <td style="text-align: center;">
-<div class="mediaobject"><img src="images/icons-menu.png"/></div>
+<div class="mediaobject"><img src="images/icons-menu.png" alt="Example menu icons"/></div>
 </td>
 </tr>
 </tbody>

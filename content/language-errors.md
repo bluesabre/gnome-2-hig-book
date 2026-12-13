@@ -1,5 +1,6 @@
 ---
 title: "Warning and Error Messages"
+description: "A good warning or error message briefly describes the problem and lists ways to remedy it, in non-technical language."
 url: "/language-errors.html"
 division: "sect1"
 heading: "Warning and Error Messages"

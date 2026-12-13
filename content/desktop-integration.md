@@ -1,5 +1,6 @@
 ---
 title: "Desktop Integration"
+description: "The two parts of integrating an application with the GNOME desktop: the Applications menu, and the document type (MIME) database."
 url: "/desktop-integration.html"
 division: "chapter"
 heading: "Desktop Integration"

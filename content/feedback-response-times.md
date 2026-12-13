@@ -1,5 +1,6 @@
 ---
 title: "Acceptable Response Times"
+description: "The maximum acceptable response times for typical user interface events, from mouse clicks and key presses to saving files."
 url: "/feedback-response-times.html"
 division: "sect1"
 heading: "Acceptable Response Times"

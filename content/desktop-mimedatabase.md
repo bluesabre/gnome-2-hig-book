@@ -1,5 +1,6 @@
 ---
 title: "Mapping Document Types to Applications"
+description: "Register the document types your application can open in the MIME database, so the file manager and other applications can launch it."
 url: "/desktop-mimedatabase.html"
 division: "sect1"
 heading: "Mapping Document Types to Applications"

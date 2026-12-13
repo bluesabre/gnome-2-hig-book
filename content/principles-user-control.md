@@ -1,5 +1,6 @@
 ---
 title: "Put the User in Control"
+description: "Keep users in control: avoid modes, let them switch tasks at any time, and allow sensible customization without too many settings."
 url: "/principles-user-control.html"
 division: "sect1"
 heading: "Put the User in Control"

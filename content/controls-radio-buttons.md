@@ -1,5 +1,6 @@
 ---
 title: "Radio Buttons"
+description: "Use radio buttons in groups to choose one of a set of mutually exclusive options. Labels, layout and mixed states."
 url: "/controls-radio-buttons.html"
 division: "sect1"
 heading: "Radio Buttons"
@@ -9,7 +10,7 @@ anchor: "controls-radio-buttons"
 Radio buttons are used in groups to select from a mutually exclusive set of options. Only one radio button within a group may be set at any one time. As with check boxes, do not use radio buttons to initiate actions.
 
 {{< figure label="Figure 6-13" title=`A typical group of radio buttons` >}}
-![](images/controls-radio-buttons.png)
+![A typical group of radio buttons](images/controls-radio-buttons.png)
 {width="352"}
 {{< /figure >}}
 
@@ -29,7 +30,7 @@ Radio buttons are used in groups to select from a mutually exclusive set of opti
 - If the radio button represents a setting in a multiple selection that is set for some objects in the selection and unset for others, show the radio button in its mixed state. For example:
 
   {{< figure label="Figure 6-14" title=`Radio buttons (right) showing properties for a multiple selection of shapes in a drawing application (left)` >}}
-![](images/controls-radio-button-mixed.png)
+![Radio buttons (right) showing properties for a multiple selection of shapes in a drawing application (left)](images/controls-radio-button-mixed.png)
 {width="314"}
 {{< /figure >}}
 

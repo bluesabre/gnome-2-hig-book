@@ -1,5 +1,6 @@
 ---
 title: "Toolbars"
+description: "Toolbars give quick access to common functions. How to design them: appearance and content, labels, tooltips and display options."
 url: "/toolbars.html"
 division: "chapter"
 heading: "Toolbars"
@@ -9,7 +10,7 @@ anchor: "toolbars"
 A toolbar is a strip of controls that allows convenient access to commonly-used functions. Most toolbars only contain graphical buttons, but in more complex applications, other types of controls such as dropdown lists, can also be useful.
 
 {{< figure id="mail-toolbar-example" label="Figure 5-1" title=`Example toolbar from a simple mail application` >}}
-![](images/toolbars-mail.png)
+![Example toolbar from a simple mail application](images/toolbars-mail.png)
 {width="428"}
 {{< /figure >}}
 

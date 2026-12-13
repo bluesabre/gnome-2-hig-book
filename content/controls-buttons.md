@@ -1,5 +1,6 @@
 ---
 title: "Buttons"
+description: "How to label, size and lay out command buttons: imperative verbs, access keys, ellipses and the default button."
 url: "/controls-buttons.html"
 division: "sect1"
 heading: "Buttons"
@@ -9,7 +10,7 @@ anchor: "controls-buttons"
 A button initiates an action when the user clicks it.
 
 {{< figure label="Figure 6-9" title=`Typical buttons in a modal dialog` >}}
-![](images/controls-buttons.png)
+![Typical buttons in a modal dialog](images/controls-buttons.png)
 {width="190"}
 {{< /figure >}}
 

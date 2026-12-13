@@ -1,5 +1,6 @@
 ---
 title: "Language"
+description: "How to write the text in your application: labels, warning and error messages, and online help."
 url: "/language.html"
 division: "chapter"
 heading: "Language"

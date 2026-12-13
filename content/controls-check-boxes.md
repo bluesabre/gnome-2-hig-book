@@ -1,5 +1,6 @@
 ---
 title: "Check Boxes"
+description: "Use check boxes to show or change settings, not to start actions. Labels, grouping, layout and mixed states."
 url: "/controls-check-boxes.html"
 division: "sect1"
 heading: "Check Boxes"
@@ -9,7 +10,7 @@ anchor: "controls-check-boxes"
 Check boxes are used to show or change a setting. Its two states, set and unset, are shown by the presence or absence of a checkmark in the labelled box.
 
 {{< figure label="Figure 6-10" title=`A typical group of check boxes` >}}
-![](images/controls-check-boxes.png)
+![A typical group of check boxes](images/controls-check-boxes.png)
 {width="143"}
 {{< /figure >}}
 
@@ -25,7 +26,7 @@ Check boxes are used to show or change a setting. Its two states, set and unset,
 - Label check boxes to clearly indicate the effects of both their checked and unchecked states, for example, <span class="guilabel">Show icons in menus</span>. Where this proves difficult, consider using two radio buttons instead so both states can be given labels. For example:
 
   {{< figure label="Figure 6-11" title=`Ambiguous check box (top), radio buttons work better in this case (bottom)` >}}
-![](images/controls-check-box-ambiguous.png)
+![Ambiguous check box (top), radio buttons work better in this case (bottom)](images/controls-check-box-ambiguous.png)
 {width="279"}
 {{< /figure >}}
 
@@ -36,7 +37,7 @@ Check boxes are used to show or change a setting. Its two states, set and unset,
 - If the check box represents a setting in a multiple selection that is set for some objects in the selection and unset for others, show the check box in its mixed state. For example:
 
   {{< figure label="Figure 6-12" title=`Check boxes (right) showing properties for a multiple selection of files in Nautilus (left)` >}}
-![](images/controls-check-boxes-mixed.png)
+![Check boxes (right) showing properties for a multiple selection of files in Nautilus (left)](images/controls-check-boxes-mixed.png)
 {width="223"}
 {{< /figure >}}
 

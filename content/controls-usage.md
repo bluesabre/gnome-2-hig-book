@@ -1,5 +1,6 @@
 ---
 title: "Using Controls Effectively"
+description: "Use GNOME's standard controls appropriately and without changing their standard behavior, so users can predict what their actions will do."
 url: "/controls-usage.html"
 division: "sect1"
 heading: "Using Controls Effectively"

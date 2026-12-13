@@ -1,5 +1,6 @@
 ---
 title: "Designing Effective Icons"
+description: "How to design effective icons: functionally suggestive metaphors, distinct silhouettes, and mistakes such as text and extraneous detail."
 url: "/icons-design.html"
 division: "sect1"
 heading: "Designing Effective Icons"
@@ -15,11 +16,11 @@ Icons should be suggestive of the functionality with which they are associated. 
 {{< /formalpara >}}
 
   {{< figure label="Figure 9-3" title=`A functionally suggestive icon for a word processor` >}}
-![](images/icons-word-processor.png)
+![A functionally suggestive icon for a word processor](images/icons-word-processor.png)
 {{< /figure >}}
 
   {{< figure label="Figure 9-4" title=`A functionally suggestive icon for underline` >}}
-![](images/icons-underline-text.png)
+![A functionally suggestive icon for underline](images/icons-underline-text.png)
 {{< /figure >}}
 
 - <a id="icon_design_silhouettes"></a>
@@ -29,7 +30,7 @@ It is important to make it easy to visually distinguish icons that will be used 
 {{< /formalpara >}}
 
   {{< example label="Example 9-1" title=`Distinct silhouettes from the GNOME icon theme` >}}
-![](images/icons-silhouette.png)
+![Distinct silhouettes from the GNOME icon theme](images/icons-silhouette.png)
 {{< /example >}}
 
 {{< autotoc node="icons-design" >}}
@@ -40,51 +41,51 @@ For accessibility reasons, you should create high and low contrast and large pri
 
 1. Draw the basic outline as close to 48x48 pixels as possible:
 
-   ![](images/icon-design-process-1.png)
+   ![Step 1: basic outline of the icon](images/icon-design-process-1.png)
 
 2. Fill in with black and white to create detail. Do not add gratuities such as drop shadows or anti-aliasing:
 
-   ![](images/icon-design-process-2.png)
+   ![Step 2: outline filled in with black and white detail](images/icon-design-process-2.png)
 
 3. Use the finished image as the large print high contrast icon:
 
-   ![](images/icon-design-process-3.png)
+   ![Step 3: large print high contrast icon](images/icon-design-process-3.png)
 
 4. GNOME will automatically scale it down to create the 24x24 high contrast icon:
 
-   ![](images/icon-design-process-4.png)
+   ![Step 4: 24x24 high contrast icon, scaled automatically](images/icon-design-process-4.png)
 
 5. Or you may hand-create a 24x24 version, which will be superior in contrast and sharpness:
 
-   ![](images/icon-design-process-5.png)
+   ![Step 5: hand-made 24x24 high contrast icon](images/icon-design-process-5.png)
 
 6. Add color and anti-aliasing to the large print high contrast icon:
 
-   ![](images/icon-design-process-6.png)
+   ![Step 6: icon with color and anti-aliasing added](images/icon-design-process-6.png)
 
 7. Add gradients for a smooth, realistic effect:
 
-   ![](images/icon-design-process-7.png)
+   ![Step 7: icon with gradients added](images/icon-design-process-7.png)
 
 8. Add a drop shadow (120 degree global angle, 4 pixel distance, 4 pixel blur, 40% opacity), and use the finished image as the large print regular contrast icon:
 
-   ![](images/icon-design-process-8.png)
+   ![Step 8: large print regular contrast icon with drop shadow](images/icon-design-process-8.png)
 
 9. Now you should hand-create create a version of this icon at 24x24. Do *not* simply scale the larger icon, as this icon will be seen by the majority of users and the result of scaling would be less distinct:
 
-   ![](images/icon-design-process-9.png)
+   ![Step 9: hand-made 24x24 regular contrast icon](images/icon-design-process-9.png)
 
 10. Create a layer with the large print regular contrast icon's same outline and size then overlay that on the color icon. Give the overlay layer 40% opacity, and use the finished image as the large print low contrast icon:
 
-    ![](images/icon-design-process-10.png)
+    ![Step 10: large print low contrast icon](images/icon-design-process-10.png)
 
 11. GNOME will automatically scale it down to create the 24x24 low contrast icon:
 
-    ![](images/icon-design-process-11.png)
+    ![Step 11: 24x24 low contrast icon, scaled automatically](images/icon-design-process-11.png)
 
 12. Or you may hand-create a 24x24 version, which will be superior in contrast and sharpness:
 
-    ![](images/icon-design-process-12.png)
+    ![Step 12: hand-made 24x24 low contrast icon](images/icon-design-process-12.png)
 
 ## 9.3.2. Problems to Avoid {#icon_problems}
 
@@ -93,7 +94,7 @@ Some icons, such as the original Nautilus file manager icon, do not suggest the 
 {{< /formalpara >}}
 
   {{< figure label="Figure 9-5" title=`The original, name suggestive icon for Nautilus` >}}
-![](images/icons-nautilus.png)
+![The original, name suggestive icon for Nautilus](images/icons-nautilus.png)
 {{< /figure >}}
 
 - {{< formalpara title=`Do *not* include meaningful text in icons` >}}
@@ -101,7 +102,7 @@ Icons that contain the text of the program name in the icon. They effectively co
 {{< /formalpara >}}
 
   {{< figure label="Figure 9-6" title=`Text in the original GEdit icon` >}}
-![](images/icons-gedit.png)
+![Text in the original GEdit icon](images/icons-gedit.png)
 {{< /figure >}}
 
 - {{< formalpara title=`Do *not* rely on information your users will not have` >}}
@@ -111,7 +112,7 @@ Random icons appear to have no association with the application (except perhaps 
   The SodiPodi project logo is a squirrel, which is used as the application icon. However, because the logo has no obvious connection *to a user*, it is a poor icon. Make sure that you are not relying on information that users won't necessarily possess.
 
   {{< figure label="Figure 9-7" title=`A seemingly random icon for SodiPodi` >}}
-![](images/icons-sodipodi.png)
+![A seemingly random icon for SodiPodi](images/icons-sodipodi.png)
 {{< /figure >}}
 
 - <a id="icon_problems_extraneous_information"></a>
@@ -121,13 +122,13 @@ Remember that icons will often be viewed in a smaller form. Too much information
 {{< /formalpara >}}
 
   {{< figure label="Figure 9-8" title=`Extraneous information - the Evolution icon` >}}
-![](images/icons-evolution.png)
+![Extraneous information - the Evolution icon](images/icons-evolution.png)
 {{< /figure >}}
 
   This Gnumeric icon (below) is a great icon except for the introduction of extra visual noise. The extra sheet of paper with the 'g' on it behind the spreadsheet and chart adds no significant value to the icon and provides extra visual distraction. In this case the contribution of the extraneous element to the appearance of the icon is negative. Simple, well-balanced icons look more attractive than cluttered icons. An improved icon might contain only the spreadsheet and chart; larger because they can use all of the space in the icon, and hence more visually distinct.
 
   {{< figure label="Figure 9-9" title=`Extraneous information - the old Gnumeric icon` >}}
-![](images/icons-gnumeric.png)
+![Extraneous information - the old Gnumeric icon](images/icons-gnumeric.png)
 {{< /figure >}}
 
 - {{< formalpara title=`Do *not* include body parts in the icon` >}}
@@ -135,11 +136,11 @@ Because GNOME aims to be an international desktop, it needs to avoid imagery tha
 {{< /formalpara >}}
 
   {{< figure label="Figure 9-10" title=`Using body parts - the font selector icon` >}}
-![](images/icons-font-selection-poor.png)
+![Using body parts - the font selector icon](images/icons-font-selection-poor.png)
 {{< /figure >}}
 
   {{< figure label="Figure 9-11" title=`A better icon for the Font Selector` >}}
-![](images/icons-font-selection-good.png)
+![A better icon for the Font Selector](images/icons-font-selection-good.png)
 {{< /figure >}}
 
 - {{< formalpara title=`Do *not* base icons off word puns` >}}
@@ -147,7 +148,7 @@ This should be avoided for a couple reasons, the most obvious of which is that p
 {{< /formalpara >}}
 
   {{< figure label="Figure 9-12" title=`Word play - System Log Monitor icon` >}}
-![](images/icons-system-log.png)
+![Word play - System Log Monitor icon](images/icons-system-log.png)
 {{< /figure >}}
 
 - {{< formalpara title=`Do *not* employ violent imagery` >}}
@@ -155,5 +156,5 @@ Just as words like "kill" and "slay" are inappropriate in interfaces, violent or
 {{< /formalpara >}}
 
   {{< figure label="Figure 9-13" title=`Destructive-looking Shutdown icon` >}}
-![](images/icons-shut-down.png)
+![Destructive-looking Shutdown icon](images/icons-shut-down.png)
 {{< /figure >}}

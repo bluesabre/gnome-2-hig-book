@@ -1,5 +1,6 @@
 ---
 title: "Additional Illustrations"
+description: "The people who contributed additional illustrations to the GNOME Human Interface Guidelines."
 url: "/credits-figures.html"
 division: "sect1"
 heading: "Additional Illustrations"

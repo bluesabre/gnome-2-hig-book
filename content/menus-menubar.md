@@ -1,5 +1,6 @@
 ---
 title: "The Menubar"
+description: "The menubar of a primary window: always visible, keyboard-accessible, and offering every command in your application."
 url: "/menus-menubar.html"
 division: "sect1"
 heading: "The Menubar"
@@ -7,7 +8,7 @@ headingClass: "sect1 title"
 anchor: "menus-menubar"
 ---
 {{< figure id="example-menu-bar" label="Figure 4-1" title=`A typical menubar` first=true >}}
-![](images/menus-application.png)
+![A typical menubar](images/menus-application.png)
 {width="454"}
 {{< /figure >}}
 

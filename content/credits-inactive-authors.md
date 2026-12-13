@@ -1,5 +1,6 @@
 ---
 title: "Retired/Inactive Authors"
+description: "The retired and inactive authors of the GNOME Human Interface Guidelines."
 url: "/credits-inactive-authors.html"
 division: "sect1"
 heading: "Retired/Inactive Authors"

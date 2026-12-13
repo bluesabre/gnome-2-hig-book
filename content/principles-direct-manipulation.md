@@ -1,5 +1,6 @@
 ---
 title: "Provide Direct Manipulation"
+description: "Let users act on objects and data directly, such as by dragging, rather than through dialogs or explicit commands."
 url: "/principles-direct-manipulation.html"
 division: "sect1"
 heading: "Provide Direct Manipulation"

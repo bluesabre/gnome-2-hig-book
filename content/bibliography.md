@@ -1,5 +1,6 @@
 ---
 title: "Bibliography"
+description: "Books and online resources on usability, general design and graphical design for software engineers, designers and human factors specialists."
 url: "/bibliography.html"
 division: "bibliography"
 heading: "Bibliography"

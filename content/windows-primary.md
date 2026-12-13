@@ -1,5 +1,6 @@
 ---
 title: "Primary Windows"
+description: "Primary windows: titles, window commands, and single, multiple and controlled single document interfaces (SDI, MDI and CSDI)."
 url: "/windows-primary.html"
 division: "sect1"
 heading: "Primary Windows"
@@ -11,7 +12,7 @@ A primary window usually presents a view of the user's data, such as a text docu
 A primary window is always shown on the panel window list.
 
 {{< figure label="Figure 3-2" title=`A typical primary window (gedit)` >}}
-![](images/windows-primary.png)
+![A typical primary window (gedit)](images/windows-primary.png)
 {width="397"}
 {{< /figure >}}
 
@@ -81,7 +82,7 @@ Close, Maximize/Restore, Minimize, Roll-up/Unroll
 A single document interface places each document in its own primary window. Toolboxes and other utility windows may be shared between multiple SDI documents, but closing them should have no effect on the document windows. Use SDI for your GNOME application unless there is a compelling reason not to.
 
 {{< figure label="Figure 3-3" title=`A typical SDI application (Eye of GNOME)` >}}
-![](images/windows-sdi.png)
+![A typical SDI application (Eye of GNOME)](images/windows-sdi.png)
 {width="268"}
 {{< /figure >}}
 
@@ -90,7 +91,7 @@ A single document interface places each document in its own primary window. Tool
 A multiple document interface presents a paned, tabbed or similar presentation of two documents within a single window.
 
 {{< figure label="Figure 3-4" title=`A typical MDI application (gedit) showing three open documents on tabbed pages` >}}
-![](images/windows-mdi.png)
+![A typical MDI application (gedit) showing three open documents on tabbed pages](images/windows-mdi.png)
 {width="372"}
 {{< /figure >}}
 

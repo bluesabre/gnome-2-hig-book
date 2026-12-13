@@ -1,5 +1,6 @@
 ---
 title: "Placing Entries in the Applications Menu"
+description: "How to place your application in the GNOME Applications menu with a .desktop file: menu names, categories and tooltips."
 url: "/desktop-application-menu.html"
 division: "sect1"
 heading: "Placing Entries in the Applications Menu"
@@ -7,7 +8,7 @@ headingClass: "sect1 title"
 anchor: "desktop-application-menu"
 ---
 {{< figure label="Figure 2-1" title=`The Applications menu` first=true >}}
-![](images/desktop-applications-menu.png)
+![The Applications menu](images/desktop-applications-menu.png)
 {width="160"}
 {{< /figure >}}
 

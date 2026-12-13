@@ -1,5 +1,6 @@
 ---
 title: "Introduction"
+description: "Who the GNOME Human Interface Guidelines are for, and how following them makes applications easier to use and consistent with the GNOME desktop."
 url: "/intro.html"
 division: "preface"
 heading: "Introduction"

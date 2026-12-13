@@ -1,5 +1,6 @@
 ---
 title: "Create a Match Between Your Application and the Real World"
+description: "Use words, concepts and metaphors familiar to your users rather than terms from the underlying system, without taking metaphors too literally."
 url: "/principles-match.html"
 division: "sect1"
 heading: "Create a Match Between Your Application and the Real World"

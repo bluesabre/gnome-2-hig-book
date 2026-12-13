@@ -1,5 +1,6 @@
 ---
 title: "Online Help"
+description: "Online help is not covered in depth in the HIG. Where to find guidance on writing documentation for your GNOME application."
 url: "/language-help.html"
 division: "sect1"
 heading: "Online Help"

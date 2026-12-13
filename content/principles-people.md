@@ -1,5 +1,6 @@
 ---
 title: "Design for People"
+description: "Establish who your users are and what they want to do with your application before you start designing it."
 url: "/principles-people.html"
 division: "sect1"
 heading: "Design for People"

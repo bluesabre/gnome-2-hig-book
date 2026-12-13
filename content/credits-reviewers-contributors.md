@@ -1,5 +1,6 @@
 ---
 title: "Reviewers and Contributors"
+description: "The reviewers and contributors to the GNOME Human Interface Guidelines."
 url: "/credits-reviewers-contributors.html"
 division: "sect1"
 heading: "Reviewers and Contributors"

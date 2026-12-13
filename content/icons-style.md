@@ -1,5 +1,6 @@
 ---
 title: "Style"
+description: "The GNOME icon style: a soft, three-dimensional look with table and shelf perspectives, lighting from the upper left, and the GNOME palette."
 url: "/icons-style.html"
 division: "sect1"
 heading: "Style"
@@ -13,7 +14,7 @@ Components of an icon style can be broken down into several categories such as p
 {{< table label="Table 9-1" title=`A globe in different icon styles` >}}
 | Java Metal | MacOS/X Aqua | GNOME |
 |---|---|---|
-| ![](images/icons-style-java.png) | ![](images/icons-style-aqua.png) | ![](images/icons-style-gnome.png) |
+| ![Globe icon in the Java Metal style](images/icons-style-java.png) | ![Globe icon in the MacOS/X Aqua style](images/icons-style-aqua.png) | ![Globe icon in the GNOME style](images/icons-style-gnome.png) |
 {tablestyle="border-bottom: solid 1px; border-top: solid 1px;" summary="A globe in different icon styles" class="table-pgwide" thstyle="text-align: center;vertical-align: top;" tdstyle="text-align: center;vertical-align: middle;"}
 {{< /table >}}
 
@@ -26,7 +27,7 @@ Presents objects as if they were sitting on a table or desk in front of the user
 {{< /formalpara >}}
 
 {{< figure label="Figure 9-1" title=`Illustration of the table perspective` >}}
-![](images/icons-perspective-table.png)
+![Illustration of the table perspective](images/icons-perspective-table.png)
 {{< /figure >}}
 
 {{< formalpara title=`Shelf perspective` >}}
@@ -34,7 +35,7 @@ Presents objects as if they were propped up on a shelf at eye level. Make it loo
 {{< /formalpara >}}
 
 {{< figure label="Figure 9-2" title=`Illustration of the shelf perspective` >}}
-![](images/icons-perspective-shelf.png)
+![Illustration of the shelf perspective](images/icons-perspective-shelf.png)
 {{< /figure >}}
 
 ## 9.1.2. Lighting {#icon_style_lighting}

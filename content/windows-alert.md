@@ -1,5 +1,6 @@
 ---
 title: "Alerts"
+description: "How to design alerts: primary and secondary text, buttons, spacing, and information, error, confirmation and authentication alerts."
 url: "/windows-alert.html"
 division: "sect1"
 heading: "Alerts"
@@ -15,7 +16,7 @@ An alert should not appear in the panel window list unless it is, or may be, the
 Otherwise, an alert should be raised above the application when the application window itself is selected from the window list.
 
 {{< figure id="example-alert-figure" label="Figure 3-10" title=`An example of an alert` >}}
-![](images/windows-alert-information.png)
+![An information alert](images/windows-alert-information.png)
 {width="251"}
 {{< /figure >}}
 
@@ -44,7 +45,7 @@ An alert may contain both primary and secondary text. The primary text briefly s
 Make both the primary and secondary text selectable. This makes it easy for the user to copy and paste the text to another window, such as an email message.
 
 {{< figure id="alert-text-figure" label="Figure 3-11" title=`Primary and Secondary Text Placement` >}}
-![](images/windows-alert-text.png)
+![Primary and Secondary Text Placement](images/windows-alert-text.png)
 {width="446"}
 {{< /figure >}}
 
@@ -68,7 +69,7 @@ Secondary text provides a more in-depth description of the problem and suggested
 Give all alerts an affirmative button that dismisses the alert and performs the action suggested in the primary text. Provide a <span class="guibutton">Cancel</span> button for all alerts displayed in response to a user actions, such as <span class="guimenuitem">Quit</span>. If the alert warns of a technical problem or other situation that could result in data loss, provide a <span class="guibutton">Help</span> button that provides more information on the particular situation and explains the user's options. You may also provide buttons to perform alternate actions that provide another possible solution, fix potential problems, or launch related dialogs or programs.
 
 {{< figure id="alert-buttons-figure" label="Figure 3-12" title=`Button ordering and placement for alerts` >}}
-![](images/windows-alert-buttons.png)
+![Button ordering and placement for alerts](images/windows-alert-buttons.png)
 {width="425"}
 {{< /figure >}}
 
@@ -97,7 +98,7 @@ Extra buttons may be used to provide alternates to the primary action proposed b
 Using clear, consistent spacing in alerts makes the message easier to digest and the available responses more obvious.
 
 {{< figure id="alert-spacing-figure" label="Figure 3-13" title=`Spacing inside an alert` >}}
-![](images/windows-alert-spacing.png)
+![Spacing inside an alert](images/windows-alert-spacing.png)
 {width="530"}
 {{< /figure >}}
 
@@ -161,7 +162,7 @@ Create a new GtkDialog window specifying the number of buttons you wish the aler
 Use an information alert when the user must know the information presented before continuing, or has specifically requested the information. Present less important information by other means such as a statusbar message.
 
 {{< figure id="information-alert-figure" label="Figure 3-14" title=`An information alert` >}}
-![](images/windows-alert-information.png)
+![An information alert](images/windows-alert-information.png)
 {width="251"}
 {{< /figure >}}
 
@@ -180,7 +181,7 @@ Roll-up/Unroll, Minimize (if the alert has no parent window), Close
 Display an error alert when a user-requested operation cannot be sucessfully completed. Present errors caused by operations not requested by the user by another means, unless the error could result in data loss or other serious problems. For example, an error encountered during an email check initiated by the user clicking a toolbar button should present an error alert. However, an error encountered in an automated periodic email check would more appropriately report failure with a statusbar message.
 
 {{< figure id="error-alert-figure" label="Figure 3-15" title=`An error alert` >}}
-![](images/windows-alert-error.png)
+![An error alert](images/windows-alert-error.png)
 {width="287"}
 {{< /figure >}}
 
@@ -199,7 +200,7 @@ Roll-up/Unroll
 Present a confirmation alert when the user's command may destroy their data, create a security risk, or take more than 30 seconds of user effort to recover from if it was selected in error.
 
 {{< figure id="confirmation-alert-figure" label="Figure 3-16" title=`A confirmation alert` >}}
-![](images/windows-alert-confirmation.png)
+![A confirmation alert](images/windows-alert-confirmation.png)
 {{< /figure >}}
 
 {{< list kind="ul" title=`A confirmation alert...` >}}
@@ -220,7 +221,7 @@ Roll-up/Unroll
 Save confirmation alerts help ensure that users do not lose document changes when they close applications. This makes closing applications a less dangerous operation.
 
 {{< figure id="save-alert-figure" label="Figure 3-17" title=`A save confirmation alert` >}}
-![](images/windows-alert-save.png)
+![A save confirmation alert](images/windows-alert-save.png)
 {width="500"}
 {{< /figure >}}
 
@@ -247,7 +248,7 @@ When a confirmation alert is needed, present it immediately. If the user confirm
 Authentication alerts prompt the user for information necessary to gain access to protected resources, such as their username or password. Authentication alerts are a special kind of alert because they are both routine and largely unavoidable. Every attempt should be made to retain information entered into an authentication alert as long as is possible within security constraints.
 
 {{< figure id="authentication-alert-figure" label="Figure 3-18" title=`An authentication alert` >}}
-![](images/windows-alert-authentication.png)
+![An authentication alert](images/windows-alert-authentication.png)
 {width="460"}
 {{< /figure >}}
 

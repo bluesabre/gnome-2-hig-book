@@ -1,5 +1,6 @@
 ---
 title: "GConf Keys"
+description: "How to write short and long descriptions for GConf keys, with examples from gnome-terminal."
 url: "/gconf-keys.html"
 division: "sect1"
 heading: "GConf Keys"

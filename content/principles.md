@@ -1,5 +1,6 @@
 ---
 title: "Usability Principles"
+description: "The basic usability principles behind the GNOME HIG: design for people, consistency, feedback, simplicity, user control and forgiveness."
 url: "/principles.html"
 division: "chapter"
 heading: "Usability Principles"

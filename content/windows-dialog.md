@@ -1,5 +1,6 @@
 ---
 title: "Dialogs"
+description: "When to use a dialog, how to lay it out, which buttons to provide, and the common GTK dialogs to reuse."
 url: "/windows-dialog.html"
 division: "sect1"
 heading: "Dialogs"
@@ -11,7 +12,7 @@ A dialog provides an exchange of information, or dialog, between the user and th
 A dialog should not appear in the panel window list. Any open dialogs should be raised above the application when the application window itself is selected from the window list.
 
 {{< figure label="Figure 3-24" title=`An example of a dialog` >}}
-![](images/windows-dialog-tabbed.png)
+![An example of a dialog](images/windows-dialog-tabbed.png)
 {width="357"}
 {{< /figure >}}
 

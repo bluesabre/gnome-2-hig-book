@@ -1,5 +1,6 @@
 ---
 title: "Fonts"
+description: "Use only the fonts in the user's theme, at sizes relative to its default, and no more than two or three sizes and styles in one window."
 url: "/design-fonts.html"
 division: "sect1"
 heading: "Fonts"

@@ -1,5 +1,6 @@
 ---
 title: "Color"
+description: "How to use color in a GNOME user interface: the basic 32-color palette, and designing for color-blind and low-vision users."
 url: "/design-color.html"
 division: "sect1"
 heading: "Color"
@@ -22,28 +23,28 @@ However, color should always be regarded as a useful addition to your design, no
 A 32-color palette has been developed for the GNOME desktop. The palette may be downloaded from [http://developer.gnome.org/projects/gup/images/ximian-palette](http://developer.gnome.org/projects/gup/images/ximian-palette). To use it in The GIMP, save it to your <span class="filename">\~/.gimp\_1.2/palettes</span> folder, and restart The GIMP. A single, consistently-used palette helps give a unified look and feel to the desktop while minimizing visual distractions. If you need a color that is darker or lighter than the colors in this basic palette (e.g., for anti-aliasing), choose a color that is closest to the hue you need, then darken or lighten as required.
 
 {{< figure label="Figure 8-1" title=`The basic GNOME 32-color palette` >}}
-![](images/visdes-palette.png)
+![The basic GNOME 32-color palette](images/visdes-palette.png)
 {{< /figure >}}
 
 {{< table label="Table 8-1" title=`RGB and hexadecimal values for the basic palette` >}}
 | Color | Description | RGB | Hex | Color | Description | RGB | Hex |
 |---|---|---|---|---|---|---|---|
-| ![](images/visdes-palette-1.png) | Basic 3D Hilight | 234 232 227 | \#EAE8E3 | ![](images/visdes-palette-2.png) | Basic 3D Medium | 186 181 171 | \#BAB5AB |
-| ![](images/visdes-palette-3.png) | Basic 3D Dark | 128 125 116 | \#807D74 | ![](images/visdes-palette-4.png) | 3D Shadow | 86 82 72 | \#565248 |
-| ![](images/visdes-palette-5.png) | Green Hilight | 197 210 200 | \#C5D2C8 | ![](images/visdes-palette-6.png) | Green Medium | 131 166 127 | \#83A67F |
-| ![](images/visdes-palette-7.png) | Green Dark | 93 117 85 | \#5D7555 | ![](images/visdes-palette-8.png) | Green Shadow | 68 86 50 | \#445632 |
-| ![](images/visdes-palette-9.png) | Red Hilight | 224 182 175 | \#E0B6AF | ![](images/visdes-palette-10.png) | Red Medium | 193 102 90 | \#C1665A |
-| ![](images/visdes-palette-11.png) | Red Dark | 136 70 49 | \#884631 | ![](images/visdes-palette-12.png) | Red Shadow | 102 56 34 | \#663822 |
-| ![](images/visdes-palette-13.png) | Purple Hilight | 173 167 200 | \#ADA7C8 | ![](images/visdes-palette-14.png) | Purple Medium | 136 127 163 | \#887FA3 |
-| ![](images/visdes-palette-15.png) | Purple Dark | 98 91 129 | \#625B81 | ![](images/visdes-palette-16.png) | Purple Shadow | 73 64 102 | \#494066 |
-| ![](images/visdes-palette-17.png) | Blue Hilight | 157 184 210 | \#9DB8D2 | ![](images/visdes-palette-18.png) | Blue Medium | 117 144 174 | \#7590AE |
-| ![](images/visdes-palette-19.png) | Blue Dark | 75 105 131 | \#4B6983 | ![](images/visdes-palette-20.png) | Blue Shadow | 49 78 108 | \#314E6C |
-| ![](images/visdes-palette-21.png) | Face Skin Hilight | 239 224 205 | \#EFE0CD | ![](images/visdes-palette-22.png) | Face Skin Medium | 224 195 158 | \#E0C39E |
-| ![](images/visdes-palette-23.png) | Face Skin Dark | 179 145 105 | \#B39169 | ![](images/visdes-palette-24.png) | Face Skin Shadow | 130 102 71 | \#826647 |
-| ![](images/visdes-palette-25.png) | Accent Red | 223 66 30 | \#DF421E | ![](images/visdes-palette-26.png) | Accent Red Dark | 153 0 0 | \#990000 |
-| ![](images/visdes-palette-27.png) | Accent Yellow | 238 214 128 | \#EED680 | ![](images/visdes-palette-28.png) | Accent Yellow Dark | 209 148 12 | \#D1940C |
-| ![](images/visdes-palette-29.png) | Accent Green | 70 160 70 | \#46A046 | ![](images/visdes-palette-30.png) | Accent Green Dark | 38 199 38 | \#267726 |
-| ![](images/visdes-palette-31.png) | White | 255 255 255 | \#ffffff | ![](images/visdes-palette-32.png) | Black | 0 0 0 | \#000000 |
+| ![Basic 3D Hilight color swatch](images/visdes-palette-1.png) | Basic 3D Hilight | 234 232 227 | \#EAE8E3 | ![Basic 3D Medium color swatch](images/visdes-palette-2.png) | Basic 3D Medium | 186 181 171 | \#BAB5AB |
+| ![Basic 3D Dark color swatch](images/visdes-palette-3.png) | Basic 3D Dark | 128 125 116 | \#807D74 | ![3D Shadow color swatch](images/visdes-palette-4.png) | 3D Shadow | 86 82 72 | \#565248 |
+| ![Green Hilight color swatch](images/visdes-palette-5.png) | Green Hilight | 197 210 200 | \#C5D2C8 | ![Green Medium color swatch](images/visdes-palette-6.png) | Green Medium | 131 166 127 | \#83A67F |
+| ![Green Dark color swatch](images/visdes-palette-7.png) | Green Dark | 93 117 85 | \#5D7555 | ![Green Shadow color swatch](images/visdes-palette-8.png) | Green Shadow | 68 86 50 | \#445632 |
+| ![Red Hilight color swatch](images/visdes-palette-9.png) | Red Hilight | 224 182 175 | \#E0B6AF | ![Red Medium color swatch](images/visdes-palette-10.png) | Red Medium | 193 102 90 | \#C1665A |
+| ![Red Dark color swatch](images/visdes-palette-11.png) | Red Dark | 136 70 49 | \#884631 | ![Red Shadow color swatch](images/visdes-palette-12.png) | Red Shadow | 102 56 34 | \#663822 |
+| ![Purple Hilight color swatch](images/visdes-palette-13.png) | Purple Hilight | 173 167 200 | \#ADA7C8 | ![Purple Medium color swatch](images/visdes-palette-14.png) | Purple Medium | 136 127 163 | \#887FA3 |
+| ![Purple Dark color swatch](images/visdes-palette-15.png) | Purple Dark | 98 91 129 | \#625B81 | ![Purple Shadow color swatch](images/visdes-palette-16.png) | Purple Shadow | 73 64 102 | \#494066 |
+| ![Blue Hilight color swatch](images/visdes-palette-17.png) | Blue Hilight | 157 184 210 | \#9DB8D2 | ![Blue Medium color swatch](images/visdes-palette-18.png) | Blue Medium | 117 144 174 | \#7590AE |
+| ![Blue Dark color swatch](images/visdes-palette-19.png) | Blue Dark | 75 105 131 | \#4B6983 | ![Blue Shadow color swatch](images/visdes-palette-20.png) | Blue Shadow | 49 78 108 | \#314E6C |
+| ![Face Skin Hilight color swatch](images/visdes-palette-21.png) | Face Skin Hilight | 239 224 205 | \#EFE0CD | ![Face Skin Medium color swatch](images/visdes-palette-22.png) | Face Skin Medium | 224 195 158 | \#E0C39E |
+| ![Face Skin Dark color swatch](images/visdes-palette-23.png) | Face Skin Dark | 179 145 105 | \#B39169 | ![Face Skin Shadow color swatch](images/visdes-palette-24.png) | Face Skin Shadow | 130 102 71 | \#826647 |
+| ![Accent Red color swatch](images/visdes-palette-25.png) | Accent Red | 223 66 30 | \#DF421E | ![Accent Red Dark color swatch](images/visdes-palette-26.png) | Accent Red Dark | 153 0 0 | \#990000 |
+| ![Accent Yellow color swatch](images/visdes-palette-27.png) | Accent Yellow | 238 214 128 | \#EED680 | ![Accent Yellow Dark color swatch](images/visdes-palette-28.png) | Accent Yellow Dark | 209 148 12 | \#D1940C |
+| ![Accent Green color swatch](images/visdes-palette-29.png) | Accent Green | 70 160 70 | \#46A046 | ![Accent Green Dark color swatch](images/visdes-palette-30.png) | Accent Green Dark | 38 199 38 | \#267726 |
+| ![White color swatch](images/visdes-palette-31.png) | White | 255 255 255 | \#ffffff | ![Black color swatch](images/visdes-palette-32.png) | Black | 0 0 0 | \#000000 |
 {tablestyle="border: none;" summary="RGB and hexadecimal values for the basic palette" tbodyvalign="middle" colsep="0,1,2,3,4,5,6" thstyle="text-align: left;vertical-align: top;" tdstyle="text-align: left;vertical-align: middle;"}
 {{< /table >}}
 
@@ -59,13 +60,13 @@ A useful tool for reviewing information about color-blindness and checking legib
 {{< table >}}
 <table style="border: none;"><tbody valign="top"><tr>
 <td class="td-colsep" style="text-align: center;vertical-align: top;">
-<div class="mediaobject"><img src="images/visdes-colorblind-normal.png"/></div>
+<div class="mediaobject"><img src="images/visdes-colorblind-normal.png" alt="The earth as seen with normal color vision"/></div>
 </td>
 <td class="td-colsep" style="text-align: center;vertical-align: top;">
-<div class="mediaobject"><img src="images/visdes-colorblind-deutan.png"/></div>
+<div class="mediaobject"><img src="images/visdes-colorblind-deutan.png" alt="The earth as seen with deuteranopia"/></div>
 </td>
 <td style="text-align: center;vertical-align: top;">
-<div class="mediaobject"><img src="images/visdes-colorblind-tritan.png"/></div>
+<div class="mediaobject"><img src="images/visdes-colorblind-tritan.png" alt="The earth as seen with tritanopia"/></div>
 </td>
 </tr></tbody></table>
 {{< /table >}}

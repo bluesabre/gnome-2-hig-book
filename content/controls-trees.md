@@ -1,5 +1,6 @@
 ---
 title: "Trees"
+description: "When to use a tree control for hierarchical data, alternatives for novice users, and how to make trees sortable."
 url: "/controls-trees.html"
 division: "sect1"
 heading: "Trees"
@@ -13,7 +14,7 @@ Because of their complexity compared to other controls, novice and some intermed
 {{< /admonition >}}
 
 {{< figure label="Figure 6-21" title=`A simple tree control with one level of hierarchy` >}}
-![](images/controls-tree.png)
+![A simple tree control with one level of hierarchy](images/controls-tree.png)
 {width="343"}
 {{< /figure >}}
 
@@ -32,7 +33,7 @@ Because of their complexity compared to other controls, novice and some intermed
 - Consider using a check box tree for multiple-selection trees, as these make it more obvious that multiple selection is possible:
 
   {{< figure label="Figure 6-22" title=`A simple check box tree` >}}
-![](images/controls-tree-checkbox.png)
+![A simple check box tree](images/controls-tree-checkbox.png)
 {width="349"}
 {{< /figure >}}
 

@@ -1,5 +1,6 @@
 ---
 title: "Statusbars"
+description: "Use statusbars only in application or document windows, for brief status information. Simple and interactive statusbars."
 url: "/controls-status-bars.html"
 division: "sect1"
 heading: "Statusbars"
@@ -9,7 +10,7 @@ anchor: "controls-status-bars"
 A statusbar is an area at the bottom of a window that can be used to display brief information about the status of the application.
 
 {{< figure label="Figure 6-29" title=`A simple statusbar` >}}
-![](images/controls-status-bar.png)
+![A simple statusbar](images/controls-status-bar.png)
 {width="244"}
 {{< /figure >}}
 
@@ -37,7 +38,7 @@ A statusbar is an area at the bottom of a window that can be used to display bri
   In [Figure 6-30](controls-status-bars.html#status-bar-figure), the appearance indicates that the left area would respond to a double click (perhaps by saving the document), and the progress indicator on the right is non-interactive.
 
   {{< figure id="status-bar-figure" label="Figure 6-30" title=`An interactive statusbar` >}}
-![](images/controls-status-bar-interactive.png)
+![An interactive statusbar](images/controls-status-bar-interactive.png)
 {width="461"}
 {{< /figure >}}
 

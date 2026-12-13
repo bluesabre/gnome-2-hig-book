@@ -1,5 +1,6 @@
 ---
 title: "Credit"
+description: "Credits for the GNOME Human Interface Guidelines: active and retired authors, reviewers, contributors and illustrators."
 url: "/credits.html"
 division: "chapter"
 heading: "Credit"

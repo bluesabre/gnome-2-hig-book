@@ -36,8 +36,11 @@ block = true
 title = true
 
 [params]
-# Added to every page's <title> except the home page, whose title is the book's name.
+# Added to every page's <title> except the home page, whose title is the book's
+# name, and except where the result would be longer than titleMaxLength
+# characters, which search engines cut short.
 titleSuffix = " - GNOME HIG 2.2.1"
+titleMaxLength = 70
 modernizationYear = "2026"
 modernizationAuthor = "Sean Davis"
 repo = "https://github.com/bluesabre/gnome-2-hig-book"

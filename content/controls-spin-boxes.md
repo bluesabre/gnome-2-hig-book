@@ -1,5 +1,6 @@
 ---
 title: "Spin Boxes"
+description: "Use spin boxes for numerical input within a range of values, with arrow buttons that change the value by a fixed amount, and label them clearly."
 url: "/controls-spin-boxes.html"
 division: "sect1"
 heading: "Spin Boxes"
@@ -9,7 +10,7 @@ anchor: "controls-spin-boxes"
 A spin box is a text box that accepts a range of values. It incorporates two arrow buttons that allow the user to increase or decrease the current value by a fixed amount.
 
 {{< figure label="Figure 6-6" title=`Example of a spin box` >}}
-![](images/controls-spin-box.png)
+![Example of a spin box](images/controls-spin-box.png)
 {width="204"}
 {{< /figure >}}
 

@@ -1,5 +1,6 @@
 ---
 title: "Appearance and Content"
+description: "What to put on a toolbar and how it should look, including vertical toolbars and media player toolbars."
 url: "/toolbars-appearance.html"
 division: "sect1"
 heading: "Appearance and Content"

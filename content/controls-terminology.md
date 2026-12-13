@@ -1,5 +1,6 @@
 ---
 title: "Terminology"
+description: "Call controls by their specific names, such as buttons or menus, not \"widgets\", in your user interface and documentation."
 url: "/controls-terminology.html"
 division: "sect1"
 heading: "Terminology"

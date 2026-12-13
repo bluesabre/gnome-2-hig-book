@@ -1,5 +1,6 @@
 ---
 title: "Window Layout"
+description: "How to lay out windows and dialogs in GNOME: placement, spacing and alignment of labels, icons, controls and buttons."
 url: "/design-window.html"
 division: "sect1"
 heading: "Window Layout"
@@ -22,10 +23,10 @@ When a user is scanning a complex preferences dialog consisting of many labels a
 {{< table >}}
 <table style="border: none;"><tbody valign="top"><tr>
 <td class="td-colsep" style="text-align: center;vertical-align: top;">
-<div class="mediaobject"><img src="images/visdes-layout-poor.png"/></div>
+<div class="mediaobject"><img src="images/visdes-layout-poor.png" alt="A dialog with poor window layout"/></div>
 </td>
 <td style="text-align: center;vertical-align: top;">
-<div class="mediaobject"><img src="images/visdes-layout-good.png"/></div>
+<div class="mediaobject"><img src="images/visdes-layout-good.png" alt="The same dialog with improved window layout"/></div>
 </td>
 </tr></tbody></table>
 {{< /table >}}
@@ -40,7 +41,7 @@ Using frames with visible borders to separate groups within a window is deprecat
 Try to keep components consonant with each other in terms of size and alignment. This is particularly important within a group of controls, so that the user's ability to quickly scan information is not sacrificed. Minimize as much as possible the need for the user's eye to jump around when scanning a layout.
 
 {{< figure id="layout-callouts-figure" label="Figure 8-4" title=`Layout specifications` >}}
-![](images/visdes-layout-annotated.png)
+![Layout specifications](images/visdes-layout-annotated.png)
 {{< /figure >}}
 
 {{< list kind="ul" title=`Guidelines` >}}

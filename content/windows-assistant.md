@@ -1,5 +1,6 @@
 ---
 title: "Assistants"
+description: "Assistants guide users through a complex operation one step at a time: introductory, content and last pages."
 url: "/windows-assistant.html"
 division: "sect1"
 heading: "Assistants"
@@ -35,7 +36,7 @@ The first page provides the user with the "big picture". Place the title of the 
 {{< /formalpara >}}
 
 {{< figure label="Figure 3-25" title=`Example of the first page of an assistant` >}}
-![](images/windows-assistant-first-page.png)
+![Example of the first page of an assistant](images/windows-assistant-first-page.png)
 {width="502"}
 {{< /figure >}}
 

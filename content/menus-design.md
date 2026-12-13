@@ -1,5 +1,6 @@
 ---
 title: "Designing a Menu"
+description: "How to design a menu: grouping items with separators, and command, mutable command, check box and radio button items."
 url: "/menus-design.html"
 division: "sect1"
 heading: "Designing a Menu"
@@ -11,7 +12,7 @@ anchor: "menus-design"
 ## 4.3.1. Grouping Menu Items {#menu-grouping}
 
 {{< figure id="menu-separators" label="Figure 4-5" title=`Items grouped on a menu with separators` first=true >}}
-![](images/menus-dropdown.png)
+![Items grouped on a menu with separators](images/menus-dropdown.png)
 {width="166"}
 {{< /figure >}}
 
@@ -30,7 +31,7 @@ Menu separators are the horizontal dividing lines that visually separate groups 
 ### 4.3.2.1. Command Items {#menu-item-type-command}
 
 {{< figure id="command-items-figure" label="Figure 4-6" title=`A group of command items on a menu` first=true >}}
-![](images/menus-command-group.png)
+![A group of command items on a menu](images/menus-command-group.png)
 {width="253"}
 {{< /figure >}}
 
@@ -56,7 +57,7 @@ Note that mutable menu items can be problematic because the user never sees the 
 ### 4.3.2.3. Checkbox Items {#menu-item-type-check}
 
 {{< figure id="checkbox-items-figure" label="Figure 4-7" title=`A group of check box items on a menu` first=true >}}
-![](images/menus-checkbox-group.png)
+![A group of check box items on a menu](images/menus-checkbox-group.png)
 {width="231"}
 {{< /figure >}}
 
@@ -70,7 +71,7 @@ A check box menu item shows the current state of a two-state setting, and allows
 ### 4.3.2.4. Radio Button Items {#menu-item-type-radio}
 
 {{< figure id="radiobutton-items-figure" label="Figure 4-8" title=`A group of radiobutton items on a menu` first=true >}}
-![](images/menus-radiobutton-group.png)
+![A group of radiobutton items on a menu](images/menus-radiobutton-group.png)
 {width="167"}
 {{< /figure >}}
 

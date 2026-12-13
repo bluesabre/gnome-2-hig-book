@@ -1,5 +1,6 @@
 ---
 title: "Controlling Display and Appearance"
+description: "Let users show or hide each toolbar and choose icons, text or both, and add a View menu to control them."
 url: "/toolbars-controlling-display.html"
 division: "sect1"
 heading: "Controlling Display and Appearance"
@@ -23,7 +24,7 @@ For each toolbar in your application, the user should be able to choose whether 
 - If your application has more than three toolbars, allow the user to turn them on or off individually by placing a menu item for each one in a <span class="guisubmenu">Toolbars</span> sub-menu on the application's <span class="guimenu">View</span> menu. Place the <span class="guimenuitem">Main Toolbar</span> item first (if your application has one), followed by the others in alphabetical order.
 
   {{< figure id="view-toolbar" label="Figure 5-2" title=`Example View menu fragments for applications with one toolbar (left), two or three toolbars (middle), or four or more toolbars (right)` >}}
-![](images/toolbars-configure-menu.png)
+![Example View menu fragments for applications with one toolbar (left), two or three toolbars (middle), or four or more toolbars (right)](images/toolbars-configure-menu.png)
 {width="488"}
 {{< /figure >}}
 {{< /list >}}

@@ -1,5 +1,6 @@
 ---
 title: "Frames and Separators"
+description: "Group related controls with bold labels, spacing and indentation rather than bordered frames, and use separators sparingly."
 url: "/controls-frames.html"
 division: "sect1"
 heading: "Frames and Separators"
@@ -13,12 +14,12 @@ Frames with a border around their perimeter have traditionally been used for den
 Rather than using bordered frames, use frames without borders, bold labels to make the categories stand out, and indented contents. This, combined with good layout and spacing, is usually a better alternative to bordered frames.
 
 {{< figure label="Figure 6-31" title=`Preferred frame style, using bold labels, spacing and indentation` >}}
-![](images/controls-frames.png)
+![Preferred frame style, using bold labels, spacing and indentation](images/controls-frames.png)
 {width="288"}
 {{< /figure >}}
 
 {{< figure label="Figure 6-32" title=`Traditional frame style, using borders (deprecated)` >}}
-![](images/controls-old-frames.png)
+![Traditional frame style, using borders (deprecated)](images/controls-old-frames.png)
 {width="296"}
 {{< /figure >}}
 

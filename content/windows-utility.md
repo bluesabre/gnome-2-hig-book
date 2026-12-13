@@ -1,5 +1,6 @@
 ---
 title: "Utility Windows"
+description: "Utility windows: instant and explicit apply, default buttons, property and preferences windows, fonts and colors, and toolboxes."
 url: "/windows-utility.html"
 division: "sect1"
 heading: "Utility Windows"
@@ -43,7 +44,7 @@ Applies all settings in the window, and closes the window.
 {{< /formalpara >}}
 
 {{< figure id="explicit-apply-figure" label="Figure 3-5" title=`Buttons in an explicit apply window` >}}
-![](images/windows-explicit-apply.png)
+![Buttons in an explicit apply window](images/windows-explicit-apply.png)
 {width="387"}
 {{< /figure >}}
 
@@ -60,7 +61,7 @@ In particular, it is currently *not* recommended to make the <span class="guibut
 Property windows allow the user to view and change the characteristics of an object such as a document, file, drawing, or application launcher.
 
 {{< figure label="Figure 3-6" title=`Example of a property window` >}}
-![](images/windows-properties.png)
+![Example of a property window](images/windows-properties.png)
 {width="302"}
 {{< /figure >}}
 
@@ -81,7 +82,7 @@ Place a <span class="guibutton">Close</span> button in the lower right corner. A
 Preferences windows allow the user to change the way an application looks or behaves.
 
 {{< figure label="Figure 3-7" title=`Example of a preferences window` >}}
-![](images/windows-preferences.png)
+![Example of a preferences window](images/windows-preferences.png)
 {width="354"}
 {{< /figure >}}
 
@@ -123,7 +124,7 @@ The wording of the radio buttons may be more specific where required, for exampl
 A toolbox provides convenient access to a set of actions and toggles through a set of small toolbar-like buttons. Toolboxes can be used to provide a specialized group of tools to augment a toolbar containing more universal items such as <span class="guibutton">Save</span> and <span class="guibutton">open</span>. A single toolbox can be shared between multiple documents to save screen space.
 
 {{< figure id="toolbox-figure" label="Figure 3-8" title=`An example of a toolbox` >}}
-![](images/windows-toolbox-small.png)
+![An example of a toolbox](images/windows-toolbox-small.png)
 {width="136"}
 {{< /figure >}}
 
@@ -159,7 +160,7 @@ Make toolboxes resizable, but only resize by discrete toolbox item widths. In ot
 While categories may not be as visually appealing as a toolbox homogenously filled with beautiful icons, they make an unwieldy large toolbox more managable. Picking a small icon from more than fifteen other items is a difficult task. Additionally, categories allow users to hide sets of tool items that are not relevant to their current task.
 
 {{< figure id="example-toolbox-figure" label="Figure 3-9" title=`A large toolbox broken into categories` >}}
-![](images/windows-toolbox-large.png)
+![A large toolbox broken into categories](images/windows-toolbox-large.png)
 {width="136"}
 {{< /figure >}}
 

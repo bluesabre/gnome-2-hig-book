@@ -1,5 +1,6 @@
 ---
 title: "Forgive the User"
+description: "Let users quickly undo their actions, and ask for confirmation only before actions that are dangerous and cannot be undone."
 url: "/principles-forgiveness.html"
 division: "sect1"
 heading: "Forgive the User"

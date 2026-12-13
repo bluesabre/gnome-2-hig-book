@@ -1,5 +1,6 @@
 ---
 title: "Types of Visual Feedback"
+description: "Pointer feedback and progress animations, progress bars, progress windows versus the statusbar, and checklist windows."
 url: "/feedback-types.html"
 division: "sect1"
 heading: "Types of Visual Feedback"
@@ -15,7 +16,7 @@ You can use two types of visual feedback for operations in your application— p
 Pointer feedback changes the shape of the pointer. For example, a busy pointer indicates that an operation is in progress and that the user cannot do other tasks. A busy-interactive pointer indicates that an operation is in progress but the window is still interactive.
 
 {{< figure label="Figure 7-1" title=`Busy pointer (left) and Busy-Interactive pointer (right)` >}}
-![](images/feedback-pointers-busy.png)
+![Busy pointer (left) and Busy-Interactive pointer (right)](images/feedback-pointers-busy.png)
 {width="58"}
 {{< /figure >}}
 
@@ -51,6 +52,6 @@ In an application where the [primary windows](windows-primary.html) contain a [s
 A checklist window shows the sequence of stages in an operation. See [Section 3.5.1 ― Checklist Windows](windows-progress.html#progress-window-checklists).
 
 {{< figure label="Figure 7-2" title=`A Checklist Window` >}}
-![](images/feedback-checklist-running.png)
+![A Checklist Window](images/feedback-checklist-running.png)
 {width="336"}
 {{< /figure >}}

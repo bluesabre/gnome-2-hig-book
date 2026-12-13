@@ -1,5 +1,6 @@
 ---
 title: "Drop-down Lists"
+description: "Use a drop-down list to choose one of a set of mutually exclusive options when there is no room for radio buttons or a list."
 url: "/controls-option-menus.html"
 division: "sect1"
 heading: "Drop-down Lists"
@@ -9,7 +10,7 @@ anchor: "controls-option-menus"
 Drop-down lists are used to select from a mutually exclusive set of options. They can be useful when there is insufficient space in a window to use a group of radio buttons or a single-selection list, with which they are functionally equivalent.
 
 {{< figure label="Figure 6-17" title=`A drop-down list showing current selection (left) and the list of available choices when clicked on (right)` >}}
-![](images/controls-option-menu.png)
+![A drop-down list showing current selection (left) and the list of available choices when clicked on (right)](images/controls-option-menu.png)
 {width="377"}
 {{< /figure >}}
 

@@ -1,5 +1,6 @@
 ---
 title: "Mouse Interaction"
+description: "How GNOME applications should use the mouse and other pointing devices: buttons, selecting objects, drag and drop, and panel applets."
 url: "/input-mouse.html"
 division: "sect1"
 heading: "Mouse Interaction"
@@ -11,7 +12,7 @@ anchor: "input-mouse"
 ## 10.1.1. Buttons {#mouse-buttons}
 
 {{< figure label="Figure 10-1" title=`A plethora of pointing devices: mouse, trackball, foot-operated mouse, joystick, trackpad, and a finger-mounted pointing device.` first=true >}}
-![](images/input-pointing-devices.png)
+![A plethora of pointing devices: mouse, trackball, foot-operated mouse, joystick, trackpad, and a finger-mounted pointing device.](images/input-pointing-devices.png)
 {width="480"}
 {{< /figure >}}
 
@@ -153,10 +154,10 @@ For a container whose objects may be arranged in two dimensions, for example the
 {{< /list >}}
 
 {{< figure label="Figure 10-2" title=`Examples illustrating dynamic selection highlighting during bounding box selection. In the first example, the folder color and label highlighting changes to indicate selection. In the second, selection is indicated by the addition of resizing handles to selected objects.` >}}
-![](images/input-drag-select-files.png)
+![Bounding box selection of files, with selected folders highlighted](images/input-drag-select-files.png)
 {width="509"}
 
-![](images/input-drag-select-graphics.png)
+![Bounding box selection of shapes, with resize handles on selected shapes](images/input-drag-select-graphics.png)
 {width="598"}
 {{< /figure >}}
 
@@ -176,7 +177,7 @@ Drag and drop is a direct manipulation technique, where you perform actions on s
 - Augment the mouse pointer with a representation of the objects being dragged. Keep this representation small or make it translucent, so as not to obscure possible drop targets underneath it. See also [Section 10.1.3.2 ― Mouse Pointers to Use for Drag and Drop](input-mouse.html#drag-drop-pointers).
 
   {{< figure label="Figure 10-3" title=`Example of copy pointer augmented by an icon representing the file being copied` >}}
-![](images/input-drag-cursor.png)
+![Example of copy pointer augmented by an icon representing the file being copied](images/input-drag-cursor.png)
 {width="101"}
 {{< /figure >}}
 
@@ -236,31 +237,31 @@ Use the default GTK drag and drop pointers for the standard transfer operations 
 <tbody>
 <tr>
 <td class="td-colsep" style="text-align: left;">
-<div class="mediaobject"><img src="images/input-drag-cursor-move.png" width="31"/></div>
+<div class="mediaobject"><img src="images/input-drag-cursor-move.png" alt="Move pointer" width="31"/></div>
 </td>
 <td style="text-align: left;">Move selection. The dragged selection will be moved to the drop location, removing it from its previous location.</td>
 </tr>
 <tr class="tr-shade">
 <td class="td-colsep" style="text-align: left;">
-<div class="mediaobject"><img src="images/input-drag-cursor-copy.png" width="33"/></div>
+<div class="mediaobject"><img src="images/input-drag-cursor-copy.png" alt="Copy pointer" width="33"/></div>
 </td>
 <td style="text-align: left;">Copy selection.  The dragged selection will be copied to the drop location, leaving the original intact.</td>
 </tr>
 <tr>
 <td class="td-colsep" style="text-align: left;">
-<div class="mediaobject"><img src="images/input-drag-cursor-link.png" width="37"/></div>
+<div class="mediaobject"><img src="images/input-drag-cursor-link.png" alt="Link pointer" width="37"/></div>
 </td>
 <td style="text-align: left;">Link selection.  A link to the selection will be inserted at the drop location.  How the link appears will be application-dependent, it may be a hyperlink, an icon, or a duplicate of the orignal selection, for example.</td>
 </tr>
 <tr class="tr-shade">
 <td class="td-colsep" style="text-align: left;">
-<div class="mediaobject"><img src="images/input-drag-cursor-query.png" width="28"/></div>
+<div class="mediaobject"><img src="images/input-drag-cursor-query.png" alt="Ask pointer" width="28"/></div>
 </td>
 <td style="text-align: left;">Middle button or Alt-left button drag.  A pop-up menu will be posted at the drop location to ask whether the user wants to Move, Copy, or Link the selection, or Cancel the operation.</td>
 </tr>
 <tr>
 <td class="td-colsep" style="text-align: left;">
-<div class="mediaobject"><img src="images/input-drag-cursor-nodrop.png" width="28"/></div>
+<div class="mediaobject"><img src="images/input-drag-cursor-nodrop.png" alt="Can&#x27;t drop pointer" width="28"/></div>
 </td>
 <td style="text-align: left;">Can't drop here.  Show this pointer while the mouse is over an area where the selection cannot be dropped.</td>
 </tr>

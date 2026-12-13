@@ -1,5 +1,6 @@
 ---
 title: "Responding to User Requests"
+description: "Techniques for responsive applications: show feedback and important results first, work ahead, use background processing and discard unneeded work."
 url: "/feedback-responding-to-user.html"
 division: "sect1"
 heading: "Responding to User Requests"

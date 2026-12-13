@@ -1,5 +1,6 @@
 ---
 title: "Labels and Tooltips"
+description: "Give toolbar controls short verb labels, priority text beside important buttons, and a descriptive tooltip for every control."
 url: "/toolbars-labels-tooltips.html"
 division: "sect1"
 heading: "Labels and Tooltips"
@@ -18,14 +19,14 @@ Every control that appears on your toolbar should have a tooltip, whether or not
 - If your toolbar is configured to show labels below button icons, show a label for every control on the toolbar. For example:
 
   {{< figure label="Figure 5-3" title=`Toolbar with labels under all buttons` >}}
-![](images/toolbars-labels-below.png)
+![Toolbar with labels under all buttons](images/toolbars-labels-below.png)
 {width="381"}
 {{< /figure >}}
 
 - If your toolbar is configured to show labels beside button icons rather than below them (using the "priority text" setting), do not show labels for every button. Show labels only for the buttons that will be most-frequently used. Choose no more than four such icons on any one toolbar, otherwise the effect will be diluted and the toolbar will become very wide. For example:
 
   {{< figure label="Figure 5-4" title=`Toolbar with "priority text" labels beside the first few buttons only` >}}
-![](images/toolbars-labels-beside.png)
+![Toolbar with "priority text" labels beside the first few buttons only](images/toolbars-labels-beside.png)
 {width="459"}
 {{< /figure >}}
 

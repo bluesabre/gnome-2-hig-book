@@ -1,5 +1,6 @@
 ---
 title: "Icons"
+description: "Icon guidelines for GNOME: icon style, kinds of icons, designing effective icons and designing accessible icons."
 url: "/icons.html"
 division: "chapter"
 heading: "Icons"

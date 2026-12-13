@@ -1,5 +1,6 @@
 ---
 title: "Choosing Appropriate Feedback"
+description: "How to choose between pointer feedback and progress animations, based on progress estimates, blocking and status bars."
 url: "/feedback-choosing.html"
 division: "sect1"
 heading: "Choosing Appropriate Feedback"

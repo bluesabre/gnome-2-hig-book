@@ -1,5 +1,6 @@
 ---
 title: "Visual Design"
+description: "Visual design guidelines for GNOME applications: color, window layout, text labels and fonts."
 url: "/design.html"
 division: "chapter"
 heading: "Visual Design"

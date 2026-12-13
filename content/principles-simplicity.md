@@ -1,5 +1,6 @@
 ---
 title: "Keep It Simple and Pretty"
+description: "Show only useful, relevant information and controls, and present them in a clean, uncluttered and well-aligned layout."
 url: "/principles-simplicity.html"
 division: "sect1"
 heading: "Keep It Simple and Pretty"

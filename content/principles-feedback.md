@@ -1,5 +1,6 @@
 ---
 title: "Keep the User Informed"
+description: "Keep users informed with accurate, timely feedback, so they never have to guess what your application or the system is doing."
 url: "/principles-feedback.html"
 division: "sect1"
 heading: "Keep the User Informed"

@@ -1,5 +1,6 @@
 ---
 title: "Toggle Buttons"
+description: "Toggle buttons show or change a state. When to use them instead of check boxes or radio buttons, and how to group them."
 url: "/controls-toggle-buttons.html"
 division: "sect1"
 heading: "Toggle Buttons"
@@ -9,7 +10,7 @@ anchor: "controls-toggle-buttons"
 Toggle buttons look similar to regular [Buttons](controls-buttons.html), but are used to show or change a state rather than initiate an action. A toggle button's two states, set and unset, are shown by its appearing "pushed in" or "popped out" respectively.
 
 {{< figure label="Figure 6-15" title=`A typical group of toggle buttons` >}}
-![](images/controls-toggle-buttons.png)
+![A typical group of toggle buttons](images/controls-toggle-buttons.png)
 {width="137"}
 {{< /figure >}}
 
@@ -37,7 +38,7 @@ Toggle buttons look similar to regular [Buttons](controls-buttons.html), but are
 - If the toggle button represents a setting in a multiple selection that is set for some objects in the selection and unset for others, show the button in its mixed state. For example:
 
   {{< figure label="Figure 6-16" title=`Toggle buttons (right) showing properties for a multiple selection of shapes in a drawing application (left)` >}}
-![](images/controls-toggle-button-mixed.png)
+![Toggle buttons (right) showing properties for a multiple selection of shapes in a drawing application (left)](images/controls-toggle-button-mixed.png)
 {width="467"}
 {{< /figure >}}
 {{< /list >}}

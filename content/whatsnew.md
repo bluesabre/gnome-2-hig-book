@@ -1,5 +1,6 @@
 ---
 title: "What's new?"
+description: "Changes in version 2.2.1 of the GNOME Human Interface Guidelines that may affect your application."
 url: "/whatsnew.html"
 division: "preface"
 heading: "What's new?"
