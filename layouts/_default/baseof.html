@@ -34,6 +34,14 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600&amp;family=Signika:wght@500;700&amp;display=swap">
 {{- $css := slice (resources.Get "css/docbook.css") (resources.Get "css/site.css") | resources.Concat "hig.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{- if hugo.IsProduction }}
+<!-- Privacy-friendly analytics by Plausible -->
+<script async src="https://plausible.io/js/pa-gvZ_4ZUYcRLiVhJxDGWUZ.js"></script>
+<script>
+  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+  plausible.init()
+</script>
+{{- end }}
 </head>
 <body>
 <div class="site">
