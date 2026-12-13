@@ -14,6 +14,22 @@ enableRobotsTXT = false
 changeFreq = ""
 priority = -1
 
+# llms.txt (https://llmstxt.org/): a Markdown guide to the book for language
+# models, and llms-full.txt, the whole book as text in reading order.
+[outputFormats.llms]
+mediaType = "text/plain"
+baseName = "llms"
+isPlainText = true
+notAlternative = true
+[outputFormats.llmsfull]
+mediaType = "text/plain"
+baseName = "llms-full"
+isPlainText = true
+notAlternative = true
+
+[outputs]
+home = ["html", "llms", "llmsfull"]
+
 [markup.goldmark.renderer]
 # Book text keeps DocBook inline markup (<span class="guibutton"> etc.).
 unsafe = true
@@ -52,6 +68,25 @@ authorURL = "https://seand.xyz/authors/sean-davis/"
 # Plausible there can attribute visits; each link also sets utm_content to its
 # spot. utm_campaign tells this book apart from the bluesabre.github.io home page.
 seandUTM = "utm_source=bluesabre.github.io&utm_medium=referral&utm_campaign=gnome-2-hig-book"
+
+# Facts about the book, as given in index-info.md, for the schema.org data
+# (layouts/partials/metadata.html) and llms.txt. The text is credited to its
+# original authors; this archive is unofficial.
+[params.book]
+shortName = "GNOME HIG 2.2.1"
+version = "2.2.1"
+author = "The GNOME Usability Project"
+copyrightHolders = ["Calum Benson", "Adam Elman", "Seth Nickell", "colin z robertson"]
+copyrightNotice = "Copyright © 2002-2010 Calum Benson, Adam Elman, Seth Nickell, colin z robertson"
+license = "https://www.gnu.org/licenses/old-licenses/fdl-1.1.html"
+about = "User interface design guidelines for GNOME 2 applications"
+temporalCoverage = "2002/2010"
+description = "An unofficial archive of the GNOME Human Interface Guidelines 2.2.1, the user interface guidelines for GNOME 2 applications, as published in the GNOME 2.32.0 HIG Book. They are not the current GNOME guidelines."
+contributorRole = "Converted the archived HTML to Markdown and Hugo, without changes to the text"
+currentHIG = "https://developer.gnome.org/hig/"
+[params.book.source]
+name = "GNOME HIG Book 2.32.0 (HTML), as archived by the Internet Archive"
+url = "https://web.archive.org/web/20150919214932/https://developer.gnome.org/hig-book/hig-book-html-2.32.0.tar.gz"
 
 # Navigation of seand.xyz, mirroring its config/_default/menus.en.toml.
 [menus]

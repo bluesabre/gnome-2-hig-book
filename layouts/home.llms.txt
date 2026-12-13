@@ -1,0 +1,37 @@
+{{- /* SPDX-License-Identifier: MIT */ -}}
+{{- /* llms.txt: the book's chapters and pages in reading order, each with the
+       description from its front matter. Anchors within pages are left out. */ -}}
+{{- $toc := hugo.Data.toc -}}
+{{- $nodes := $toc.nodes -}}
+{{- $b := site.Params.book -}}
+# {{ (index $nodes "index").title }}
+
+> {{ $b.description }}
+
+- These guidelines describe GNOME 2 (2002-2010). For current GNOME design guidance, see the GNOME Human Interface Guidelines at {{ $b.currentHIG }}.
+- Author: {{ $b.author }}. {{ $b.copyrightNotice }}.
+- License: GNU Free Documentation License, Version 1.1 or any later version ({{ $b.license }}).
+- This archive keeps the book's text and page names unchanged; only the presentation was modernized. Each page is at {{ site.BaseURL }}<page>.html.
+- Source of this archive: {{ $b.source.name }}, {{ $b.source.url }}. Site source: {{ site.Params.repo }}.
+- The whole book as one text file: {{ site.BaseURL }}llms-full.txt
+{{- range $nodes.index.children }}
+{{- $chapter := . }}
+
+## {{ with (index $nodes .).label }}{{ . }} {{ end }}{{ (index $nodes .).title }}
+{{ range $toc.order }}
+{{- $k := . }}
+{{- $in := eq $k $chapter }}
+{{- $a := (index $nodes $k).parent }}
+{{- range seq 10 }}{{ if $a }}{{ if eq $a $chapter }}{{ $in = true }}{{ end }}{{ $a = (index $nodes $a).parent }}{{ end }}{{ end }}
+{{- if $in }}
+{{- $n := index $nodes $k }}
+{{- $pg := site.GetPage (printf "/%s" $k) }}
+- [{{ with $n.label }}{{ . }} {{ end }}{{ $n.title }}]({{ site.BaseURL }}{{ $k }}.html){{ with $pg }}{{ with .Description }}: {{ . }}{{ end }}{{ end }}
+{{- end }}
+{{- end }}
+{{- end }}
+
+## Optional
+
+- [{{ (index $nodes "index-info").title }}]({{ site.BaseURL }}index-info.html): {{ with site.GetPage "/index-info" }}{{ .Description }}{{ end }}
+- [GNU Free Documentation License, Version 1.1]({{ site.Params.repo }}/blob/main/COPYING)

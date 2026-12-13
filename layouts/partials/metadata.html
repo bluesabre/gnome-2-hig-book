@@ -1,0 +1,68 @@
+{{- /* SPDX-License-Identifier: MIT */ -}}
+{{- /* Canonical URL, Open Graph and schema.org data for search engines,
+       link previews and AI answer engines. The page describes the book as
+       written by its original authors and archived here, not as official. */ -}}
+{{- $page := .page -}}
+{{- $nodes := .toc.nodes -}}
+{{- $bookTitle := (index $nodes "index").title -}}
+{{- $home := site.Home.Permalink -}}
+<link rel="canonical" href="{{ $page.Permalink }}">
+<meta property="og:type" content="{{ if $page.IsHome }}book{{ else }}article{{ end }}">
+<meta property="og:site_name" content="{{ $bookTitle }}">
+<meta property="og:title" content="{{ .title }}">
+<meta property="og:description" content="{{ .desc }}">
+<meta property="og:url" content="{{ $page.Permalink }}">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+{{- $p := site.Params.book }}
+{{- $holders := slice }}
+{{- range $p.copyrightHolders }}{{ $holders = $holders | append (dict "@type" "Person" "name" .) }}{{ end }}
+{{- $author := dict "@type" "Organization" "name" $p.author }}
+{{- $book := dict
+  "@type" "Book"
+  "@id" (printf "%s#book" $home)
+  "name" $bookTitle
+  "alternateName" $p.shortName
+  "version" $p.version
+  "bookEdition" $p.version
+  "url" $home
+  "inLanguage" "en"
+  "description" $p.description
+  "about" $p.about
+  "temporalCoverage" $p.temporalCoverage
+  "author" $author
+  "copyrightHolder" $holders
+  "copyrightNotice" $p.copyrightNotice
+  "license" $p.license
+  "isAccessibleForFree" true
+  "isBasedOn" (dict "@type" "CreativeWork" "name" $p.source.name "url" $p.source.url)
+  "contributor" (dict "@type" "Person" "name" site.Params.modernizationAuthor "url" site.Params.authorURL "description" $p.contributorRole)
+}}
+{{- $graph := slice $book }}
+{{- if not $page.IsHome }}
+{{- $graph = $graph | append (dict
+  "@type" "TechArticle"
+  "@id" (printf "%s#article" $page.Permalink)
+  "headline" $page.Title
+  "name" $page.Title
+  "description" .desc
+  "url" $page.Permalink
+  "inLanguage" "en"
+  "author" $author
+  "license" $p.license
+  "isPartOf" (dict "@id" (printf "%s#book" $home))
+) }}
+{{- /* The same ancestors as linktrail.html, then the page itself. */}}
+{{- $trail := slice }}
+{{- $k := (index $nodes .key).parent }}
+{{- range seq 10 }}{{ if $k }}{{ $trail = $trail | append $k }}{{ $k = (index $nodes $k).parent }}{{ end }}{{ end }}
+{{- with $trail }}
+{{- $items := slice }}
+{{- range $i, $a := collections.Reverse . }}
+{{- $items = $items | append (dict "@type" "ListItem" "position" (add $i 1) "name" (index $nodes $a).title "item" (printf "%s%s.html" site.BaseURL $a)) }}
+{{- end }}
+{{- $items = $items | append (dict "@type" "ListItem" "position" (add (len .) 1) "name" $page.Title "item" $page.Permalink) }}
+{{- $graph = $graph | append (dict "@type" "BreadcrumbList" "itemListElement" $items) }}
+{{- end }}
+{{- end }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $graph | jsonify | safeJS }}</script>

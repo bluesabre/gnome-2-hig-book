@@ -33,6 +33,7 @@
 {{- $desc = . | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace | truncate 155 }}{{ end }}{{ end }}
 {{- with $desc }}{{ else }}{{ $desc = $long }}{{ end }}
 <meta name="description" content="{{ $desc }}">
+{{ partial "metadata.html" (dict "page" . "toc" $toc "key" $key "title" $title "desc" $desc) }}
 {{- with $prev }}{{ $n := index $toc.nodes . }}
 <link rel="prev" href="{{ . }}.html" title="{{ $n.title }}">{{ end }}
 {{- with $next }}{{ $n := index $toc.nodes . }}

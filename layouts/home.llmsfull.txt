@@ -1,0 +1,43 @@
+{{- /* SPDX-License-Identifier: MIT */ -}}
+{{- /* llms-full.txt: every page's Markdown source in reading order, with the
+       shortcodes turned into captions or removed, the DocBook <span> markup
+       and attribute lines dropped, and links made absolute. */ -}}
+{{- $toc := hugo.Data.toc -}}
+{{- $nodes := $toc.nodes -}}
+{{- $b := site.Params.book -}}
+{{- $base := site.BaseURL -}}
+# {{ (index $nodes "index").title }}
+
+> {{ $b.description }}
+
+Author: {{ $b.author }}. {{ $b.copyrightNotice }}. Licensed under the GNU Free Documentation License, Version 1.1 or any later version ({{ $b.license }}). Archived at {{ $base }}; these guidelines describe GNOME 2 (2002-2010), not current GNOME ({{ $b.currentHIG }}).
+{{- range $toc.order }}
+{{- if ne . "index" }}
+{{- $n := index $nodes . }}
+{{- with site.GetPage (printf "/%s" .) }}
+{{- $md := .RawContent }}
+{{- /* Tables of contents repeat the headings that follow. */}}
+{{- $md = $md | replaceRE `(?m)^[ \t]*\{\{< autotoc[^>]*>\}\}\n?` "" }}
+{{- /* Figure, table and example titles become captions. */}}
+{{- $md = $md | replaceRE "\\{\\{< \\w+ label=\"([^\"]*)\" title=`([^`]*)`[^\\n]*?>\\}\\}" "**$1: $2**\n" }}
+{{- $md = $md | replaceRE "\\{\\{< \\w+[^\\n]*? title=`([^`]*)`[^\\n]*?>\\}\\}" "**$1**\n" }}
+{{- $md = $md | replaceRE `(?m)^[ \t]*\{\{< /?\w+[^>]*>\}\}\n?` "" }}
+{{- /* Attribute lines ({width=...}, {tablestyle=...}) and heading anchors. */}}
+{{- $md = $md | replaceRE `(?m)^\{[a-z]+=.*\}\n?` "" }}
+{{- $md = $md | replaceRE ` \{#[^}]+\}` "" }}
+{{- $md = $md | replaceRE `</?span[^>]*>|<a id="[^"]*"></a>` "" }}
+{{- $md = $md | replaceRE "```programlisting" "```" }}
+{{- $md = $md | replaceRE `\]\(#` (printf "](%s#" .Permalink) }}
+{{- $md = $md | replaceRE `\]\(((?:images/|[\w.-]+\.html)[^)]*)\)` (printf "](%s$1)" $base) }}
+{{- $md = $md | replaceRE `\n{3,}` "\n\n" }}
+
+---
+
+# {{ with $n.label }}{{ . }} {{ end }}{{ $n.title }}
+
+Source: {{ .Permalink }}
+
+{{ $md | strings.TrimSpace }}
+{{- end }}
+{{- end }}
+{{- end }}

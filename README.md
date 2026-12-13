@@ -63,3 +63,5 @@ Changes from the archived GNOME 2.32.0 HIG Book, made by Sean Davis in 2026:
 - Navigation: previous/next links follow the book order and always show a title, and section contents link to each section's heading.
 - Restyled to match [seand.xyz](https://seand.xyz/): its header, footer, fonts and colours, with a light and a dark theme.
 - Page titles end in " - GNOME HIG 2.2.1", except the home page's, which is already the book's name.
+- Added a description, a canonical link, Open Graph tags and schema.org data (the book, the page and its breadcrumb trail) to every page, from `layouts/partials/metadata.html` and `[params.book]` in `hugo.toml`.
+- Added [llms.txt](https://bluesabre.github.io/gnome-2-hig-book/llms.txt), a guide to the book's pages for language models, and [llms-full.txt](https://bluesabre.github.io/gnome-2-hig-book/llms-full.txt), the whole book's text in reading order as Markdown.
