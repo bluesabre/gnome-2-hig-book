@@ -1,6 +1,6 @@
 # gnome-2-hig-book
 
-An archive of the **GNOME Human Interface Guidelines 2.2.1**, as published in the GNOME 2.32.0 HIG Book, served at <https://bluesabre.github.io/gnome-2-hig-book/>.
+An archive of the **GNOME Human Interface Guidelines 2.2.1**, as published in the GNOME 2.32.0 HIG Book, served at [bluesabre.github.io/gnome-2-hig-book](https://bluesabre.github.io/gnome-2-hig-book/index.html).
 
 The original HTML was downloaded from https://web.archive.org/web/20150919214932/https://developer.gnome.org/hig-book/hig-book-html-2.32.0.tar.gz and is kept unchanged in [original/](original/).
 
