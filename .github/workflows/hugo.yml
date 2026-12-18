@@ -6,10 +6,18 @@ on:
     branches: ["main"]
   pull_request:
   workflow_dispatch:
+    inputs:
+      indexnow:
+        description: "After deploying, submit every sitemap page to IndexNow"
+        type: boolean
+        default: false
 
 env:
   # Keep in step with .distrobox/setup.sh.
   HUGO_VERSION: "0.160.1"
+  # IndexNow key. Its key file lives at the host root, which is served by the
+  # bluesabre/bluesabre.github.io repo; the key is public by design.
+  INDEXNOW_KEY: "6909c1494cd14fe2a17845e3a4113a47"
 
 concurrency:
   group: pages-${{ github.ref }}
@@ -62,3 +70,33 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # Manual only: the pages carry no lastmod, so there's no way to tell which
+  # changed, and resubmitting all of them on every push would be noise.
+  indexnow:
+    if: github.ref == 'refs/heads/main' && inputs.indexnow
+    needs: deploy
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Submit to IndexNow
+        run: |
+          set -euo pipefail
+          key_location="https://bluesabre.github.io/${INDEXNOW_KEY}.txt"
+          if [ "$(curl -fsS "$key_location")" != "$INDEXNOW_KEY" ]; then
+            echo "Key file $key_location is missing or wrong" >&2
+            exit 1
+          fi
+          curl -fsS https://bluesabre.github.io/gnome-2-hig-book/sitemap.xml \
+            | grep -o '<loc>[^<]*</loc>' | sed 's#</\?loc>##g' > urls.txt
+          echo "Submitting $(wc -l < urls.txt) URL(s)"
+          jq -R . urls.txt | jq -s --arg k "$INDEXNOW_KEY" --arg loc "$key_location" \
+            '{host: "bluesabre.github.io", key: $k, keyLocation: $loc, urlList: .}' > body.json
+          status=$(curl -sS -o response.txt -w '%{http_code}' \
+            -H 'Content-Type: application/json; charset=utf-8' \
+            --data @body.json https://api.indexnow.org/indexnow)
+          echo "IndexNow: HTTP $status"
+          if [ "$status" != 200 ] && [ "$status" != 202 ]; then
+            cat response.txt >&2
+            exit 1
+          fi
