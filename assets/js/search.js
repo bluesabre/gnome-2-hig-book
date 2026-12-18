@@ -5,6 +5,7 @@
 // pick one, and Esc closes it. The results come from Pagefind
 // (https://pagefind.app/), as on wiki.xubuntu.org; `pagefind --site public`
 // builds the index after Hugo. The last result searches seand.xyz instead.
+// A link with ?s=<words> opens the modal with that search.
 
 const modal = document.getElementById("search-modal");
 const input = modal.querySelector("input");
@@ -187,6 +188,12 @@ function close() {
   document.body.style.overflowY = "";
   document.body.style.paddingRight = "";
   select(-1);
+  // Drop a linked search (below) from the URL, so a reload doesn't reopen it.
+  const url = new URL(location.href);
+  if (url.searchParams.has("s")) {
+    url.searchParams.delete("s");
+    history.replaceState(history.state, "", url);
+  }
   if (opener && opener.focus) opener.focus();
 }
 
@@ -204,3 +211,11 @@ document.addEventListener("keydown", (e) => {
     close();
   }
 });
+
+// A link with ?s=, as on seand.xyz, opens the modal with that search.
+const linked = new URLSearchParams(location.search).get("s")?.trim();
+if (linked) {
+  input.value = linked;
+  open();
+  search();
+}

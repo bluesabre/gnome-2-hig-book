@@ -40,6 +40,11 @@
 <link rel="next" href="{{ . }}.html" title="{{ $n.title }}">{{ end }}
 <link rel="top" href="index.html" title="{{ (index $toc.nodes "index").title }}">
 <link rel="license" href="{{ site.Params.repo }}/blob/main/COPYING">
+{{- /* The host's search engine for browsers (OpenSearch), served by the
+       bluesabre.github.io repo: its ?s= search covers this book too. */}}
+{{- with urls.Parse site.BaseURL }}
+<link rel="search" type="application/opensearchdescription+xml" title="{{ .Host }}" href="{{ .Scheme }}://{{ .Host }}/opensearch.xml">
+{{- end }}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600&amp;family=Signika:wght@500;700&amp;display=swap">
