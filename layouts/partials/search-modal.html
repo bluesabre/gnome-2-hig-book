@@ -3,12 +3,14 @@
        Pagefind (https://pagefind.app/), whose index `pagefind --site public`
        builds after Hugo. assets/js/search.js runs it. It sits outside <main>,
        so it is neither indexed nor compared with the archive by verify.py.
-       The last result searches seand.xyz for the same words: its search
-       opens with ?s=, and the link carries the usual UTM tags. */ -}}
+       The last two results run the same search, through ?s=, on the whole
+       host (bluesabre.github.io, whose search covers this book too) and on
+       seand.xyz, whose link carries the usual UTM tags. */ -}}
 {{- $js := resources.Get "js/search.js" | js.Build (dict "minify" true) | fingerprint -}}
 <div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-label="Search the book" hidden
   data-pagefind="{{ "pagefind/pagefind.js" | relURL }}"
   data-base="{{ "" | relURL }}"
+  data-host="{{ with urls.Parse site.BaseURL }}{{ .Scheme }}://{{ .Host }}/{{ end }}"
   data-seand="{{ partial "seand-url.html" (dict "url" site.Params.siteURL "spot" "search") }}">
 <div class="search-modal-overlay" data-search-close></div>
 <div class="search-wrapper">

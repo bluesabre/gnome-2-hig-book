@@ -4,7 +4,9 @@
 // Ctrl/Cmd+K opens it, results appear as you type, the arrow keys and Enter
 // pick one, and Esc closes it. The results come from Pagefind
 // (https://pagefind.app/), as on wiki.xubuntu.org; `pagefind --site public`
-// builds the index after Hugo. The last result searches seand.xyz instead.
+// builds the index after Hugo. The last two results run the same search on
+// the whole host (bluesabre.github.io, which covers this book too) and on
+// seand.xyz.
 // A link with ?s=<words> opens the modal with that search.
 
 const modal = document.getElementById("search-modal");
@@ -46,21 +48,30 @@ function loadPagefind() {
 // Results ------------------------------------------------------------------
 const items = () => [...list.querySelectorAll(".search-result-item")];
 
-// The seand.xyz search, always the last item while there is a query.
-function seandItem() {
-  const url = new URL(modal.dataset.seand);
+// The same search elsewhere, always the last items while there is a query:
+// the whole host, then seand.xyz. Both open their search modal from ?s=.
+function elsewhereItem(id, base, site, title) {
+  const url = new URL(base);
   url.searchParams.set("s", query);
   const a = document.createElement("a");
-  a.className = "search-result-item search-result-seand";
+  a.className = "search-result-item search-result-elsewhere";
   a.href = url.href;
-  a.id = "search-result-seand";
+  a.id = `search-result-${id}`;
   a.setAttribute("role", "option");
   a.innerHTML =
     `<span class="search-result-item-body">` +
-    `<span class="search-result-item-trail">seand.xyz</span>` +
-    `<span class="search-result-item-title">Search seand.xyz for “${escapeHTML(query)}” →</span>` +
+    `<span class="search-result-item-trail">${escapeHTML(site)}</span>` +
+    `<span class="search-result-item-title">${escapeHTML(title)} →</span>` +
     `</span>`;
   return a;
+}
+
+function elsewhereItems() {
+  const host = new URL(modal.dataset.host).host;
+  return [
+    elsewhereItem("host", modal.dataset.host, `${host}: projects and docs`, `Search all of ${host} for “${query}”`),
+    elsewhereItem("seand", modal.dataset.seand, "seand.xyz", `Search seand.xyz for “${query}”`),
+  ];
 }
 
 // Pagefind excerpts are HTML-escaped text with <mark> around matches.
@@ -75,7 +86,7 @@ function resultHTML(r, i) {
     `</span></a>`;
 }
 
-// Loads the next PAGE_SIZE results, before the seand.xyz item.
+// Loads the next PAGE_SIZE results, before the items that search elsewhere.
 function showMore() {
   if (loading || shown >= hits.length) return loading;
   const gen = generation;
@@ -83,7 +94,7 @@ function showMore() {
     loading = null;
     if (gen !== generation) return;
     const html = batch.map((r, j) => resultHTML(r, shown + j)).join("");
-    list.querySelector(".search-result-seand").insertAdjacentHTML("beforebegin", html);
+    list.querySelector(".search-result-elsewhere").insertAdjacentHTML("beforebegin", html);
     shown += batch.length;
   });
   return loading;
@@ -116,7 +127,7 @@ async function search() {
     if (found === null || gen !== generation) return; // superseded
     hits = found.results;
   }
-  list.replaceChildren(seandItem());
+  list.replaceChildren(...elsewhereItems());
   input.setAttribute("aria-expanded", "true");
   if (!pf) {
     countEl.textContent = "";
@@ -144,8 +155,10 @@ function select(i) {
 async function move(step) {
   let all = items();
   if (!all.length) return;
-  // Moving onto the seand.xyz item while results remain loads them first.
-  if (step > 0 && selected + 1 === all.length - 1 && shown < hits.length) {
+  // Moving onto the items that search elsewhere while results remain loads
+  // them first.
+  const firstElsewhere = all.findIndex((el) => el.classList.contains("search-result-elsewhere"));
+  if (step > 0 && selected + 1 === firstElsewhere && shown < hits.length) {
     await showMore();
     all = items();
   }
