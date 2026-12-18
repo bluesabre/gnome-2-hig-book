@@ -17,7 +17,7 @@ env:
   HUGO_VERSION: "0.160.1"
   # IndexNow key. Its key file lives at the host root, which is served by the
   # bluesabre/bluesabre.github.io repo; the key is public by design.
-  INDEXNOW_KEY: "6909c1494cd14fe2a17845e3a4113a47"
+  INDEXNOW_KEY: "6ed8dd49b2c98200fe1ffa0d1e45f88f"
 
 concurrency:
   group: pages-${{ github.ref }}
