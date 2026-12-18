@@ -6,7 +6,7 @@
 {{- range seq 10 }}{{ if $p }}{{ $trail = $trail | append $p }}{{ $p = (index $nodes $p).parent }}{{ end }}{{ end -}}
 {{- with $trail -}}
 {{- $n := len . -}}
-<ul class="linktrail">
+<ul class="linktrail" data-pagefind-ignore="all">
 {{- range $i, $k := collections.Reverse . }}
 {{- $c := "" }}{{ if eq $n 1 }}{{ $c = " linktrail-only" }}{{ else if eq $i 0 }}{{ $c = " linktrail-first" }}{{ else if eq $i (sub $n 1) }}{{ $c = " linktrail-last" }}{{ end }}
 {{- $t := (index $nodes $k).title }}

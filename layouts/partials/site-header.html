@@ -1,9 +1,9 @@
 {{- /* SPDX-License-Identifier: MIT */ -}}
 {{- /* Header of seand.xyz (its Hugoplate essentials/header.html): logo,
        main menu with the "More" submenu, theme switcher. Below 1024px the
-       menu folds behind a CSS-only toggle, as on the main site. The main
-       site's search covers only its blog, so it is not offered here; an
-       empty spacer takes its place so the menu sits where it does there. */ -}}
+       menu folds behind a CSS-only toggle, as on the main site. The search
+       button opens search-modal.html; it keeps its space but stays invisible
+       until assets/js/search.js runs, since it does nothing without it. */ -}}
 <header class="site-header">
 <nav class="site-navbar site-container" aria-label="seand.xyz">
 <a class="site-brand" href="{{ partial "seand-url.html" (dict "url" site.Params.siteURL "spot" "header-logo") }}">{{ partial "site-logo.html" }}</a>
@@ -28,6 +28,6 @@
 {{- end }}
 {{- end }}
 </ul>
-<div class="site-actions"><div class="search-spacer" aria-hidden="true"></div>{{ partial "theme-switcher.html" . }}</div>
+<div class="site-actions"><button type="button" class="search-button" aria-label="Search" aria-keyshortcuts="Control+K Meta+K" data-search-open hidden>{{ partial "icon.html" "search" }}</button>{{ partial "theme-switcher.html" . }}</div>
 </nav>
 </header>

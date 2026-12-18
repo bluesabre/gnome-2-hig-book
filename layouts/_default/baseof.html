@@ -57,8 +57,14 @@
 <body>
 <div class="site">
 {{ partial "site-header.html" . }}
+{{ partial "search-modal.html" . }}
 <div class="page site-container">
-<main class="content">
+{{- /* Search (search-modal.html) indexes the book text in <main>, minus the
+       navigation; each result shows the page's title and its chapter. */}}
+{{- $chapter := "" }}{{ $c := $key }}
+{{- range seq 10 }}{{ with (index $toc.nodes $c).parent }}{{ if ne . "index" }}{{ $c = . }}{{ end }}{{ end }}{{ end }}
+{{- if and (ne $c $key) (eq (index $toc.nodes $c).parent "index") }}{{ $chapter = (index $toc.nodes $c).title }}{{ end }}
+<main class="content" data-pagefind-body data-title="{{ (index $toc.nodes $key).title }}"{{ with $chapter }} data-chapter="{{ . }}"{{ end }} data-pagefind-meta="title[data-title]{{ with $chapter }}, chapter[data-chapter]{{ end }}">
 {{ block "main" . }}{{ end }}
 {{ partial "navbar.html" (dict "prev" $prev "next" $next "toc" $toc) }}
 {{ partial "about.html" . }}

@@ -1,7 +1,7 @@
 {{- /* SPDX-License-Identifier: MIT */ -}}
 {{- $nodes := .nodes -}}
 {{- with (index $nodes .node).children -}}
-<div class="autotoc">
+<div class="autotoc" data-pagefind-ignore="all">
 {{- if $.title }}<div class="autotoc-title">Table of Contents</div>{{ end -}}
 <ul>
 {{- range . }}

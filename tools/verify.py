@@ -159,7 +159,7 @@ def main():
                 fail("links", f"{name}: {href} -> no such page")
             elif frag and frag not in ids[target]:
                 fail("links", f"{name}: {href} -> no #{frag}")
-        for el in n.select("link[href], img[src]"):
+        for el in n.select("link[href], img[src], script[src]"):
             ref = el.get("href") or el.get("src")
             if urlparse(ref).scheme:
                 continue

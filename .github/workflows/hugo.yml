@@ -15,6 +15,7 @@ on:
 env:
   # Keep in step with .distrobox/setup.sh.
   HUGO_VERSION: "0.160.1"
+  PAGEFIND_VERSION: "1.6.0"
   # IndexNow key. Its key file lives at the host root, which is served by the
   # bluesabre/bluesabre.github.io repo; the key is public by design.
   INDEXNOW_KEY: "6ed8dd49b2c98200fe1ffa0d1e45f88f"
@@ -51,6 +52,10 @@ jobs:
       # Text, URLs and links must match the archived pages in original/.
       - name: Verify against the archive
         run: python3 tools/verify.py
+
+      # The search index, in public/pagefind/, read by assets/js/search.js.
+      - name: Build search index
+        run: npx --yes "pagefind@${PAGEFIND_VERSION}" --site public
 
       - uses: actions/upload-pages-artifact@v3
         if: github.ref == 'refs/heads/main'

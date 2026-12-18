@@ -1,0 +1,33 @@
+{{- /* SPDX-License-Identifier: MIT */ -}}
+{{- /* The search modal of seand.xyz (its hugo-modules search), backed here by
+       Pagefind (https://pagefind.app/), whose index `pagefind --site public`
+       builds after Hugo. assets/js/search.js runs it. It sits outside <main>,
+       so it is neither indexed nor compared with the archive by verify.py.
+       The last result searches seand.xyz for the same words: its search
+       opens with ?s=, and the link carries the usual UTM tags. */ -}}
+{{- $js := resources.Get "js/search.js" | js.Build (dict "minify" true) | fingerprint -}}
+<div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-label="Search the book" hidden
+  data-pagefind="{{ "pagefind/pagefind.js" | relURL }}"
+  data-base="{{ "" | relURL }}"
+  data-seand="{{ partial "seand-url.html" (dict "url" site.Params.siteURL "spot" "search") }}">
+<div class="search-modal-overlay" data-search-close></div>
+<div class="search-wrapper">
+<div class="search-wrapper-header">
+<label for="search-modal-input"><span class="sr-only">Search</span>{{ partial "icon.html" "search" }}</label>
+<input id="search-modal-input" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search"
+  placeholder="Search the book..." aria-label="Search the book"
+  role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list">
+</div>
+<div class="search-wrapper-body">
+<p class="search-result-empty" data-search-status>Type something to search...</p>
+<div class="search-result" id="search-results" role="listbox" aria-label="Results"></div>
+</div>
+<div class="search-wrapper-footer">
+<span><kbd><svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M3.204 11h9.592L8 5.519 3.204 11zm-.753-.659 4.796-5.48a1 1 0 0 1 1.506 0l4.796 5.48c.566.647.106 1.659-.753 1.659H3.204a1 1 0 0 1-.753-1.659z"/></svg></kbd><kbd><svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M3.204 5h9.592L8 10.481 3.204 5zm-.753.659 4.796 5.48a1 1 0 0 0 1.506 0l4.796-5.48c.566-.647.106-1.659-.753-1.659H3.204a1 1 0 0 0-.753 1.659z"/></svg></kbd> to navigate</span>
+<span><kbd><svg viewBox="0 0 16 16" width="12" height="12" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M14.5 1.5a.5.5 0 0 1 .5.5v4.8a2.5 2.5 0 0 1-2.5 2.5H2.707l3.347 3.346a.5.5 0 0 1-.708.708l-4.2-4.2a.5.5 0 0 1 0-.708l4-4a.5.5 0 1 1 .708.708L2.707 8.3H12.5A1.5 1.5 0 0 0 14 6.8V2a.5.5 0 0 1 .5-.5z"/></svg></kbd> to select</span>
+<span class="search-result-info" data-search-count></span>
+<span><button type="button" class="search-close" data-search-close><kbd>ESC</kbd> to close</button></span>
+</div>
+</div>
+</div>
+<script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
